@@ -2140,17 +2140,6 @@
     "category": "audio",
     "subcategory": "▷ Streaming Apps",
     "domain": "metrolist.cc",
-    "is_new": true,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠ytm-rs",
-    "url": "https://grapedjuice.github.io/ytm-rs/",
-    "description": "YouTube Music Client / Windows, macOS, Linux / GitHub",
-    "category": "audio",
-    "subcategory": "▷ Streaming Apps",
-    "domain": "grapedjuice.github.io",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -4582,17 +4571,6 @@
     "category": "audio",
     "subcategory": "▷ Audio Ripping Sites",
     "domain": "anything.rip",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "vdwn.cloud",
-    "url": "https://vdwn.cloud/",
-    "description": "Multi-Site / 320kb MP3",
-    "category": "audio",
-    "subcategory": "▷ Audio Ripping Sites",
-    "domain": "vdwn.cloud",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -7139,6 +7117,17 @@
     "is_tip": false
   },
   {
+    "title": "Audion",
+    "url": "https://audionplayer.com/",
+    "description": "Plugin-Based Audio Player / Windows, macOS, Linux, Android / Discord / GitHub",
+    "category": "audio",
+    "subcategory": "▷ Audio Players",
+    "domain": "audionplayer.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Astra",
     "url": "https://astramusic.dev/",
     "description": "Audio Player / Windows, macOS, Linux / Discord / GitHub",
@@ -7156,17 +7145,6 @@
     "category": "audio",
     "subcategory": "▷ Audio Players",
     "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Audion",
-    "url": "https://audionplayer.com/",
-    "description": "Plugin-Based Audio Player / Windows, macOS, Linux, Android / Discord / GitHub",
-    "category": "audio",
-    "subcategory": "▷ Audio Players",
-    "domain": "audionplayer.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -8388,7 +8366,7 @@
     "category": "audio",
     "subcategory": "▷ Audio Plugins",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -28503,7 +28481,7 @@
   {
     "title": "DMDE",
     "url": "https://dmde.com/",
-    "description": "File Recovery",
+    "description": "File Recovery / Partition Recovery",
     "category": "file-tools",
     "subcategory": "▷ File Recovery",
     "domain": "dmde.com",
@@ -32423,6 +32401,17 @@
     "category": "gaming-tools",
     "subcategory": "▷ History / Preservation",
     "domain": "vsthemes.org",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "LuaTools",
+    "url": "https://lua.tools/",
+    "description": "Steam Multi-Tool / Manifest Tool / Discord / GitHub",
+    "category": "gaming-tools",
+    "subcategory": "▷ History / Preservation",
+    "domain": "lua.tools",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -37302,12 +37291,12 @@
   },
   {
     "title": "PM2G Repacks",
-    "url": "https://rentry.co/FMHYB64#pm2g",
+    "url": "https://pm2g.srht.site/",
     "description": "Download / PW: pm2g / Discord",
     "category": "gaming",
     "subcategory": "▷ Game Repacks",
-    "domain": "rentry.co",
-    "is_new": false,
+    "domain": "pm2g.srht.site",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -40392,6 +40381,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠ScriptBlade",
+    "url": "https://scriptblade.com/",
+    "description": "Multiplayer Word Battle Game",
+    "category": "gaming",
+    "subcategory": "▷ Word Games",
+    "domain": "scriptblade.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "RobinWords",
     "url": "https://www.robinwords.com/",
     "description": "Word Ladder Game",
@@ -43160,6 +43160,17 @@
     "subcategory": "▷ Racing / Driving",
     "domain": "slowroads.io",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠LibreCorsa",
+    "url": "https://librecorsa.org/",
+    "description": "Racing Game / GitHub",
+    "category": "gaming",
+    "subcategory": "▷ Racing / Driving",
+    "domain": "librecorsa.org",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -46213,7 +46224,7 @@
   {
     "title": "Canva",
     "url": "https://www.canva.com/",
-    "description": "Design App / Windows, macOS, Web / Invites",
+    "description": "Design App / Windows, macOS, Web / Hide Pro Elements / Invites",
     "category": "image-tools",
     "subcategory": "▷ Design Apps",
     "domain": "canva.com",
@@ -67223,7 +67234,7 @@
   {
     "title": "⁠Mouse Finder",
     "url": "https://shapefinder.cc/",
-    "description": "Interactive Mouse Hand Matching Tool",
+    "description": "Interactive Mouse Hand Matching Tool + Mousepads, Keyboards & Monitors",
     "category": "misc",
     "subcategory": "▷ Keyboards / Mice",
     "domain": "shapefinder.cc",
@@ -72776,17 +72787,6 @@
     "is_tip": false
   },
   {
-    "title": "Cherrygram",
-    "url": "https://arslan4k1390.github.io/cherrygram",
-    "description": "Advanced Client / GitHub",
-    "category": "mobile",
-    "subcategory": "▷ Telegram Clients",
-    "domain": "arslan4k1390.github.io",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Plexus",
     "url": "https://plexus.techlore.tech/",
     "description": "De-Googled Device Compatibility / GitHub",
@@ -73827,7 +73827,7 @@
     "category": "mobile",
     "subcategory": "▷ Image Galleries",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -74345,6 +74345,17 @@
     "subcategory": "▷ Android Privacy",
     "domain": "justuseapp.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Fieldwatch",
+    "url": "https://github.com/OffGridPete/Fieldwatch",
+    "description": "Receive-Only Wi-Fi & Bluetooth LE Observer",
+    "category": "mobile",
+    "subcategory": "▷ Android Privacy",
+    "domain": "github.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -76071,7 +76082,7 @@
     "category": "mobile",
     "subcategory": "▷ Android Manga",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -91938,17 +91949,6 @@
     "is_tip": false
   },
   {
-    "title": "Unity_Cheat_Sheet",
-    "url": "https://github.com/NaomiLe1811/Unity_Cheat_Sheet_Tieng_Viet",
-    "description": "Unity Game Engine Cheat Sheet",
-    "category": "non-english",
-    "subcategory": "▷ Reading",
-    "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "NetHD",
     "url": "https://nethd.org/",
     "description": "Video / Audio / Requires Sign-Up",
@@ -91973,7 +91973,7 @@
   {
     "title": "NGUỒN C",
     "url": "https://phim.nguonc.com/",
-    "description": "Movies / TV / Anime / Sub / Dub / 1080p",
+    "description": "Movies / TV / Anime / Sub / Dub / 1080p / Telegram",
     "category": "non-english",
     "subcategory": "▷ Streaming / Phát trực tuyến",
     "domain": "phim.nguonc.com",
@@ -92005,12 +92005,12 @@
   },
   {
     "title": "AnimeVietsub",
-    "url": "https://animevietsub.bid/",
+    "url": "https://animevietsub.zone/",
     "description": "Anime / Chinese Animation / Sub / 1080p / Telegram",
     "category": "non-english",
     "subcategory": "▷ Streaming / Phát trực tuyến",
-    "domain": "animevietsub.bid",
-    "is_new": false,
+    "domain": "animevietsub.zone",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -92076,17 +92076,6 @@
     "category": "non-english",
     "subcategory": "▷ Free w/ Ads / Miễn phí với quảng cáo",
     "domain": "danet.vn",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Thoát Porn Luận",
-    "url": "https://thu-tram.github.io/tpl/",
-    "description": "Porn Quitting Guide / EasyPeasy Translation",
-    "category": "non-english",
-    "subcategory": "▷ Reading / Đọc",
-    "domain": "thu-tram.github.io",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -92186,6 +92175,17 @@
     "category": "non-english",
     "subcategory": "▷ Reading / Đọc",
     "domain": "docln.net",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Thoát Porn Luận",
+    "url": "https://thu-tram.github.io/tpl/",
+    "description": "Porn Quitting Guide / EasyPeasy Translation / Warning",
+    "category": "non-english",
+    "subcategory": "▷ Reading / Đọc",
+    "domain": "thu-tram.github.io",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -93489,17 +93489,6 @@
     "is_tip": false
   },
   {
-    "title": "r/degoogle",
-    "url": "https://www.reddit.com/r/degoogle",
-    "description": "Google App Alternatives",
-    "category": "privacy",
-    "subcategory": "▷ [iOS Privacy](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_ios_privacy)",
-    "domain": "reddit.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "ToS;DR",
     "url": "https://tosdr.org/",
     "description": "Sites Privacy Policies / Discord / GitHub",
@@ -94485,17 +94474,6 @@
     "category": "privacy",
     "subcategory": "▷ Proxy Servers",
     "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Nginx Proxy Manager",
-    "url": "https://nginxproxymanager.com",
-    "description": "Reverse Proxy UI / Subreddit / GitHub",
-    "category": "privacy",
-    "subcategory": "▷ Proxy Servers",
-    "domain": "nginxproxymanager.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -99781,17 +99759,6 @@
     "is_tip": false
   },
   {
-    "title": "IDoc",
-    "url": "https://idoc.pub/",
-    "description": "Document Search",
-    "category": "reading",
-    "subcategory": "▷ Manuals",
-    "domain": "idoc.pub",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Higher Intellect",
     "url": "https://preterhuman.net/",
     "description": "Document Search",
@@ -101107,7 +101074,7 @@
     "category": "reading",
     "subcategory": "▷ Comic Tracking / Databases",
     "domain": "uncannyxmen.net",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -113256,17 +113223,6 @@
     "is_tip": false
   },
   {
-    "title": "Deep-Live-Cam",
-    "url": "https://github.com/hacksider/Deep-Live-Cam",
-    "description": "Video Face Swap / Windows, macOS, Linux",
-    "category": "video-tools",
-    "subcategory": "General",
-    "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Rope",
     "url": "https://github.com/Hillobar/Rope",
     "description": "Video Face Swap Tools / Windows / Discord",
@@ -113878,17 +113834,6 @@
     "category": "video-tools",
     "subcategory": "▷ FFmpeg Tools",
     "domain": "ffmpeg-batch.sourceforge.io",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠TikFinity",
-    "url": "https://tikfinity.zerody.one/",
-    "description": "TikTok Live Toolkit / Discord",
-    "category": "video-tools",
-    "subcategory": "▷ Live Streaming",
-    "domain": "tikfinity.zerody.one",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -116017,6 +115962,17 @@
     "is_tip": false
   },
   {
+    "title": "ThugTV",
+    "url": "https://thugtv.st",
+    "description": "4K / Dual Audio / Ad-Toggle / Telegram / Discord",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "thugtv.st",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Sleepy",
     "url": "https://sleepy.lat/",
     "description": "4K / External Subs / Pop up + Redirect Free / Discord",
@@ -116127,17 +116083,6 @@
     "is_tip": false
   },
   {
-    "title": "ThugTV",
-    "url": "https://thugtv.st",
-    "description": "720p / Dual Audio / Ad-Toggle / Telegram / Discord",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "thugtv.st",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "watched",
     "url": "https://watched.cx/",
     "description": "4K / Dual Audio / External Subs / Popup + Redirect Free / Discord",
@@ -116211,6 +116156,17 @@
     "subcategory": "▷ Stream Aggregators",
     "domain": "driftly.live",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Plyx",
+    "url": "https://plyx.cc/",
+    "description": "1080p / Dual Audio / External Subs",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "plyx.cc",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -116369,6 +116325,17 @@
     "is_tip": false
   },
   {
+    "title": "frameXTV",
+    "url": "https://framextv.cc/",
+    "description": "4K / External Subs / Discord",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "framextv.cc",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Kofi",
     "url": "https://kofi.mov/",
     "description": "720p / Discord",
@@ -116398,17 +116365,6 @@
     "subcategory": "▷ Stream Aggregators",
     "domain": "youplex.site",
     "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "frameXTV",
-    "url": "https://framextv.cc/",
-    "description": "4K / External Subs / Discord",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "framextv.cc",
-    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -116452,7 +116408,7 @@
     "category": "video",
     "subcategory": "▷ Dedicated-Server",
     "domain": "streamingunity.day",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -116738,7 +116694,7 @@
     "category": "video",
     "subcategory": "▷ Multi-Server",
     "domain": "flyflix.app",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -117546,6 +117502,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠AniGato",
+    "url": "https://anigato.lol/",
+    "description": "Sub / Dub / Auto-Next",
+    "category": "video",
+    "subcategory": "▷ Anime Streaming",
+    "domain": "anigato.lol",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠MeguAnimes",
     "url": "https://meguanime.com/",
     "description": "Sub / Dub / Auto-Next",
@@ -118267,7 +118234,7 @@
     "category": "video",
     "subcategory": "▷ Drama Streaming",
     "domain": "vidbox.wtf",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -119257,7 +119224,7 @@
     "category": "video",
     "subcategory": "▷ Sports Replays",
     "domain": "hoofoot.net",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -119928,7 +119895,7 @@
     "category": "video",
     "subcategory": "▷ IPTV Players",
     "domain": "1waves.gd",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -120445,7 +120412,7 @@
     "category": "video",
     "subcategory": "▷ [Educational Downloading](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_downloading)",
     "domain": "aiostreams.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -120775,7 +120742,7 @@
     "category": "video",
     "subcategory": "▷ Stremio / Nuvio Tools",
     "domain": "aiostreams.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -121099,6 +121066,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠VyseTV",
+    "url": "https://vysetv.cc/",
+    "description": "Streaming App / Discord",
+    "category": "video",
+    "subcategory": "▷ [Educational Torrenting](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_downloading)",
+    "domain": "vysetv.cc",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠FlyStream",
     "url": "https://flystream.net/apps",
     "description": "Streaming App / Subreddit / Discord",
@@ -121116,7 +121094,7 @@
     "category": "video",
     "subcategory": "▷ [Educational Torrenting](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_downloading)",
     "domain": "aiostreams.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
