@@ -2882,6 +2882,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠The Listening Room",
+    "url": "https://thelisteningroom.net/",
+    "description": "DJ Mixes / Compilations",
+    "category": "audio",
+    "subcategory": "▷ DJ Mixes / Livesets",
+    "domain": "thelisteningroom.net",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠BassBlog",
     "url": "https://bassblog.pro/",
     "description": "DJ Mixes / Livesets",
@@ -7267,6 +7278,17 @@
     "subcategory": "▷ Audio Players",
     "domain": "snowify.cc",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠rox",
+    "url": "https://rox.music/",
+    "description": "Audio Player / Windows, macOS, Linux / GitHub",
+    "category": "audio",
+    "subcategory": "▷ Audio Players",
+    "domain": "rox.music",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -15752,17 +15774,6 @@
     "is_tip": false
   },
   {
-    "title": "Usenet File Hashes",
-    "url": "https://gist.github.com/4chenz/de3a3490aff19fd72e4fdd9b7dafc8f4",
-    "description": "Link File Hashes",
-    "category": "downloading",
-    "subcategory": "▷ Downloaders",
-    "domain": "gist.github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Real-Debrid",
     "url": "https://real-debrid.com/",
     "description": "Paid / Android Client / Torrent Client / DDL Client",
@@ -17145,6 +17156,17 @@
     "subcategory": "▷ Math",
     "domain": "coolmathgames.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠MathNet",
+    "url": "https://mathnet.mit.edu/",
+    "description": "Math Equations / Problems",
+    "category": "educational",
+    "subcategory": "▷ Math",
+    "domain": "mathnet.mit.edu",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -20588,6 +20610,17 @@
     "subcategory": "▷ World Data",
     "domain": "mkorostoff.github.io",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠CarbonCost",
+    "url": "https://carboncost.me/",
+    "description": "Compare Carbon Emission Costs of Everyday Things",
+    "category": "educational",
+    "subcategory": "▷ World Data",
+    "domain": "carboncost.me",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -30613,7 +30646,7 @@
     "is_tip": false
   },
   {
-    "title": "⁠Anker Launcher",
+    "title": "⁠AnkerGames Launcher",
     "url": "https://ankergames.net/launcher",
     "description": "Game Launcher / Downloader / Achievement Support / Windows, Linux",
     "category": "gaming-tools",
@@ -31308,7 +31341,7 @@
   {
     "title": "Archipelago",
     "url": "https://archipelago.gg/",
-    "description": "Multi-Game Randomizer",
+    "description": "Multi-Game Randomizer / Cross-Game Modification System / Games Sheet",
     "category": "gaming-tools",
     "subcategory": "▷ Game Mods",
     "domain": "archipelago.gg",
@@ -37296,7 +37329,7 @@
     "category": "gaming",
     "subcategory": "▷ Game Repacks",
     "domain": "pm2g.srht.site",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -40387,7 +40420,7 @@
     "category": "gaming",
     "subcategory": "▷ Word Games",
     "domain": "scriptblade.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -43170,7 +43203,7 @@
     "category": "gaming",
     "subcategory": "▷ Racing / Driving",
     "domain": "librecorsa.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -43912,6 +43945,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Jinxed",
+    "url": "https://jinxed.party/",
+    "description": "Multiplayer Trivia Game / Discord",
+    "category": "gaming",
+    "subcategory": "▷ Trivia / Guessing",
+    "domain": "jinxed.party",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Online Jeopardy",
     "url": "https://jeopardy.app",
     "description": "Multiplayer Jeopardy / GitHub",
@@ -43952,6 +43996,17 @@
     "subcategory": "▷ Trivia / Guessing",
     "domain": "guessme.io",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Daily Orbs",
+    "url": "https://dailyorbs.com/",
+    "description": "Daily Trivia Puzzles",
+    "category": "gaming",
+    "subcategory": "▷ Trivia / Guessing",
+    "domain": "dailyorbs.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -56359,17 +56414,6 @@
     "category": "linux-macos",
     "subcategory": "▷ Linux Gaming",
     "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "LuaTools",
-    "url": "https://lua.tools/",
-    "description": "Steam Game Unlocker w/ Multitool, DLC Unlocker + Auto Online Fix / Discord / GitHub",
-    "category": "linux-macos",
-    "subcategory": "▷ Linux Gaming",
-    "domain": "lua.tools",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -74355,7 +74399,7 @@
     "category": "mobile",
     "subcategory": "▷ Android Privacy",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -76725,6 +76769,17 @@
     "is_tip": false
   },
   {
+    "title": "Nexa App",
+    "url": "https://nexa.mov/apps",
+    "description": "Movies / TV / Anime",
+    "category": "mobile",
+    "subcategory": "▷ Android Relaxation",
+    "domain": "nexa.mov",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠Uriel",
     "url": "https://uriel-app.vercel.app/",
     "description": "Movies / TV / Anime / Discord",
@@ -78597,17 +78652,6 @@
   {
     "title": "iOSAppsFree",
     "url": "https://t.me/iOSAppsFree",
-    "description": "Tweaked Apps",
-    "category": "mobile",
-    "subcategory": "▷ Telegram Channels",
-    "domain": "t.me",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "zarzel's workshop",
-    "url": "https://t.me/zarzelworkshop",
     "description": "Tweaked Apps",
     "category": "mobile",
     "subcategory": "▷ Telegram Channels",
@@ -92010,7 +92054,7 @@
     "category": "non-english",
     "subcategory": "▷ Streaming / Phát trực tuyến",
     "domain": "animevietsub.zone",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -92906,13 +92950,13 @@
     "is_tip": false
   },
   {
-    "title": "Microsoft Safety Scanner",
-    "url": "https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download",
-    "description": "On-Demand AV Scanner",
+    "title": "Is It Safe to Download?",
+    "url": "https://rentry.co/is-it-safe-to-download",
+    "description": "Guide to Verifying Links & Files Safely",
     "category": "privacy",
     "subcategory": "▷ [iOS Adblocking](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_ios_adblocking)",
-    "domain": "learn.microsoft.com",
-    "is_new": false,
+    "domain": "rentry.co",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -92923,6 +92967,17 @@
     "category": "privacy",
     "subcategory": "▷ [iOS Adblocking](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_ios_adblocking)",
     "domain": "rifteyy.org",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Microsoft Safety Scanner",
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download",
+    "description": "On-Demand AV Scanner",
+    "category": "privacy",
+    "subcategory": "▷ [iOS Adblocking](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_ios_adblocking)",
+    "domain": "learn.microsoft.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -93517,28 +93572,6 @@
     "category": "privacy",
     "subcategory": "▷ [iOS Privacy](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_ios_privacy)",
     "domain": "onionhop.de",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "tweetXer",
-    "url": "https://github.com/lucahammer/tweetXer",
-    "description": "Delete X.com Posts",
-    "category": "privacy",
-    "subcategory": "▷ [iOS Privacy](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_ios_privacy)",
-    "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "delete-likes-from-x-com.md",
-    "url": "https://gist.github.com/aymericbeaumet/d1d6799a1b765c3c8bc0b675b1a1547d",
-    "description": "Delete X.com Likes / Favorites",
-    "category": "privacy",
-    "subcategory": "▷ [iOS Privacy](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_ios_privacy)",
-    "domain": "gist.github.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -97143,7 +97176,7 @@
   {
     "title": "Loading Artist",
     "url": "https://loadingartist.com/",
-    "description": "Webcomics",
+    "description": "Webcomics / Discord",
     "category": "reading",
     "subcategory": "▷ Comics",
     "domain": "loadingartist.com",
@@ -97154,7 +97187,7 @@
   {
     "title": "⁠Comic Studio",
     "url": "https://comic.studio/browse",
-    "description": "Webcomics",
+    "description": "Webcomics / Discord",
     "category": "reading",
     "subcategory": "▷ Comics",
     "domain": "comic.studio",
@@ -101079,6 +101112,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Mighty Avengers",
+    "url": "https://mightyavengers.net/",
+    "description": "Avengers Comics Database + Summaries",
+    "category": "reading",
+    "subcategory": "▷ Comic Tracking / Databases",
+    "domain": "mightyavengers.net",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "The Webcomic List",
     "url": "https://www.thewebcomiclist.com/",
     "description": "Webcomic Database / Release Tracker",
@@ -104082,13 +104126,13 @@
     "is_tip": false
   },
   {
-    "title": "⁠Twitch Logs",
-    "url": "https://tv.supa.sh/logs",
+    "title": "Lurkology",
+    "url": "https://lurkology.com/",
     "description": "Twitch Chat History / Logs",
     "category": "social-media-tools",
     "subcategory": "▷ YouTube Archiving",
-    "domain": "tv.supa.sh",
-    "is_new": false,
+    "domain": "lurkology.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -104396,6 +104440,17 @@
     "category": "social-media-tools",
     "subcategory": "▷ Twitch Downloaders",
     "domain": "github.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "delete-likes-from-x-com.md",
+    "url": "https://gist.github.com/aymericbeaumet/d1d6799a1b765c3c8bc0b675b1a1547d",
+    "description": "Delete X.com Likes / Favorites",
+    "category": "social-media-tools",
+    "subcategory": "▷ Twitch Downloaders",
+    "domain": "gist.github.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -116166,7 +116221,7 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "plyx.cc",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -117508,7 +117563,7 @@
     "category": "video",
     "subcategory": "▷ Anime Streaming",
     "domain": "anigato.lol",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -117564,6 +117619,17 @@
     "subcategory": "▷ Anime Streaming",
     "domain": "animotvslash.org",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Itasha",
+    "url": "https://itasha.live/",
+    "description": "Sub / Dub / Auto-Next",
+    "category": "video",
+    "subcategory": "▷ Anime Streaming",
+    "domain": "itasha.live",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -118136,6 +118202,17 @@
     "subcategory": "▷ TV Streaming",
     "domain": "twcclassics.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Parade TV",
+    "url": "https://taylor.fyi/parade/",
+    "description": "Macy's Thanksgiving Day Parade Archive (1924 to Now)",
+    "category": "video",
+    "subcategory": "▷ TV Streaming",
+    "domain": "taylor.fyi",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -120373,6 +120450,17 @@
     "is_tip": false
   },
   {
+    "title": "Nexa App",
+    "url": "https://nexa.mov/apps",
+    "description": "Streaming App / Windows, macOS, Linux",
+    "category": "video",
+    "subcategory": "▷ [Educational Downloading](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_downloading)",
+    "domain": "nexa.mov",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠Showberry",
     "url": "https://github.com/Dackerie/showberry",
     "description": "Streaming App / Windows, macOS, Linux",
@@ -121381,6 +121469,17 @@
     "subcategory": "▷ Android TV / Firestick",
     "domain": "github.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Nexa App",
+    "url": "https://nexa.mov/apps",
+    "description": "Streaming App",
+    "category": "video",
+    "subcategory": "▷ Android TV / Firestick",
+    "domain": "nexa.mov",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
