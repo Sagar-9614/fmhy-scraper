@@ -1469,7 +1469,7 @@
     "category": "ai",
     "subcategory": "▷ Voice Removal / Separation",
     "domain": "removevocals.app",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -3416,17 +3416,6 @@
     "category": "audio",
     "subcategory": "▷ Ambient / Relaxation",
     "domain": "flicker-mini.pages.dev",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "QMPlay2",
-    "url": "https://github.com/zaps166/QMPlay2",
-    "description": "Desktop Media / Radio Player",
-    "category": "audio",
-    "subcategory": "▷ Ambient / Relaxation",
-    "domain": "github.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -7084,6 +7073,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠rox",
+    "url": "https://rox.music/",
+    "description": "Audio Player / Windows, macOS, Linux / GitHub",
+    "category": "audio",
+    "subcategory": "▷ Audio Players",
+    "domain": "rox.music",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Audion",
     "url": "https://audionplayer.com/",
     "description": "Plugin-Based Audio Player / Windows, macOS, Linux, Android / Discord / GitHub",
@@ -7131,17 +7131,6 @@
     "title": "MusikCube",
     "url": "https://github.com/clangen/musikcube",
     "description": "Terminal-Based / Windows, macOS, Linux",
-    "category": "audio",
-    "subcategory": "▷ Audio Players",
-    "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "ncmpc++",
-    "url": "https://github.com/ncmpcpp/ncmpcpp",
-    "description": "Terminal-Based / macOS, Linux",
     "category": "audio",
     "subcategory": "▷ Audio Players",
     "domain": "github.com",
@@ -7233,17 +7222,6 @@
     "category": "audio",
     "subcategory": "▷ Audio Players",
     "domain": "snowify.cc",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠rox",
-    "url": "https://rox.music/",
-    "description": "Audio Player / Windows, macOS, Linux / GitHub",
-    "category": "audio",
-    "subcategory": "▷ Audio Players",
-    "domain": "rox.music",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -18255,7 +18233,7 @@
     "category": "educational",
     "subcategory": "▷ Med School",
     "domain": "forums.studentdoctor.net",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -28238,12 +28216,12 @@
   },
   {
     "title": "sist2",
-    "url": "https://github.com/simon987/sist2",
+    "url": "https://github.com/sist2app/sist2",
     "description": "Simple Incremental Search Tool",
     "category": "file-tools",
     "subcategory": "▷ File Searching",
     "domain": "github.com",
-    "is_new": false,
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -29343,7 +29321,7 @@
     "category": "file-tools",
     "subcategory": "▷ P2P Transfer",
     "domain": "file.cafe",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -29977,7 +29955,7 @@
   {
     "title": "Proton Drive",
     "url": "https://proton.me/drive",
-    "description": "5GB / 1 Year / ~$6.66 (3TB Workspace Premium) / Discord / Note",
+    "description": "5GB / 1 Year / ~$6.66 (3TB Workspace Premium) / Discord / Note / GitHub",
     "category": "file-tools",
     "subcategory": "▷ Cloud Storage",
     "domain": "proton.me",
@@ -29999,7 +29977,7 @@
   {
     "title": "Filen",
     "url": "https://filen.io/",
-    "description": "10GB / 3 Months / ~$3.84 (10TB Pro X) / Requires Sign-Up for Sharing",
+    "description": "10GB / 3 Months / ~$3.84 (10TB Pro X) / Requires Sign-Up for Sharing / GitHub",
     "category": "file-tools",
     "subcategory": "▷ Cloud Storage",
     "domain": "filen.io",
@@ -32390,7 +32368,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ History / Preservation",
     "domain": "openlua.cloud",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -32643,7 +32621,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ DLC Unlock / DRM Bypass",
     "domain": "openlua.cloud",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -37105,7 +37083,7 @@
   {
     "title": "ElEnemigos",
     "url": "https://elenemigos.com/",
-    "description": "Download / PW: elenemigos.com / Use Translator / Telegram / Discord",
+    "description": "Download / PW: elenemigos.com / Use Translator / Telegram",
     "category": "gaming",
     "subcategory": "General",
     "domain": "elenemigos.com",
@@ -37813,7 +37791,7 @@
     "category": "gaming",
     "subcategory": "▷ Decomps / Ports",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -39529,7 +39507,7 @@
     "category": "gaming",
     "subcategory": "▷ Playstation ROMs",
     "domain": "ps2chd.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -56590,7 +56568,7 @@
     "category": "linux-macos",
     "subcategory": "▷ Linux Gaming",
     "domain": "splitshotz.github.io",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -60110,17 +60088,6 @@
     "category": "misc",
     "subcategory": "▷ Git Project Indexes",
     "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "OSS Insight",
-    "url": "https://ossinsight.io/",
-    "description": "Project Index",
-    "category": "misc",
-    "subcategory": "▷ Git Project Indexes",
-    "domain": "ossinsight.io",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -68514,7 +68481,7 @@
     "category": "misc",
     "subcategory": "▷ Productivity / Time Tracking",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -70935,6 +70902,17 @@
     "subcategory": "▷ Media / Lore",
     "domain": "quartermaester.info",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Resident Evil Timeline App",
+    "url": "https://residenteviltimelineapp.com/",
+    "description": "Resident Evil Franchise Timeline",
+    "category": "misc",
+    "subcategory": "▷ Media / Lore",
+    "domain": "residenteviltimelineapp.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -74619,7 +74597,7 @@
     "category": "mobile",
     "subcategory": "▷ Android File Tools",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -76243,7 +76221,7 @@
   {
     "title": "⁠Limusic",
     "url": "https://limusic.app/#android",
-    "description": "YouTube Music Player / GitHub",
+    "description": "YouTube Music Player / Discord / GitHub",
     "category": "mobile",
     "subcategory": "▷ YouTube Music",
     "domain": "limusic.app",
@@ -80575,6 +80553,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠GledaiTV",
+    "url": "https://gledaitv.online/",
+    "description": "Live TV",
+    "category": "non-english",
+    "subcategory": "▷ Streaming / Стрийминг",
+    "domain": "gledaitv.online",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "chitanka",
     "url": "https://chitanka.info/",
     "description": "Books",
@@ -84486,7 +84475,7 @@
     "category": "non-english",
     "subcategory": "▷ Downloading",
     "domain": "d3.downloadhub.tw",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -91410,11 +91399,66 @@
     "is_tip": false
   },
   {
+    "title": "BalkanDownload",
+    "url": "https://balkandownload.org/",
+    "description": "Video / Audio / Games / Books / Comics",
+    "category": "non-english",
+    "subcategory": "▷ Downloading",
+    "domain": "balkandownload.org",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "animesrbija",
+    "url": "https://www.animesrbija.com/",
+    "description": "Anime",
+    "category": "non-english",
+    "subcategory": "▷ Streaming",
+    "domain": "animesrbija.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Anime Balkan",
+    "url": "https://animebalkan.org/",
+    "description": "Anime / 1080p",
+    "category": "non-english",
+    "subcategory": "▷ Streaming",
+    "domain": "animebalkan.org",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "gledajcrtace",
+    "url": "https://www.gledajcrtace.rs/",
+    "description": "Dubbed Cartoons",
+    "category": "non-english",
+    "subcategory": "▷ Streaming",
+    "domain": "gledajcrtace.rs",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠RTS Planeta",
+    "url": "https://rtsplaneta.rs/",
+    "description": "Free w/ Ads",
+    "category": "non-english",
+    "subcategory": "▷ Streaming",
+    "domain": "rtsplaneta.rs",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Eniro",
     "url": "https://www.eniro.se/",
     "description": "Search",
     "category": "non-english",
-    "subcategory": "▷ Reading / Leer",
+    "subcategory": "▷ Streaming",
     "domain": "eniro.se",
     "is_new": false,
     "is_broken": false,
@@ -91425,7 +91469,7 @@
     "url": "https://teckensprakslexikon.su.se/",
     "description": "Swedish Sign Language Dictionary",
     "category": "non-english",
-    "subcategory": "▷ Reading / Leer",
+    "subcategory": "▷ Streaming",
     "domain": "teckensprakslexikon.su.se",
     "is_new": false,
     "is_broken": false,
@@ -91531,17 +91575,6 @@
     "is_tip": false
   },
   {
-    "title": "Yabancıdizi",
-    "url": "https://yabancidizi.news/",
-    "description": "Movies / TV / Sub / Dub / 1080p",
-    "category": "non-english",
-    "subcategory": "▷ Streaming / İzleme",
-    "domain": "yabancidizi.news",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "kultfilmler",
     "url": "https://kultfilmler.net/",
     "description": "Movies / TV / Anime",
@@ -91559,17 +91592,6 @@
     "category": "non-english",
     "subcategory": "▷ Streaming / İzleme",
     "domain": "diziyou.one",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Dizibox",
-    "url": "https://www.dizibox.live/",
-    "description": "TV / Sub / 1080p",
-    "category": "non-english",
-    "subcategory": "▷ Streaming / İzleme",
-    "domain": "dizibox.live",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -92609,39 +92631,6 @@
     "is_tip": false
   },
   {
-    "title": "animesrbija",
-    "url": "https://www.animesrbija.com/",
-    "description": "Serbian / Streaming / Anime",
-    "category": "non-english",
-    "subcategory": "▷ Reading / Đọc",
-    "domain": "animesrbija.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Anime Balkan",
-    "url": "https://animebalkan.org/",
-    "description": "Serbian / Streaming / Anime / 1080p",
-    "category": "non-english",
-    "subcategory": "▷ Reading / Đọc",
-    "domain": "animebalkan.org",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "gledajcrtace",
-    "url": "https://www.gledajcrtace.rs/",
-    "description": "Serbian / Dubbed Cartoons",
-    "category": "non-english",
-    "subcategory": "▷ Reading / Đọc",
-    "domain": "gledajcrtace.rs",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Singapore Sign",
     "url": "https://blogs.ntu.edu.sg/sgslsignbank/",
     "description": "Singapore Sign Language Dictionary",
@@ -92924,6 +92913,17 @@
     "subcategory": "▷ DNS Providers",
     "domain": "github.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Control D",
+    "url": "https://controld.com/free-dns",
+    "description": "Control Free DNS / X / Subreddit / Discord",
+    "category": "privacy",
+    "subcategory": "▷ DNS Providers",
+    "domain": "controld.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -94243,7 +94243,7 @@
     "category": "privacy",
     "subcategory": "▷ VPN Server",
     "domain": "tailscale.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -103527,7 +103527,7 @@
     "category": "social-media-tools",
     "subcategory": "▷ Players / Frontends",
     "domain": "pigeonduck.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -103725,7 +103725,7 @@
     "category": "social-media-tools",
     "subcategory": "▷ Playlist Tools",
     "domain": "youtube-playlist-length-calculator.onrender.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -112932,7 +112932,7 @@
     "category": "torrenting",
     "subcategory": "▷ [Audio Sites](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/audio#wiki_.25BA_audio_torrenting)",
     "domain": "sayl.kitaaura.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -113460,17 +113460,6 @@
     "category": "video-tools",
     "subcategory": "▷ Video File Hosts",
     "domain": "anonmp4.to",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "NetU",
-    "url": "https://netu.tv/",
-    "description": "7.5GB / 90 Days (after last view)",
-    "category": "video-tools",
-    "subcategory": "▷ Video File Hosts",
-    "domain": "netu.tv",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -115962,17 +115951,6 @@
     "is_tip": false
   },
   {
-    "title": "Bingr",
-    "url": "https://bingr.st/home",
-    "description": "4k / Dual Audio / External Subs / Ad-Toggle / Discord",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "bingr.st",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "ThugTV",
     "url": "https://thugtv.st",
     "description": "4K / Dual Audio / Ad-Toggle / Telegram / Discord",
@@ -116056,7 +116034,7 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "daoban.lol",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -116111,7 +116089,7 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "shrooms.llc",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -116144,7 +116122,7 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "greyboxtv.stream",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -116298,7 +116276,7 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "subzero.pw",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -116364,7 +116342,7 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "framextv.fun",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -116672,7 +116650,7 @@
     "category": "video",
     "subcategory": "▷ Multi-Server",
     "domain": "yt.vyla.cc",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -118894,7 +118872,7 @@
     "category": "video",
     "subcategory": "▷ Live Sports",
     "domain": "scorezonetv.cv",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -118916,7 +118894,7 @@
     "category": "video",
     "subcategory": "▷ Live Sports",
     "domain": "gurux.sportsguru.st",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -119818,7 +119796,7 @@
     "category": "video",
     "subcategory": "▷ IPTV Players",
     "domain": "d3.downloadhub.tw",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -120467,17 +120445,6 @@
     "category": "video",
     "subcategory": "▷ [Educational Downloading](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_downloading)",
     "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠Auva",
-    "url": "https://gitlab.com/auva-app/Auva",
-    "description": "Streaming App / Windows",
-    "category": "video",
-    "subcategory": "▷ [Educational Downloading](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_downloading)",
-    "domain": "gitlab.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
