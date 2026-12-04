@@ -837,12 +837,12 @@
   },
   {
     "title": "⁠Amuse",
-    "url": "https://github.com/saddam213/AmuseAI",
-    "description": "Desktop App / Local Models / X",
+    "url": "https://www.amuse-ai.com/",
+    "description": "Desktop App / Local Models / GitHub / X",
     "category": "ai",
     "subcategory": "▷ [Grammar Check](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools#wiki_.25B7_grammar_check)",
-    "domain": "github.com",
-    "is_new": false,
+    "domain": "amuse-ai.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -28221,7 +28221,7 @@
     "category": "file-tools",
     "subcategory": "▷ File Searching",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -34210,6 +34210,17 @@
     "is_tip": false
   },
   {
+    "title": "Rusty Pan",
+    "url": "https://github.com/RainbowCookie32/rusty-psn",
+    "description": "Update PS3 Games",
+    "category": "gaming-tools",
+    "subcategory": "▷ Playstation Homebrew",
+    "domain": "github.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠PS2 Scene",
     "url": "https://discord.com/invite/Bd3A7v8",
     "description": "PS2 Homebrew Discord",
@@ -34370,17 +34381,6 @@
     "category": "gaming-tools",
     "subcategory": "▷ Xbox Homebrew",
     "domain": "dbox.tools",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "C-Xbox Tool",
-    "url": "https://gbatemp.net/download/c-xbox-tool.7615/",
-    "description": ".XBE to ISO File Converter",
-    "category": "gaming-tools",
-    "subcategory": "▷ Xbox Homebrew",
-    "domain": "gbatemp.net",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -70912,7 +70912,7 @@
     "category": "misc",
     "subcategory": "▷ Media / Lore",
     "domain": "residenteviltimelineapp.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -74362,7 +74362,7 @@
   {
     "title": "⁠Fieldwatch",
     "url": "https://github.com/OffGridPete/Fieldwatch",
-    "description": "Receive-Only Wi-Fi & Bluetooth LE Observer",
+    "description": "Receive-Only Wi-Fi & Bluetooth LE Observer / X",
     "category": "mobile",
     "subcategory": "▷ Android Privacy",
     "domain": "github.com",
@@ -76627,12 +76627,12 @@
   },
   {
     "title": "⁠SkyStream",
-    "url": "https://github.com/akashdh11/skystream",
-    "description": "Movies / TV / Anime / Discord",
+    "url": "https://skystream.site/",
+    "description": "Movies / TV / Anime / Discord / GitHub",
     "category": "mobile",
     "subcategory": "▷ Android Relaxation",
-    "domain": "github.com",
-    "is_new": false,
+    "domain": "skystream.site",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -76782,7 +76782,7 @@
   {
     "title": "⁠AIOStreams",
     "url": "https://docs.aiostreams.viren070.me/apps/",
-    "description": "Movies / TV / Anime / Debrid or Usenet Required",
+    "description": "Movies / TV / Anime / Debrid or Usenet Required / GitHub",
     "category": "mobile",
     "subcategory": "▷ Android Relaxation",
     "domain": "docs.aiostreams.viren070.me",
@@ -79179,12 +79179,12 @@
   },
   {
     "title": "⁠SkyStream",
-    "url": "https://github.com/akashdh11/skystream",
-    "description": "Movies / TV / Anime / Discord",
+    "url": "https://skystream.site/",
+    "description": "Movies / TV / Anime / Discord / GitHub",
     "category": "mobile",
     "subcategory": "▷ iOS Relaxation",
-    "domain": "github.com",
-    "is_new": false,
+    "domain": "skystream.site",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -80559,7 +80559,7 @@
     "category": "non-english",
     "subcategory": "▷ Streaming / Стрийминг",
     "domain": "gledaitv.online",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -91449,7 +91449,7 @@
     "category": "non-english",
     "subcategory": "▷ Streaming",
     "domain": "rtsplaneta.rs",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -92923,7 +92923,7 @@
     "category": "privacy",
     "subcategory": "▷ DNS Providers",
     "domain": "controld.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -94239,7 +94239,7 @@
   {
     "title": "⁠tailcat",
     "url": "https://tailscale.com/tailcat",
-    "description": "Tailscale P2P WireGuard Tunnel / GitHuby",
+    "description": "Tailscale P2P WireGuard Tunnel / GitHub",
     "category": "privacy",
     "subcategory": "▷ VPN Server",
     "domain": "tailscale.com",
@@ -116271,12 +116271,12 @@
   },
   {
     "title": "SubZero",
-    "url": "https://subzero.pw/",
+    "url": "https://subzero.pw/home",
     "description": "4K / Dual Audio / Popup + Redirect Free",
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "subzero.pw",
-    "is_new": false,
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -120385,12 +120385,12 @@
   },
   {
     "title": "⁠SkyStream",
-    "url": "https://github.com/akashdh11/skystream",
-    "description": "Streaming App / Extension-Based / Windows, macOS, Linux / Discord",
+    "url": "https://skystream.site/",
+    "description": "Streaming App / Extension-Based / Windows, macOS, Linux / Discord / GitHub",
     "category": "video",
     "subcategory": "▷ [Educational Downloading](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_downloading)",
-    "domain": "github.com",
-    "is_new": false,
+    "domain": "skystream.site",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -120463,7 +120463,7 @@
   {
     "title": "⁠AIOStreams",
     "url": "https://aiostreams.org/",
-    "description": "Streaming App / Debrid or Usenet Required / Windows, macOS, Linux",
+    "description": "Streaming App / Debrid or Usenet Required / Windows, macOS, Linux / GitHub",
     "category": "video",
     "subcategory": "▷ [Educational Downloading](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_downloading)",
     "domain": "aiostreams.org",
@@ -120682,12 +120682,12 @@
   },
   {
     "title": "⁠SkyStream",
-    "url": "https://github.com/akashdh11/skystream",
-    "description": "Torrent Streaming App / Stremio Addon Support / Discord",
+    "url": "https://skystream.site/",
+    "description": "Torrent Streaming App / Stremio Addon Support / Discord / GitHub",
     "category": "video",
     "subcategory": "▷ [iOS Streaming](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25BA_ios_streaming)",
-    "domain": "github.com",
-    "is_new": false,
+    "domain": "skystream.site",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -121145,7 +121145,7 @@
   {
     "title": "⁠AIOStreams",
     "url": "https://aiostreams.org/",
-    "description": "Streaming App / Debrid or Usenet Required",
+    "description": "Streaming App / Debrid or Usenet Required / GitHub",
     "category": "video",
     "subcategory": "▷ [Educational Torrenting](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_downloading)",
     "domain": "aiostreams.org",
@@ -121430,12 +121430,12 @@
   },
   {
     "title": "⁠SkyStream",
-    "url": "https://github.com/akashdh11/skystream",
-    "description": "Streaming App / Extension Based / Discord",
+    "url": "https://skystream.site/",
+    "description": "Streaming App / Discord / GitHub",
     "category": "video",
     "subcategory": "▷ Android TV / Firestick",
-    "domain": "github.com",
-    "is_new": false,
+    "domain": "skystream.site",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
