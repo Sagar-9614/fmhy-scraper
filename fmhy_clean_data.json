@@ -88,6 +88,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠StepFun",
+    "url": "https://studio.stepfun.ai/",
+    "description": "Step 5 / Unlimited",
+    "category": "ai",
+    "subcategory": "▷ Official Model Sites",
+    "domain": "studio.stepfun.ai",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Claude",
     "url": "https://claude.ai/",
     "description": "Claude Sonnet 5.5 / Claude Haiku 5.5 / Requires Sign-Up + Sometimes Phone  / Add Features / Resources / Learning, 2 / Usage Tracker / Subreddit / Discord",
@@ -842,7 +853,7 @@
     "category": "ai",
     "subcategory": "▷ [Grammar Check](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools#wiki_.25B7_grammar_check)",
     "domain": "amuse-ai.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -1690,6 +1701,17 @@
     "subcategory": "▷ AI Prompts",
     "domain": "github.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠AgentCraft",
+    "url": "https://agentcraft.dev/en/prompts/",
+    "description": "Prompt Directory",
+    "category": "ai",
+    "subcategory": "▷ AI Prompts",
+    "domain": "agentcraft.dev",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -4611,7 +4633,7 @@
   {
     "title": "⁠Lossless Music Download",
     "url": "https://flac.music.hi.cn/",
-    "description": "Kuwo / MP3 / FLAC / Use Translator",
+    "description": "Kuwo / MP3 / FLAC / PW: 白拿好礼 / Use Translator",
     "category": "audio",
     "subcategory": "▷ Audio Ripping Sites",
     "domain": "flac.music.hi.cn",
@@ -4682,6 +4704,17 @@
     "subcategory": "▷ Audio Ripping Tools",
     "domain": "github.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠loudl",
+    "url": "https://loudl.top/",
+    "description": "Tidal / Bandcamp / SoundCloud",
+    "category": "audio",
+    "subcategory": "▷ Audio Ripping Tools",
+    "domain": "loudl.top",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -7163,7 +7196,7 @@
   {
     "title": "Harmonoid",
     "url": "https://harmonoid.com/",
-    "description": "Audio Player / Windows, macOS, Linux, Android / Discord / GitHub",
+    "description": "Audio Player / Windows, macOS, Linux, Android / GitHub",
     "category": "audio",
     "subcategory": "▷ Audio Players",
     "domain": "harmonoid.com",
@@ -10061,6 +10094,17 @@
     "subcategory": "▷ API Tools",
     "domain": "hiddenpalace.org",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Interface In Game",
+    "url": "https://interfaceingame.com/",
+    "description": "Game Interface Design Inspiration",
+    "category": "developer-tools",
+    "subcategory": "▷ API Tools",
+    "domain": "interfaceingame.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -14636,17 +14680,6 @@
     "category": "developer-tools",
     "subcategory": "▷ Web Security",
     "domain": "webauthn.guide",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Hydra",
-    "url": "https://github.com/ory/hydra",
-    "description": "OAuth 2.0 Server / OpenID Connect Provider",
-    "category": "developer-tools",
-    "subcategory": "▷ Web Security",
-    "domain": "github.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -23331,17 +23364,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠VNClub",
-    "url": "https://vnclub.org/",
-    "description": "Learn Japanese via Visual Novels",
-    "category": "educational",
-    "subcategory": "▷ Japanese",
-    "domain": "vnclub.org",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "OJAD",
     "url": "https://www.gavo.t.u-tokyo.ac.jp/ojad/eng/pages/home",
     "description": "Japanese Accent Dictionary",
@@ -23920,17 +23942,6 @@
     "category": "educational",
     "subcategory": "▷ Sign Languages",
     "domain": "helpinghands.gg",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Signbank",
-    "url": "https://auslan.org.au/",
-    "description": "Australian Sign Language Dictionary",
-    "category": "educational",
-    "subcategory": "▷ Sign Languages",
-    "domain": "auslan.org.au",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -29282,6 +29293,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Linx",
+    "url": "https://linx.sny.sh/",
+    "description": "25GB / Forever / GitHub",
+    "category": "file-tools",
+    "subcategory": "▷ P2P Transfer",
+    "domain": "linx.sny.sh",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "DataNodes",
     "url": "https://datanodes.to/",
     "description": "5GB / 5 Days (After Last Download) / 25GB / 7 Days After Last Download (w/ Account) / Use uBlock / Discord",
@@ -29656,17 +29678,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠2share",
-    "url": "https://2share.su/",
-    "description": "2GB / Forever",
-    "category": "file-tools",
-    "subcategory": "▷ P2P Transfer",
-    "domain": "2share.su",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "⁠Basepic",
     "url": "https://basepic.com/",
     "description": "2GB / Forever",
@@ -29882,6 +29893,17 @@
     "category": "file-tools",
     "subcategory": "▷ P2P Transfer",
     "domain": "dropmb.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠2share",
+    "url": "https://2share.su/",
+    "description": "500MB / Forever",
+    "category": "file-tools",
+    "subcategory": "▷ P2P Transfer",
+    "domain": "2share.su",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -30466,6 +30488,17 @@
     "subcategory": "General",
     "domain": "miicharacters.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Mii Renderer",
+    "url": "https://mii-unsecure.ariankordi.net/",
+    "description": "Web Mii Renderer",
+    "category": "gaming-tools",
+    "subcategory": "General",
+    "domain": "mii-unsecure.ariankordi.net",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -32560,13 +32593,13 @@
     "is_tip": false
   },
   {
-    "title": "⁠SmokeAPI",
-    "url": "https://github.com/acidicoala/SmokeAPI",
+    "title": "Smoke",
+    "url": "https://github.com/acidicoala/Smoke",
     "description": "Steam DLC Unlocker",
     "category": "gaming-tools",
     "subcategory": "▷ DLC Unlock / DRM Bypass",
     "domain": "github.com",
-    "is_new": false,
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -32819,17 +32852,6 @@
     "category": "gaming-tools",
     "subcategory": "▷ Steam Workshop Downloaders",
     "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Wallpaper Engine Workshop Downloader",
-    "url": "https://gitlab.com/steamautocracks/wallpaperengineworkshopdownloader",
-    "description": "",
-    "category": "gaming-tools",
-    "subcategory": "▷ Steam Workshop Downloaders",
-    "domain": "gitlab.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -33391,17 +33413,6 @@
     "category": "gaming-tools",
     "subcategory": "▷ Multiplayer Servers",
     "domain": "fxpgunz.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠Tekken 6 Native Online",
-    "url": "https://github.com/Ekspym/Tekken6-native-online/",
-    "description": "Tekken 6 Port / Multiplayer Revival",
-    "category": "gaming-tools",
-    "subcategory": "▷ Multiplayer Servers",
-    "domain": "github.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -34166,6 +34177,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠ProsperoStore",
+    "url": "https://github.com/darkxex/ProsperoStore/",
+    "description": "PS5 Homebrew Store / Web Version",
+    "category": "gaming-tools",
+    "subcategory": "▷ Playstation Homebrew",
+    "domain": "github.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "r/PS4Homebrew",
     "url": "https://www.reddit.com/r/ps4homebrew/",
     "description": "PS4 Homebrew Subreddit",
@@ -34216,7 +34238,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ Playstation Homebrew",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -37026,6 +37048,61 @@
     "is_tip": false
   },
   {
+    "title": "DBDVault",
+    "url": "https://dbdvault.com/",
+    "description": "Builds / Tier Lists / Challenge Trackers",
+    "category": "gaming-tools",
+    "subcategory": "▷ Dead by Daylight Tools",
+    "domain": "dbdvault.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Official Stats Tracker",
+    "url": "https://stats.deadbydaylight.com/",
+    "description": "Personal Stats / Match History / Sign-Up Required",
+    "category": "gaming-tools",
+    "subcategory": "▷ Dead by Daylight Tools",
+    "domain": "stats.deadbydaylight.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "DBD Randomizer",
+    "url": "https://dbd-rando.com/",
+    "description": "Character / Loadout Randomizer",
+    "category": "gaming-tools",
+    "subcategory": "▷ Dead by Daylight Tools",
+    "domain": "dbd-rando.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "AllMyPerks",
+    "url": "https://allmyperks.com/",
+    "description": "Perk Database / Map Layouts / Quizzes",
+    "category": "gaming-tools",
+    "subcategory": "▷ Dead by Daylight Tools",
+    "domain": "allmyperks.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "DBDLeague",
+    "url": "https://www.dbdleague.com/",
+    "description": "Competitive DBD / Esports Tournaments",
+    "category": "gaming-tools",
+    "subcategory": "▷ Dead by Daylight Tools",
+    "domain": "dbdleague.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "g4u",
     "url": "https://g4u.to/",
     "description": "Download / PW: 404",
@@ -37314,7 +37391,7 @@
   {
     "title": "⁠KRU-ON",
     "url": "https://kruon.net/",
-    "description": "Horror Games",
+    "description": "Horror Games / Discord",
     "category": "gaming",
     "subcategory": "▷ [Mac Games](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/linux#wiki_.25B7_mac_gaming)",
     "domain": "kruon.net",
@@ -42031,17 +42108,6 @@
     "is_tip": false
   },
   {
-    "title": "UB66",
-    "url": "https://ub66.vercel.app/",
-    "description": "Browser Game Aggregator / Gmail Design",
-    "category": "gaming",
-    "subcategory": "▷ Multi-Game Sites",
-    "domain": "ub66.vercel.app",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Spatial",
     "url": "https://www.spatial.io/",
     "description": "3D Browser Games",
@@ -45892,17 +45958,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠3D Gif Maker",
-    "url": "https://www.3dgifmaker.com/",
-    "description": "Online GIF Tools / Discord",
-    "category": "image-tools",
-    "subcategory": "▷ GIF Tools",
-    "domain": "3dgifmaker.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "⁠PicMix",
     "url": "https://www.picmix.com/",
     "description": "Glitter Style GIF Creator",
@@ -49027,6 +49082,17 @@
     "is_tip": false
   },
   {
+    "title": "YourImageShare",
+    "url": "https://yourimageshare.com/",
+    "description": "200MB / Forever",
+    "category": "image-tools",
+    "subcategory": "▷ Image Hosts",
+    "domain": "yourimageshare.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "i",
     "url": "https://tikolu.net/i/",
     "description": "8MB / Forever",
@@ -49040,21 +49106,10 @@
   {
     "title": "IMGPile",
     "url": "https://imgpile.com/",
-    "description": "100MB / Forever",
+    "description": "97MB / Forever",
     "category": "image-tools",
     "subcategory": "▷ Image Hosts",
     "domain": "imgpile.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "YourImageShare",
-    "url": "https://yourimageshare.com/",
-    "description": "100MB / Forever",
-    "category": "image-tools",
-    "subcategory": "▷ Image Hosts",
-    "domain": "yourimageshare.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -49150,7 +49205,7 @@
   {
     "title": "Pikky",
     "url": "https://pikky.net/",
-    "description": "20MB / Forever",
+    "description": "19.5MB / Forever",
     "category": "image-tools",
     "subcategory": "▷ Image Hosts",
     "domain": "pikky.net",
@@ -49650,6 +49705,17 @@
     "subcategory": "▷ Network Tools",
     "domain": "netbalancer.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠TMAC",
+    "url": "https://technitium.com/tmac/",
+    "description": "MAC Address Changer",
+    "category": "internet-tools",
+    "subcategory": "▷ Network Tools",
+    "domain": "technitium.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -54214,17 +54280,6 @@
     "category": "internet-tools",
     "subcategory": "▷ Archive Services",
     "domain": "dmdev.it",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "MarkdownDown",
-    "url": "https://markdowndown.vercel.app/",
-    "description": "Download Web Pages as Markdown Files",
-    "category": "internet-tools",
-    "subcategory": "▷ Web Archiving Tools",
-    "domain": "markdowndown.vercel.app",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -59094,7 +59149,7 @@
   {
     "title": "LinkLiar",
     "url": "https://halo.github.io/LinkLiar/",
-    "description": "Spoof MAC Address",
+    "description": "MAC Address Changer",
     "category": "linux-macos",
     "subcategory": "▷ Mac Adblock / Privacy",
     "domain": "halo.github.io",
@@ -59708,17 +59763,6 @@
     "is_tip": false
   },
   {
-    "title": "superfile",
-    "url": "https://superfile.dev/",
-    "description": "Terminal File Manager / GitHub",
-    "category": "linux-macos",
-    "subcategory": "▷ File Tools",
-    "domain": "superfile.dev",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "macFUSE",
     "url": "https://macfuse.github.io/",
     "description": "Mac File Integration / GitHub",
@@ -59769,17 +59813,6 @@
     "category": "linux-macos",
     "subcategory": "▷ File Tools",
     "domain": "transnomino.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "FlyingCarpet",
-    "url": "https://github.com/spieglt/FlyingCarpet",
-    "description": "Cross-Platform AirDrop / Guide",
-    "category": "linux-macos",
-    "subcategory": "▷ File Tools",
-    "domain": "github.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -65274,6 +65307,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠End Overdose",
+    "url": "https://endoverdose.net/courses/",
+    "description": "Opioid Overdose Prevention & Response Courses",
+    "category": "misc",
+    "subcategory": "▷ Detoxing / Sobriety",
+    "domain": "endoverdose.net",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Sobriety",
     "url": "https://github.com/KiARC/Sobriety",
     "description": "Sobriety Tracker",
@@ -68134,6 +68178,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Jellykit",
+    "url": "https://jellykit.site/",
+    "description": "Image / Text / Code / PDF",
+    "category": "misc",
+    "subcategory": "▷ Multi Tool Sites",
+    "domain": "jellykit.site",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Private.coffee",
     "url": "https://private.coffee/services.html",
     "description": "Text / Code",
@@ -69135,6 +69190,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Banner Depot 2000",
+    "url": "https://www.banner-depot-2000.net/",
+    "description": "90s-Early 2000s Web Ad Banner Archive",
+    "category": "misc",
+    "subcategory": "▷ Image / Video",
+    "domain": "banner-depot-2000.net",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "r/Place Atlas",
     "url": "https://place-atlas.stefanocoding.me/",
     "description": "r/Place Info",
@@ -69597,9 +69663,240 @@
     "is_tip": false
   },
   {
+    "title": "⁠Beat Battle",
+    "url": "https://beat-battle.net/",
+    "description": "Browser Beat Battle Game",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "beat-battle.net",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Gesture Synth",
+    "url": "https://gesturesynth.com/",
+    "description": "Interactive Gesture-Based Audio Synth",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "gesturesynth.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Typatone",
+    "url": "https://www.typatone.com/",
+    "description": "Play Music by Typing",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "typatone.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Blossom",
+    "url": "https://blossom.alexbainter.com/",
+    "description": "Create Sounds via Clicks",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "blossom.alexbainter.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Drawing Garden",
+    "url": "https://drawing.garden/",
+    "description": "Create Sounds via Mouse Movement",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "drawing.garden",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Fractal Sound Explorer",
+    "url": "https://codeparade.itch.io/fractal-sound-explorer",
+    "description": "Create Sounds via Fractals",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "codeparade.itch.io",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Corruption Loops",
+    "url": "https://corruptionloops.alexbainter.com/",
+    "description": "Generative Unique Ambient Music",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "corruptionloops.alexbainter.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Abundant Music",
+    "url": "https://pernyblom.github.io/abundant-music/",
+    "description": "Procedural Music Editor",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "pernyblom.github.io",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠BlokDust 2",
+    "url": "https://blokdust.funputs.com/",
+    "description": "Build Instruments & Self-Playing Music",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "blokdust.funputs.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "typedrummer",
+    "url": "http://typedrummer.com/",
+    "description": "Drum by Typing",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "typedrummer.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Soundscape",
+    "url": "https://soundscape.world/",
+    "description": "Soundscape Builder / Visualizer",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "soundscape.world",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "MikuTap",
+    "url": "https://aidn.jp/mikutap/",
+    "description": "Click to Make Sounds / Graphics",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "aidn.jp",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Patatap",
+    "url": "https://www.patatap.com/",
+    "description": "Type to Create Melodies / Moving Shapes",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "patatap.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Touch Pianist",
+    "url": "http://touchpianist.com/",
+    "description": "Magical Piano App",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "touchpianist.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "A.I. DUET",
+    "url": "https://experiments.withgoogle.com/ai/ai-duet/view/",
+    "description": "AI Piano Duet",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "experiments.withgoogle.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Pianos.pub",
+    "url": "https://pianos.pub/",
+    "description": "Find Public Pianos",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "pianos.pub",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Viola the Bird",
+    "url": "https://artsandculture.google.com/experiment/viola-the-bird/nAEJVwNkp-FnrQ?cp",
+    "description": "Browser Cello",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "artsandculture.google.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "DJ Phonetic",
+    "url": "https://djphonetic.brianfoo.com/",
+    "description": "Historical Speech Beatboxing",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "djphonetic.brianfoo.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "bongo.cat",
+    "url": "https://bongo.cat/",
+    "description": "Become Bongo Cat",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "bongo.cat",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "ambient.garden",
+    "url": "https://ambient.garden/",
+    "description": "3D Audio Landscape",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "ambient.garden",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "audio visual generator",
+    "url": "https://fredericbriolet.com/avg/",
+    "description": "Visual Audio Generator",
+    "category": "misc",
+    "subcategory": "▷ Music / Audio",
+    "domain": "fredericbriolet.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠your ai slop bores me",
     "url": "https://youraislopbores.me/",
-    "description": "Interactive Human AI Roleplaying / Discord",
+    "description": "Interactive Human AI Roleplaying",
     "category": "misc",
     "subcategory": "▷ Interactive",
     "domain": "youraislopbores.me",
@@ -70274,226 +70571,6 @@
     "category": "misc",
     "subcategory": "▷ Interactive",
     "domain": "codepen.io",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠Beat Battle",
-    "url": "https://beat-battle.net/",
-    "description": "Browser Beat Battle Game",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "beat-battle.net",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Pianos.pub",
-    "url": "https://pianos.pub/",
-    "description": "Find Public Pianos",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "pianos.pub",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠Gesture Synth",
-    "url": "https://gesturesynth.com/",
-    "description": "Interactive Gesture-Based Audio Synth",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "gesturesynth.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Typatone",
-    "url": "https://www.typatone.com/",
-    "description": "Play Music by Typing",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "typatone.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Blossom",
-    "url": "https://blossom.alexbainter.com/",
-    "description": "Create Sounds via Clicks",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "blossom.alexbainter.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Drawing Garden",
-    "url": "https://drawing.garden/",
-    "description": "Create Sounds via Mouse Movement",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "drawing.garden",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Fractal Sound Explorer",
-    "url": "https://codeparade.itch.io/fractal-sound-explorer",
-    "description": "Create Sounds via Fractals",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "codeparade.itch.io",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Corruption Loops",
-    "url": "https://corruptionloops.alexbainter.com/",
-    "description": "Generative Unique Ambient Music",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "corruptionloops.alexbainter.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Abundant Music",
-    "url": "https://pernyblom.github.io/abundant-music/",
-    "description": "Procedural Music Editor",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "pernyblom.github.io",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "typedrummer",
-    "url": "http://typedrummer.com/",
-    "description": "Drum by Typing",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "typedrummer.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Soundscape",
-    "url": "https://soundscape.world/",
-    "description": "Builder / Visualizer",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "soundscape.world",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "MikuTap",
-    "url": "https://aidn.jp/mikutap/",
-    "description": "Click to Make Sounds / Graphics",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "aidn.jp",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Patatap",
-    "url": "https://www.patatap.com/",
-    "description": "Type to Create Melodies / Moving Shapes",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "patatap.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Touch Pianist",
-    "url": "http://touchpianist.com/",
-    "description": "Magical Piano App",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "touchpianist.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "A.I. DUET",
-    "url": "https://experiments.withgoogle.com/ai/ai-duet/view/",
-    "description": "AI Piano Duet",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "experiments.withgoogle.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "DJ Phonetic",
-    "url": "https://djphonetic.brianfoo.com/",
-    "description": "Historical Speech Beatboxing",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "djphonetic.brianfoo.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Viola the Bird",
-    "url": "https://artsandculture.google.com/experiment/viola-the-bird/nAEJVwNkp-FnrQ?cp",
-    "description": "Browser Cello",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "artsandculture.google.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "bongo.cat",
-    "url": "https://bongo.cat/",
-    "description": "Become Bongo Cat",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "bongo.cat",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "ambient.garden",
-    "url": "https://ambient.garden/",
-    "description": "3D Audio Landscape",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "ambient.garden",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "audio visual generator",
-    "url": "https://fredericbriolet.com/avg/",
-    "description": "Visual Audio Generator",
-    "category": "misc",
-    "subcategory": "▷ Interactive",
-    "domain": "fredericbriolet.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -71286,17 +71363,6 @@
     "category": "misc",
     "subcategory": "▷ Live Cameras",
     "domain": "livecamcroatia.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠TrafficVision",
-    "url": "https://trafficvision.live/",
-    "description": "Live Traffic Cams",
-    "category": "misc",
-    "subcategory": "▷ Live Cameras",
-    "domain": "trafficvision.live",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -72591,7 +72657,7 @@
   {
     "title": "Zygisk Detach",
     "url": "https://github.com/j-hc/zygisk-detach",
-    "description": "Detach APKs from Google Play Store / Telegram",
+    "description": "Detach APKs from Google Play Store",
     "category": "mobile",
     "subcategory": "▷ APK Tools",
     "domain": "github.com",
@@ -75867,17 +75933,6 @@
     "is_tip": false
   },
   {
-    "title": "Mangayomi",
-    "url": "https://github.com/kodjodevf/mangayomi",
-    "description": "Manga Reader / Discord",
-    "category": "mobile",
-    "subcategory": "▷ Android Manga",
-    "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "⁠Xangetsu",
     "url": "https://projectjust.xyz/xangetsu",
     "description": "Manga Reader",
@@ -75900,155 +75955,12 @@
     "is_tip": false
   },
   {
-    "title": "Spotify (official)",
-    "url": "https://play.google.com/store/apps/details?id=com.spotify.music",
-    "description": "Spotify App / Warning",
-    "category": "mobile",
-    "subcategory": "▷ Android Manga",
-    "domain": "play.google.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Murglar",
-    "url": "https://murglar.app/",
-    "description": "Multi-Site Audio Downloader",
-    "category": "mobile",
-    "subcategory": "▷ Android Manga",
-    "domain": "murglar.app",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "⁠LibrePods",
     "url": "https://github.com/kavishdevar/librepods",
     "description": "Add AirPod Features to Android / Root Requirements",
     "category": "mobile",
     "subcategory": "▷ Android Manga",
     "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "NewPipe",
-    "url": "https://newpipe.net/",
-    "description": "Multi-Platform Streaming / Backup Convert/Merge / GitHub",
-    "category": "mobile",
-    "subcategory": "▷ Android Manga",
-    "domain": "newpipe.net",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Redomi",
-    "url": "https://github.com/acszo/Redomi/",
-    "description": "Multi-Platform Streaming",
-    "category": "mobile",
-    "subcategory": "▷ Android Manga",
-    "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Echo",
-    "url": "https://echomusicdocs.vercel.app/",
-    "description": "Multi-Platform Streaming / Discord / GitHub",
-    "category": "mobile",
-    "subcategory": "▷ Android Manga",
-    "domain": "echomusicdocs.vercel.app",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "BeatBoss",
-    "url": "https://beatboss.thevolecitor.qzz.io/",
-    "description": "Multi-Platform Streaming / Discord / GitHub",
-    "category": "mobile",
-    "subcategory": "▷ Android Manga",
-    "domain": "beatboss.thevolecitor.qzz.io",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠Eclipse",
-    "url": "https://eclipsemusic.app/",
-    "description": "Multi-Platform Streaming / Discord",
-    "category": "mobile",
-    "subcategory": "▷ Android Manga",
-    "domain": "eclipsemusic.app",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠Shimu",
-    "url": "https://help.shiopa.com/docs/shimu#get-shimu",
-    "description": "Streaming",
-    "category": "mobile",
-    "subcategory": "▷ Android Manga",
-    "domain": "help.shiopa.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Octave",
-    "url": "https://octavestreaming.com/download",
-    "description": "Streaming / Lossless / Requires Discord / Discord",
-    "category": "mobile",
-    "subcategory": "▷ Android Manga",
-    "domain": "octavestreaming.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "SoundCloud",
-    "url": "https://play.google.com/store/apps/details?id=com.soundcloud.android",
-    "description": "Streaming",
-    "category": "mobile",
-    "subcategory": "▷ Android Manga",
-    "domain": "play.google.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Soundbound App",
-    "url": "https://soundbound.app/",
-    "description": "Streaming / Download / Telegram",
-    "category": "mobile",
-    "subcategory": "▷ Android Manga",
-    "domain": "soundbound.app",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Trebel",
-    "url": "https://home.trebel.io/",
-    "description": "Streaming",
-    "category": "mobile",
-    "subcategory": "▷ Android Manga",
-    "domain": "home.trebel.io",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Deezer",
-    "url": "https://play.google.com/store/apps/details?id=deezer.android.app",
-    "description": "Streaming / Availability",
-    "category": "mobile",
-    "subcategory": "▷ Android Manga",
-    "domain": "play.google.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -76082,17 +75994,6 @@
     "category": "mobile",
     "subcategory": "▷ Android Manga",
     "domain": "play.google.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠QuickBuds",
-    "url": "https://github.com/spizganed/QuickBuds",
-    "description": "Wireless Earbud Manager + Equalizer",
-    "category": "mobile",
-    "subcategory": "▷ Android Manga",
-    "domain": "github.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -76219,6 +76120,138 @@
     "is_tip": false
   },
   {
+    "title": "NewPipe",
+    "url": "https://newpipe.net/",
+    "description": "Multi-Platform Streaming / Backup Convert/Merge / GitHub",
+    "category": "mobile",
+    "subcategory": "▷ Android Music Streaming",
+    "domain": "newpipe.net",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Redomi",
+    "url": "https://github.com/acszo/Redomi/",
+    "description": "Multi-Platform Streaming",
+    "category": "mobile",
+    "subcategory": "▷ Android Music Streaming",
+    "domain": "github.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Echo",
+    "url": "https://echomusicdocs.vercel.app/",
+    "description": "Multi-Platform Streaming / Discord / GitHub",
+    "category": "mobile",
+    "subcategory": "▷ Android Music Streaming",
+    "domain": "echomusicdocs.vercel.app",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Spotify (official)",
+    "url": "https://play.google.com/store/apps/details?id=com.spotify.music",
+    "description": "Spotify App / Warning",
+    "category": "mobile",
+    "subcategory": "▷ Android Music Streaming",
+    "domain": "play.google.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "BeatBoss",
+    "url": "https://beatboss.thevolecitor.qzz.io/",
+    "description": "Multi-Platform Streaming / Discord / GitHub",
+    "category": "mobile",
+    "subcategory": "▷ Android Music Streaming",
+    "domain": "beatboss.thevolecitor.qzz.io",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Eclipse",
+    "url": "https://eclipsemusic.app/",
+    "description": "Multi-Platform Streaming / Discord",
+    "category": "mobile",
+    "subcategory": "▷ Android Music Streaming",
+    "domain": "eclipsemusic.app",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Shimu",
+    "url": "https://help.shiopa.com/docs/shimu#get-shimu",
+    "description": "Streaming",
+    "category": "mobile",
+    "subcategory": "▷ Android Music Streaming",
+    "domain": "help.shiopa.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Octave",
+    "url": "https://octavestreaming.com/download",
+    "description": "Streaming / Lossless / Requires Discord / Discord",
+    "category": "mobile",
+    "subcategory": "▷ Android Music Streaming",
+    "domain": "octavestreaming.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "SoundCloud",
+    "url": "https://play.google.com/store/apps/details?id=com.soundcloud.android",
+    "description": "Streaming",
+    "category": "mobile",
+    "subcategory": "▷ Android Music Streaming",
+    "domain": "play.google.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Soundbound App",
+    "url": "https://soundbound.app/",
+    "description": "Streaming / Download / Telegram",
+    "category": "mobile",
+    "subcategory": "▷ Android Music Streaming",
+    "domain": "soundbound.app",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Trebel",
+    "url": "https://home.trebel.io/",
+    "description": "Streaming",
+    "category": "mobile",
+    "subcategory": "▷ Android Music Streaming",
+    "domain": "home.trebel.io",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Deezer",
+    "url": "https://play.google.com/store/apps/details?id=deezer.android.app",
+    "description": "Streaming / Availability",
+    "category": "mobile",
+    "subcategory": "▷ Android Music Streaming",
+    "domain": "play.google.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠Limusic",
     "url": "https://limusic.app/#android",
     "description": "YouTube Music Player / Discord / GitHub",
@@ -76324,6 +76357,17 @@
     "category": "mobile",
     "subcategory": "▷ YouTube Music",
     "domain": "github.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Murglar",
+    "url": "https://murglar.app/",
+    "description": "Multi-Site Audio Downloader",
+    "category": "mobile",
+    "subcategory": "▷ Android Music Downloaders",
+    "domain": "murglar.app",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -76632,7 +76676,7 @@
     "category": "mobile",
     "subcategory": "▷ Android Relaxation",
     "domain": "skystream.site",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -77242,6 +77286,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Swipterm",
+    "url": "https://github.com/swipt-automation/Swipterm",
+    "description": "Linux Environment & Ghostty-Based Terminal",
+    "category": "mobile",
+    "subcategory": "▷ Android YouTube Apps",
+    "domain": "github.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠Husk",
     "url": "https://github.com/Leviidev/Husk",
     "description": "Run Android APKs on iOS",
@@ -77304,6 +77359,17 @@
     "subcategory": "▷ Android YouTube Apps",
     "domain": "dhinakg.github.io",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠GetMoreRam",
+    "url": "https://github.com/hugeBlack/GetMoreRam",
+    "description": "Enables Increased Memory Limit for Sideloaded Apps",
+    "category": "mobile",
+    "subcategory": "▷ Android YouTube Apps",
+    "domain": "github.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -78287,6 +78353,17 @@
     "is_tip": false
   },
   {
+    "title": "NexStore",
+    "url": "https://sideloading.net/nexstore/",
+    "description": "App Signer / Fork of Feather / GitHub",
+    "category": "mobile",
+    "subcategory": "▷ iOS Sideloading",
+    "domain": "sideloading.net",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "SignTools",
     "url": "https://github.com/SignTools/SignTools",
     "description": "Self-Hosted App Signer",
@@ -78304,6 +78381,17 @@
     "category": "mobile",
     "subcategory": "▷ iOS Sideloading",
     "domain": "github.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "DNSecure",
+    "url": "https://apps.apple.com/en/app/dnsecure/id1533413232",
+    "description": "Adblocker / GitHub",
+    "category": "mobile",
+    "subcategory": "▷ iOS Adblocking",
+    "domain": "apps.apple.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -79184,7 +79272,7 @@
     "category": "mobile",
     "subcategory": "▷ iOS Relaxation",
     "domain": "skystream.site",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -79558,17 +79646,6 @@
     "category": "mobile",
     "subcategory": "▷ iOS YouTube Apps",
     "domain": "manatan.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Mangayomi",
-    "url": "https://github.com/kodjodevf/mangayomi",
-    "description": "Manga Reader / Discord",
-    "category": "mobile",
-    "subcategory": "▷ iOS YouTube Apps",
-    "domain": "github.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -90312,7 +90389,7 @@
   {
     "title": "Cinezo",
     "url": "https://www.cinezo.st/",
-    "description": "Movies / TV / Anime / Auto-Next / Watch Parties / Discord",
+    "description": "Movies / TV / Anime / Auto-Next / Watch Parties",
     "category": "non-english",
     "subcategory": "▷ Streaming / Streamear",
     "domain": "cinezo.st",
@@ -101090,6 +101167,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Taizen",
+    "url": "https://taizen.moe/",
+    "description": "Manga Database / Discord",
+    "category": "reading",
+    "subcategory": "▷ Manga Tracking / Databases",
+    "domain": "taizen.moe",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "LibraryThing Awards",
     "url": "https://www.librarything.com/award",
     "description": "Literary Awards / Winners & Nominees",
@@ -102780,6 +102868,17 @@
     "subcategory": "▷ Reddit Alternatives",
     "domain": "discuit.org",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Reddit Profile Archive Tools",
+    "url": "https://greasyfork.org/scripts/603961",
+    "description": "Add Archive Site Dropdown to Profiles",
+    "category": "social-media-tools",
+    "subcategory": "▷ Reddit Search",
+    "domain": "greasyfork.org",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -105655,6 +105754,17 @@
     "is_tip": false
   },
   {
+    "title": "Retro Games Library",
+    "url": "https://retrogameslib.com/",
+    "description": "",
+    "category": "storage",
+    "subcategory": "EmulatorJS / NeptunJS",
+    "domain": "retrogameslib.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "LetsPlayGB",
     "url": "https://www.letsplaygb.com/",
     "description": "Game Boy / EmulatorJS",
@@ -106744,17 +106854,6 @@
     "is_tip": false
   },
   {
-    "title": "Quick Access Popup",
-    "url": "https://www.quickaccesspopup.com/",
-    "description": "File Manager",
-    "category": "system-tools",
-    "subcategory": "▷ System Tweaks",
-    "domain": "quickaccesspopup.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Spencer",
     "url": "https://www.the-sz.com/products/spencer/",
     "description": "Classic Start Menu",
@@ -107609,6 +107708,17 @@
     "subcategory": "▷ GPU Tools",
     "domain": "github.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠gputaskman",
+    "url": "https://github.com/shanselman/gputaskman",
+    "description": "GPU Process Monitor",
+    "category": "system-tools",
+    "subcategory": "▷ GPU Tools",
+    "domain": "github.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -112343,6 +112453,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Butterick’s Practical Typography",
+    "url": "https://practicaltypography.com/",
+    "description": "Typography Learning Guide / Book",
+    "category": "text-tools",
+    "subcategory": "▷ Free Fonts",
+    "domain": "practicaltypography.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "The Good Line-Height",
     "url": "https://thegoodlineheight.com/",
     "description": "Typography Scaling Editor",
@@ -112635,17 +112756,6 @@
     "category": "torrenting",
     "subcategory": "General",
     "domain": "limetorrents.fun",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "TR4KER",
-    "url": "https://tr4ker.net/",
-    "description": "Video / Audio / Books / Signup Required",
-    "category": "torrenting",
-    "subcategory": "General",
-    "domain": "tr4ker.net",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -113461,6 +113571,17 @@
     "subcategory": "▷ Video File Hosts",
     "domain": "anonmp4.to",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "NetU",
+    "url": "https://netu.ac/",
+    "description": "7.5GB / 90 Days (after last view)",
+    "category": "video-tools",
+    "subcategory": "▷ Video File Hosts",
+    "domain": "netu.ac",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -116050,6 +116171,17 @@
     "is_tip": false
   },
   {
+    "title": "SubZero",
+    "url": "https://subzero.pw/home",
+    "description": "4K / Dual Audio / Popup + Redirect Free",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "subzero.pw",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Zenox",
     "url": "https://zenox.lol/",
     "description": "4K / Dual Audio / External Subs / Popup + Redirect Free / Discord",
@@ -116096,7 +116228,7 @@
   {
     "title": "watched",
     "url": "https://watched.cx/",
-    "description": "4K / Dual Audio / External Subs / Popup + Redirect Free / Discord",
+    "description": "4K / Dual Audio / External Subs / Popup + Redirect Free",
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "watched.cx",
@@ -116261,22 +116393,11 @@
   {
     "title": "CineBros",
     "url": "https://cinebros.net/",
-    "description": "1080p / Dual Audio / External Subs / Popup + Redirect Free / Discord",
+    "description": "1080p / Dual Audio / External Subs / Popup + Redirect Free",
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "cinebros.net",
     "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "SubZero",
-    "url": "https://subzero.pw/home",
-    "description": "4K / Dual Audio / Popup + Redirect Free",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "subzero.pw",
-    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -118437,6 +118558,17 @@
     "is_tip": false
   },
   {
+    "title": "British Pathé",
+    "url": "https://www.britishpathe.com/",
+    "description": "British Video Archives",
+    "category": "video",
+    "subcategory": "▷ Film Archives",
+    "domain": "britishpathe.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "yfanefa",
     "url": "https://www.yfanefa.com/",
     "description": "Yorkshire Film Archive",
@@ -119704,7 +119836,7 @@
   {
     "title": "Cinetaro",
     "url": "https://cinetaro.to/",
-    "description": "Movies / TV / Anime / 4K / HEVC / Discord",
+    "description": "Movies / TV / Anime / 4K / HEVC",
     "category": "video",
     "subcategory": "▷ IPTV Players",
     "domain": "cinetaro.to",
@@ -120390,7 +120522,7 @@
     "category": "video",
     "subcategory": "▷ [Educational Downloading](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_downloading)",
     "domain": "skystream.site",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -120687,7 +120819,7 @@
     "category": "video",
     "subcategory": "▷ [iOS Streaming](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25BA_ios_streaming)",
     "domain": "skystream.site",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -121435,7 +121567,7 @@
     "category": "video",
     "subcategory": "▷ Android TV / Firestick",
     "domain": "skystream.site",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -121909,6 +122041,17 @@
     "subcategory": "▷ Anime Tracking / Databases",
     "domain": "kitsu.io",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Taizen",
+    "url": "https://taizen.moe/",
+    "description": "Anime / Discord",
+    "category": "video",
+    "subcategory": "▷ Anime Tracking / Databases",
+    "domain": "taizen.moe",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
