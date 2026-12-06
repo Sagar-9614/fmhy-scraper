@@ -1,5 +1,16 @@
 [
   {
+    "title": "⁠Z.ai",
+    "url": "https://chat.z.ai/",
+    "description": "GLM 5.3 Flash / Agent / Slides / Sign-Up / Discord / GitHub",
+    "category": "ai",
+    "subcategory": "▷ Official Model Sites",
+    "domain": "chat.z.ai",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Meta AI",
     "url": "https://www.meta.ai/",
     "description": "Muse Spark 1.3 / Muse Glimmer 30B / May Require Sign-Up / Unlimited",
@@ -79,7 +90,7 @@
   {
     "title": "Microsoft Copilot",
     "url": "https://copilot.microsoft.com",
-    "description": "Sign-Up / Limits",
+    "description": "MAI / Sign-Up / Limits",
     "category": "ai",
     "subcategory": "▷ Official Model Sites",
     "domain": "copilot.microsoft.com",
@@ -94,7 +105,7 @@
     "category": "ai",
     "subcategory": "▷ Official Model Sites",
     "domain": "studio.stepfun.ai",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -1711,7 +1722,7 @@
     "category": "ai",
     "subcategory": "▷ AI Prompts",
     "domain": "agentcraft.dev",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -4714,7 +4725,7 @@
     "category": "audio",
     "subcategory": "▷ Audio Ripping Tools",
     "domain": "loudl.top",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -10104,7 +10115,7 @@
     "category": "developer-tools",
     "subcategory": "▷ API Tools",
     "domain": "interfaceingame.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -20504,6 +20515,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Glottolog",
+    "url": "https://glottolog.org/",
+    "description": "Global Language Catalogue, Map Coordinates, and more",
+    "category": "educational",
+    "subcategory": "▷ World Data",
+    "domain": "glottolog.org",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠Pantheon",
     "url": "https://pantheon.world/",
     "description": "Historical Figure Database + Trivia",
@@ -21710,6 +21732,17 @@
     "subcategory": "▷ Music",
     "domain": "pianopractice.org",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Omni",
+    "url": "https://femurdesign.com/omni/",
+    "description": "Play and Learn About Musical Scales",
+    "category": "educational",
+    "subcategory": "▷ Music",
+    "domain": "femurdesign.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -28138,6 +28171,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Rustyfiles",
+    "url": "https://github.com/gelenmedya/rustyfiles",
+    "description": "File Manager",
+    "category": "file-tools",
+    "subcategory": "▷ File Managers",
+    "domain": "github.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Q-Dir",
     "url": "https://www.softwareok.com/?seite=Freeware/Q-Dir",
     "description": "File Manager",
@@ -29284,7 +29328,7 @@
   {
     "title": "⁠MaraFile",
     "url": "https://marafile.cc/",
-    "description": "1GB / Forever",
+    "description": "1GB / 90 Days",
     "category": "file-tools",
     "subcategory": "▷ P2P Transfer",
     "domain": "marafile.cc",
@@ -29299,7 +29343,7 @@
     "category": "file-tools",
     "subcategory": "▷ P2P Transfer",
     "domain": "linx.sny.sh",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -29328,7 +29372,7 @@
   {
     "title": "⁠ATM",
     "url": "https://atm.rip/",
-    "description": "10GB / Forever",
+    "description": "5GB / Forever",
     "category": "file-tools",
     "subcategory": "▷ P2P Transfer",
     "domain": "atm.rip",
@@ -29365,6 +29409,17 @@
     "category": "file-tools",
     "subcategory": "▷ P2P Transfer",
     "domain": "origrid.io",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Imagenetz",
+    "url": "https://www.imagenetz.de/?setLang=en",
+    "description": "15GB / 30 Days After Last Download",
+    "category": "file-tools",
+    "subcategory": "▷ P2P Transfer",
+    "domain": "imagenetz.de",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -29592,7 +29647,7 @@
   {
     "title": "⁠TheUserCloud",
     "url": "https://theuser.cloud/",
-    "description": "10GB / 60 Days",
+    "description": "10GB / 60 Days / Requires Signup",
     "category": "file-tools",
     "subcategory": "▷ P2P Transfer",
     "domain": "theuser.cloud",
@@ -29629,17 +29684,6 @@
     "category": "file-tools",
     "subcategory": "▷ P2P Transfer",
     "domain": "grosfichiers.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Imagenetz",
-    "url": "https://www.imagenetz.de/?setLang=en",
-    "description": "5GB / 30 Days After Last Download",
-    "category": "file-tools",
-    "subcategory": "▷ P2P Transfer",
-    "domain": "imagenetz.de",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -29788,17 +29832,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠JuiceBox",
-    "url": "https://box.juicey.dev/",
-    "description": "15GB / 14 Days",
-    "category": "file-tools",
-    "subcategory": "▷ P2P Transfer",
-    "domain": "box.juicey.dev",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "⁠Dosya Upload",
     "url": "http://www.dosyaupload.com/",
     "description": "4GB / 60 Days",
@@ -29911,7 +29944,7 @@
   {
     "title": "FileGo",
     "url": "https://filego.app/",
-    "description": "2GB / 30 Days / Requires Sign-Up",
+    "description": "2GB / 30 Days",
     "category": "file-tools",
     "subcategory": "▷ P2P Transfer",
     "domain": "filego.app",
@@ -30415,6 +30448,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠PrintedWaste",
+    "url": "https://printedwaste.com/gfn",
+    "description": "GeForce NOW Queue Time Tracker",
+    "category": "gaming-tools",
+    "subcategory": "General",
+    "domain": "printedwaste.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Ghost Hunter Pro",
     "url": "https://github.com/MarchTheDev/GhostHunterPro",
     "description": "Removes Leftover Game Files",
@@ -30498,7 +30542,7 @@
     "category": "gaming-tools",
     "subcategory": "General",
     "domain": "mii-unsecure.ariankordi.net",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -32599,7 +32643,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ DLC Unlock / DRM Bypass",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -34183,7 +34227,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ Playstation Homebrew",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -37054,7 +37098,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ Dead by Daylight Tools",
     "domain": "dbdvault.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -37065,7 +37109,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ Dead by Daylight Tools",
     "domain": "stats.deadbydaylight.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -37076,7 +37120,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ Dead by Daylight Tools",
     "domain": "dbd-rando.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -37087,7 +37131,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ Dead by Daylight Tools",
     "domain": "allmyperks.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -37098,7 +37142,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ Dead by Daylight Tools",
     "domain": "dbdleague.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -42004,17 +42048,6 @@
     "category": "gaming",
     "subcategory": "▷ Multi-Game Sites",
     "domain": "roundgames.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Flash by Night",
-    "url": "http://www.flashbynight.com/",
-    "description": "Browser Game Aggregator",
-    "category": "gaming",
-    "subcategory": "▷ Multi-Game Sites",
-    "domain": "flashbynight.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -49715,7 +49748,7 @@
     "category": "internet-tools",
     "subcategory": "▷ Network Tools",
     "domain": "technitium.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -52048,6 +52081,17 @@
     "subcategory": "▷ Temp Mail",
     "domain": "tempmailhub.org",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠temp.tf",
+    "url": "https://temp.tf/",
+    "description": "3 Domains / Gmail / Outlook / Hotmail",
+    "category": "internet-tools",
+    "subcategory": "▷ Temp Mail",
+    "domain": "temp.tf",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -64207,17 +64251,6 @@
     "is_tip": false
   },
   {
-    "title": "Kagi News",
-    "url": "https://news.kagi.com/",
-    "description": "Aggregator / Summaries / GitHub",
-    "category": "misc",
-    "subcategory": "▷ Aggregators",
-    "domain": "news.kagi.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "NewsMinimalist",
     "url": "https://www.newsminimalist.com/",
     "description": "Aggregator / Summaries",
@@ -65313,7 +65346,7 @@
     "category": "misc",
     "subcategory": "▷ Detoxing / Sobriety",
     "domain": "endoverdose.net",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -68184,7 +68217,7 @@
     "category": "misc",
     "subcategory": "▷ Multi Tool Sites",
     "domain": "jellykit.site",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -69196,7 +69229,7 @@
     "category": "misc",
     "subcategory": "▷ Image / Video",
     "domain": "banner-depot-2000.net",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -69757,7 +69790,7 @@
     "category": "misc",
     "subcategory": "▷ Music / Audio",
     "domain": "blokdust.funputs.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -71451,6 +71484,17 @@
     "category": "misc",
     "subcategory": "▷ Random",
     "domain": "grantkot.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Flash by Night",
+    "url": "http://www.flashbynight.com/",
+    "description": "Toys / Games",
+    "category": "misc",
+    "subcategory": "▷ Random",
+    "domain": "flashbynight.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -77292,7 +77336,7 @@
     "category": "mobile",
     "subcategory": "▷ Android YouTube Apps",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -77369,7 +77413,7 @@
     "category": "mobile",
     "subcategory": "▷ Android YouTube Apps",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -78359,7 +78403,7 @@
     "category": "mobile",
     "subcategory": "▷ iOS Sideloading",
     "domain": "sideloading.net",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -101173,7 +101217,7 @@
     "category": "reading",
     "subcategory": "▷ Manga Tracking / Databases",
     "domain": "taizen.moe",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -102878,7 +102922,7 @@
     "category": "social-media-tools",
     "subcategory": "▷ Reddit Search",
     "domain": "greasyfork.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -104643,6 +104687,17 @@
     "is_tip": false
   },
   {
+    "title": "BskyViewer",
+    "url": "https://bskyviewer.app/",
+    "description": "⁠Bluesky Viewer",
+    "category": "social-media-tools",
+    "subcategory": "▷ Twitter/X Customization",
+    "domain": "bskyviewer.app",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Follower Bridge",
     "url": "https://www.sky-follower-bridge.dev/",
     "description": "Import Following from Twitter/X / GitHub",
@@ -105760,7 +105815,7 @@
     "category": "storage",
     "subcategory": "EmulatorJS / NeptunJS",
     "domain": "retrogameslib.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -107718,7 +107773,7 @@
     "category": "system-tools",
     "subcategory": "▷ GPU Tools",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -112459,7 +112514,7 @@
     "category": "text-tools",
     "subcategory": "▷ Free Fonts",
     "domain": "practicaltypography.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -113581,7 +113636,7 @@
     "category": "video-tools",
     "subcategory": "▷ Video File Hosts",
     "domain": "netu.ac",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -116765,6 +116820,17 @@
     "is_tip": false
   },
   {
+    "title": "Heartive",
+    "url": "https://heartivewatch.pages.dev/",
+    "description": "12 Sources / Popup + Redirect Free",
+    "category": "video",
+    "subcategory": "▷ Multi-Server",
+    "domain": "heartivewatch.pages.dev",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "VylaTube",
     "url": "https://yt.vyla.cc/",
     "description": "66 Sources / Popup + Redirect Free",
@@ -116815,17 +116881,6 @@
     "category": "video",
     "subcategory": "▷ Multi-Server",
     "domain": "youflex.top",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Heartive",
-    "url": "https://heartivewatch.pages.dev/",
-    "description": "12 Sources / Popup + Redirect Free",
-    "category": "video",
-    "subcategory": "▷ Multi-Server",
-    "domain": "heartivewatch.pages.dev",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -117623,6 +117678,28 @@
     "is_tip": false
   },
   {
+    "title": "⁠HinataTV",
+    "url": "https://hinatatv.site/",
+    "description": "Sub / Auto-Next",
+    "category": "video",
+    "subcategory": "▷ Anime Streaming",
+    "domain": "hinatatv.site",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠bAnime",
+    "url": "https://banime.top/",
+    "description": "Sub / Dub / Auto-Next / Status / Discord",
+    "category": "video",
+    "subcategory": "▷ Anime Streaming",
+    "domain": "banime.top",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠Lunar",
     "url": "https://lunarx.to/",
     "description": "Sub / Dub / Telegram",
@@ -117662,17 +117739,6 @@
     "category": "video",
     "subcategory": "▷ Anime Streaming",
     "domain": "anikage.cc",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠bAnime",
-    "url": "https://banime.top/",
-    "description": "Sub / Dub / Auto-Next / Status / Discord",
-    "category": "video",
-    "subcategory": "▷ Anime Streaming",
-    "domain": "banime.top",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -118564,7 +118630,7 @@
     "category": "video",
     "subcategory": "▷ Film Archives",
     "domain": "britishpathe.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -120989,6 +121055,17 @@
     "is_tip": false
   },
   {
+    "title": "Heartive",
+    "url": "https://heartivewatch.pages.dev/",
+    "description": "Movies / TV / Anime",
+    "category": "video",
+    "subcategory": "▷ Stremio / Nuvio Tools",
+    "domain": "heartivewatch.pages.dev",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠DVDeez",
     "url": "https://dvdeez.top/",
     "description": "DVD + Bluray ISOs",
@@ -121028,17 +121105,6 @@
     "category": "video",
     "subcategory": "▷ Stremio / Nuvio Tools",
     "domain": "limetorrents.fun",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Heartive",
-    "url": "https://heartivewatch.pages.dev/",
-    "description": "Movies / TV / Anime",
-    "category": "video",
-    "subcategory": "▷ Stremio / Nuvio Tools",
-    "domain": "heartivewatch.pages.dev",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -122051,7 +122117,7 @@
     "category": "video",
     "subcategory": "▷ Anime Tracking / Databases",
     "domain": "taizen.moe",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
