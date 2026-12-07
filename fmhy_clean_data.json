@@ -101,7 +101,7 @@
   {
     "title": "⁠StepFun",
     "url": "https://studio.stepfun.ai/",
-    "description": "Step 5 / Unlimited",
+    "description": "Step 5",
     "category": "ai",
     "subcategory": "▷ Official Model Sites",
     "domain": "studio.stepfun.ai",
@@ -1772,12 +1772,12 @@
   },
   {
     "title": "⁠Heretic",
-    "url": "https://github.com/p-e-w/heretic",
+    "url": "https://github.com/Vinay-Umrethe/heretic",
     "description": "AI Jailbreak / Anti-Censorship Tool / Discord",
     "category": "ai",
     "subcategory": "▷ AI Prompts",
     "domain": "github.com",
-    "is_new": false,
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -8008,11 +8008,44 @@
     "is_tip": false
   },
   {
+    "title": "ocenaudio",
+    "url": "https://www.ocenaudio.com/",
+    "description": "",
+    "category": "audio",
+    "subcategory": "▷ Audio Editors / DAWs",
+    "domain": "ocenaudio.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠septabee",
+    "url": "https://septabee.nekoweb.org/",
+    "description": "",
+    "category": "audio",
+    "subcategory": "▷ Audio Editors / DAWs",
+    "domain": "septabee.nekoweb.org",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Waveform",
+    "url": "https://www.tracktion.com/products/waveform-free",
+    "description": "",
+    "category": "audio",
+    "subcategory": "▷ Audio Editors / DAWs",
+    "domain": "tracktion.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Ossia",
     "url": "https://ossia.io/",
     "description": "Intermedia Sequencer / GitHub",
     "category": "audio",
-    "subcategory": "▷ Audio Editors",
+    "subcategory": "▷ Audio Editors / DAWs",
     "domain": "ossia.io",
     "is_new": false,
     "is_broken": false,
@@ -8023,7 +8056,7 @@
     "url": "https://moises.ai/",
     "description": "Live Music Mixer",
     "category": "audio",
-    "subcategory": "▷ Audio Editors",
+    "subcategory": "▷ Audio Editors / DAWs",
     "domain": "moises.ai",
     "is_new": false,
     "is_broken": false,
@@ -8034,7 +8067,7 @@
     "url": "https://github.com/ensemblesaw/ensembles-app",
     "description": "Musical Performance Arranger / Linux",
     "category": "audio",
-    "subcategory": "▷ Audio Editors",
+    "subcategory": "▷ Audio Editors / DAWs",
     "domain": "github.com",
     "is_new": false,
     "is_broken": false,
@@ -8045,7 +8078,7 @@
     "url": "https://plugdata.org/",
     "description": "Visual Audio Editor / Discord",
     "category": "audio",
-    "subcategory": "▷ Audio Editors",
+    "subcategory": "▷ Audio Editors / DAWs",
     "domain": "plugdata.org",
     "is_new": false,
     "is_broken": false,
@@ -8056,7 +8089,7 @@
     "url": "https://yurisizov.itch.io/boscaceoil-blue",
     "description": "Simple Music Editor / Composer / Web Version",
     "category": "audio",
-    "subcategory": "▷ Audio Editors",
+    "subcategory": "▷ Audio Editors / DAWs",
     "domain": "yurisizov.itch.io",
     "is_new": false,
     "is_broken": false,
@@ -8067,7 +8100,7 @@
     "url": "https://wavetracker.org/",
     "description": "Wavetable Audio Editor / GitHub",
     "category": "audio",
-    "subcategory": "▷ Audio Editors",
+    "subcategory": "▷ Audio Editors / DAWs",
     "domain": "wavetracker.org",
     "is_new": false,
     "is_broken": false,
@@ -8078,7 +8111,7 @@
     "url": "https://famistudio.org/",
     "description": "NES Audio Editor / Discord / GitHub",
     "category": "audio",
-    "subcategory": "▷ Audio Editors",
+    "subcategory": "▷ Audio Editors / DAWs",
     "domain": "famistudio.org",
     "is_new": false,
     "is_broken": false,
@@ -8089,7 +8122,7 @@
     "url": "https://www.littlesounddj.com/lsd/index.php",
     "description": "Game Boy Audio Editor",
     "category": "audio",
-    "subcategory": "▷ Audio Editors",
+    "subcategory": "▷ Audio Editors / DAWs",
     "domain": "littlesounddj.com",
     "is_new": false,
     "is_broken": false,
@@ -8100,7 +8133,7 @@
     "url": "https://basicpitch.spotify.com/",
     "description": "Audio-to-MIDI Converter",
     "category": "audio",
-    "subcategory": "▷ Audio Editors",
+    "subcategory": "▷ Audio Editors / DAWs",
     "domain": "basicpitch.spotify.com",
     "is_new": false,
     "is_broken": false,
@@ -8111,7 +8144,7 @@
     "url": "https://modarchive.org/",
     "description": "Audio Modules",
     "category": "audio",
-    "subcategory": "▷ Audio Editors",
+    "subcategory": "▷ Audio Editors / DAWs",
     "domain": "modarchive.org",
     "is_new": false,
     "is_broken": false,
@@ -11321,7 +11354,7 @@
   {
     "title": "Code Web Chat",
     "url": "https://github.com/robertpiosik/CodeWebChat",
-    "description": "Coding AI / No Sign-Up / Discord / Subreddit",
+    "description": "Coding AI / No Sign-Up / Discord",
     "category": "developer-tools",
     "subcategory": "▷ Coding Harnesses / Extensions",
     "domain": "github.com",
@@ -12722,17 +12755,6 @@
     "category": "developer-tools",
     "subcategory": "▷ PHP",
     "domain": "testlocal.ly",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Pocket ID",
-    "url": "https://pocket-id.org/",
-    "description": "Self-Hosted OIDC Provider with Passkeys / GitHub",
-    "category": "developer-tools",
-    "subcategory": "▷ PHP",
-    "domain": "pocket-id.org",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -18535,6 +18557,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠OMIM",
+    "url": "https://omim.org/",
+    "description": "Human Genes and Genetic Disorders Database",
+    "category": "educational",
+    "subcategory": "▷ Med School",
+    "domain": "omim.org",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Passmedicine",
     "url": "https://www.passmedicine.com/ucat/",
     "description": "UCAT Practice Questions",
@@ -20521,7 +20554,7 @@
     "category": "educational",
     "subcategory": "▷ World Data",
     "domain": "glottolog.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -21742,7 +21775,7 @@
     "category": "educational",
     "subcategory": "▷ Music",
     "domain": "femurdesign.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -27962,6 +27995,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Link Unzip",
+    "url": "https://linkunzip.app/",
+    "description": "Extract ZIP Files before Downloading / Extension",
+    "category": "file-tools",
+    "subcategory": "▷ Archiving / Compression",
+    "domain": "linkunzip.app",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "unzip-online",
     "url": "https://unzip-online.com/en",
     "description": "Unzip Files Online",
@@ -28177,7 +28221,7 @@
     "category": "file-tools",
     "subcategory": "▷ File Managers",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -30454,7 +30498,7 @@
     "category": "gaming-tools",
     "subcategory": "General",
     "domain": "printedwaste.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -32853,6 +32897,17 @@
     "subcategory": "▷ Store Tools",
     "domain": "github.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "SteamWorkshop.site",
+    "url": "https://steamworkshop.site/",
+    "description": "Web-Based",
+    "category": "gaming-tools",
+    "subcategory": "▷ Steam Workshop Downloaders",
+    "domain": "steamworkshop.site",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -41444,6 +41499,17 @@
     "subcategory": "▷ [Dungeons & Dragons](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu/#wiki_.25B7_dungeons_.26amp.3B_dragons)",
     "domain": "ctrhome.github.io",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "candies.monster",
+    "url": "https://candies.monster/",
+    "description": "Cut the Rope with Custom Levels",
+    "category": "gaming",
+    "subcategory": "▷ [Dungeons & Dragons](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu/#wiki_.25B7_dungeons_.26amp.3B_dragons)",
+    "domain": "candies.monster",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -52091,7 +52157,7 @@
     "category": "internet-tools",
     "subcategory": "▷ Temp Mail",
     "domain": "temp.tf",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -56826,17 +56892,6 @@
     "is_tip": false
   },
   {
-    "title": "Mistborn",
-    "url": "https://gitlab.com/cyber5k/mistborn",
-    "description": "Manage Cloud Security Apps",
-    "category": "linux-macos",
-    "subcategory": "▷ Adblock / Privacy",
-    "domain": "gitlab.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "OpenSnitch",
     "url": "https://github.com/evilsocket/opensnitch",
     "description": "Linux Firewall",
@@ -56871,12 +56926,12 @@
   },
   {
     "title": "USBGuard",
-    "url": "https://github.com/USBGuard/usbguard",
-    "description": "Implement USB Device Authorization Policies",
+    "url": "https://usbguard.github.io/",
+    "description": "Implement USB Device Authorization Policies / GitHub",
     "category": "linux-macos",
     "subcategory": "▷ Adblock / Privacy",
-    "domain": "github.com",
-    "is_new": false,
+    "domain": "usbguard.github.io",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -57046,17 +57101,6 @@
     "is_tip": false
   },
   {
-    "title": "Netflix Proxy",
-    "url": "https://github.com/ab77/netflix-proxy/",
-    "description": "Streaming Service Proxy",
-    "category": "linux-macos",
-    "subcategory": "▷ Linux Internet",
-    "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Teams for Linux",
     "url": "https://github.com/IsmaelMartinez/teams-for-linux",
     "description": "Collaboration Platform",
@@ -57114,7 +57158,7 @@
   {
     "title": "Dino",
     "url": "https://dino.im/",
-    "description": "XMPP Client",
+    "description": "XMPP Client / GitHub",
     "category": "linux-macos",
     "subcategory": "▷ Linux Internet",
     "domain": "dino.im",
@@ -67029,17 +67073,6 @@
     "category": "misc",
     "subcategory": "▷ Electronics / Tech",
     "domain": "comparisontabl.es",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠r/HTBuyingGuides",
-    "url": "https://www.reddit.com/r/HTBuyingGuides/",
-    "description": "Home Theater Buying Guides",
-    "category": "misc",
-    "subcategory": "▷ Electronics / Tech",
-    "domain": "reddit.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -79486,17 +79519,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠YTKACE",
-    "url": "https://github.com/itzzace/ytkace",
-    "description": "Modded YouTube App",
-    "category": "mobile",
-    "subcategory": "▷ iOS YouTube Apps",
-    "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "⁠uYouEnhanced",
     "url": "https://github.com/arichornlover/uYouEnhanced",
     "description": "Modded YouTube App",
@@ -79519,13 +79541,13 @@
     "is_tip": false
   },
   {
-    "title": "MaxTube",
-    "url": "https://github.com/Mark02-2012/MaxTube",
-    "description": "Modded YouTube App",
+    "title": "Yattee",
+    "url": "https://github.com/yattee/yattee",
+    "description": "YouTube Player",
     "category": "mobile",
     "subcategory": "▷ iOS YouTube Apps",
     "domain": "github.com",
-    "is_new": false,
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -88594,6 +88616,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠TvTun",
+    "url": "https://tvtun.com/",
+    "description": "Live TV",
+    "category": "non-english",
+    "subcategory": "▷ Streaming",
+    "domain": "tvtun.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Ru.Board",
     "url": "https://forum.ru-board.com/",
     "description": "Piracy Discussion Forum",
@@ -95161,6 +95194,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠eLibrary",
+    "url": "https://elibrary.dev/",
+    "description": "Classics",
+    "category": "reading",
+    "subcategory": "▷ Public Domain",
+    "domain": "elibrary.dev",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "ExClassics",
     "url": "https://www.exclassics.com/",
     "description": "Obscure Books",
@@ -96323,6 +96367,17 @@
     "subcategory": "▷ Light Novels",
     "domain": "scribblehub.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Inkserial",
+    "url": "https://inkserial.live/",
+    "description": "Chinese Web Novel Translations",
+    "category": "reading",
+    "subcategory": "▷ Light Novels",
+    "domain": "inkserial.live",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -104693,7 +104748,7 @@
     "category": "social-media-tools",
     "subcategory": "▷ Twitter/X Customization",
     "domain": "bskyviewer.app",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -108834,17 +108889,6 @@
     "is_tip": false
   },
   {
-    "title": "WallpaperCave",
-    "url": "https://wallpapercave.com/",
-    "description": "Search Wallpapers",
-    "category": "system-tools",
-    "subcategory": "▷ Wallpapers",
-    "domain": "wallpapercave.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "⁠WallsCloud",
     "url": "https://wallscloud.net/en/",
     "description": "Search Wallpapers",
@@ -109182,6 +109226,17 @@
     "subcategory": "▷ Pastebins",
     "domain": "text.is",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Linx",
+    "url": "https://linx.sny.sh/paste",
+    "description": "Markdown Support / Custom URLs / GitHub",
+    "category": "text-tools",
+    "subcategory": "▷ Pastebins",
+    "domain": "linx.sny.sh",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -110392,6 +110447,17 @@
     "subcategory": "▷ Whiteboards / Handwritten",
     "domain": "notebookcast.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Drawdy",
+    "url": "https://drawdy.io/",
+    "description": "Whiteboard",
+    "category": "text-tools",
+    "subcategory": "▷ Whiteboards / Handwritten",
+    "domain": "drawdy.io",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -116204,6 +116270,17 @@
     "is_tip": false
   },
   {
+    "title": "RIVO",
+    "url": "https://rivo.st/",
+    "description": "1080p / Dual Audio / Popup + Redirect Free / Discord",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "rivo.st",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Daoban",
     "url": "https://daoban.lol/",
     "description": "4K / Dual Audio / External Subtitles / Popup + Redirect Free / Discord",
@@ -116287,17 +116364,6 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "watched.cx",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "RIVO",
-    "url": "https://rivo.st/",
-    "description": "1080p / Dual Audio / Popup + Redirect Free / Discord",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "rivo.st",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -116523,6 +116589,17 @@
     "is_tip": false
   },
   {
+    "title": "Nocturne",
+    "url": "https://nocturne.rip/",
+    "description": "1080p / Popup + Redirect Free",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "nocturne.rip",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Kofi",
     "url": "https://kofi.mov/",
     "description": "720p / Discord",
@@ -116611,6 +116688,17 @@
     "is_tip": false
   },
   {
+    "title": "AZMovies",
+    "url": "https://azmovies.to/",
+    "description": "1080p / External Subs",
+    "category": "video",
+    "subcategory": "▷ Dedicated-Server",
+    "domain": "azmovies.to",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Flixtrz",
     "url": "https://flixtrz.com/",
     "description": "720p / Dual Audio / Ad-Toggle",
@@ -116672,17 +116760,6 @@
     "category": "video",
     "subcategory": "▷ Dedicated-Server",
     "domain": "onionplay.ae",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "AZMovies",
-    "url": "https://azmovies.to/",
-    "description": "720p / External Subs / Some 3rd Party Hosts",
-    "category": "video",
-    "subcategory": "▷ Dedicated-Server",
-    "domain": "azmovies.to",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -117684,7 +117761,7 @@
     "category": "video",
     "subcategory": "▷ Anime Streaming",
     "domain": "hinatatv.site",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -119031,6 +119108,17 @@
     "is_tip": false
   },
   {
+    "title": "sports4u",
+    "url": "https://sports4u.st/",
+    "description": "",
+    "category": "video",
+    "subcategory": "▷ Live Sports",
+    "domain": "sports4u.st",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠Matchora",
     "url": "https://matchora.st/",
     "description": "",
@@ -119042,7 +119130,7 @@
     "is_tip": false
   },
   {
-    "title": "WatchSports(su)",
+    "title": "WatchSports",
     "url": "https://watchsports.su/",
     "description": "",
     "category": "video",
@@ -119060,6 +119148,17 @@
     "subcategory": "▷ Live Sports",
     "domain": "livetv.sx",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠offside(st)",
+    "url": "https://offside.st/",
+    "description": "",
+    "category": "video",
+    "subcategory": "▷ Live Sports",
+    "domain": "offside.st",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
