@@ -937,7 +937,7 @@
   {
     "title": "Google AI Studio",
     "url": "https://aistudio.google.com/generate-image",
-    "description": "Nano Banana 2 Lite / Editing / Google Login / Discord",
+    "description": "Nano Banana 3 / Editing+ Generating / Google Login / Discord",
     "category": "ai",
     "subcategory": "▷ [Grammar Check](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools#wiki_.25B7_grammar_check)",
     "domain": "aistudio.google.com",
@@ -14416,7 +14416,7 @@
     "category": "developer-tools",
     "subcategory": "▷ Static Page Hosting",
     "domain": "cyberarsenal.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -41872,7 +41872,7 @@
     "category": "gaming",
     "subcategory": "▷ Multi-Game Sites",
     "domain": "lemon-web.net",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -46811,7 +46811,7 @@
     "category": "image-tools",
     "subcategory": "▷ Textures / Patterns",
     "domain": "library.pbrpx.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -50045,7 +50045,7 @@
     "category": "internet-tools",
     "subcategory": "▷ Captcha Tools",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -56480,7 +56480,7 @@
     "category": "linux-macos",
     "subcategory": "▷ Productivity / Calendars",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -76258,7 +76258,7 @@
     "category": "mobile",
     "subcategory": "▷ Android Music Streaming",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -76313,7 +76313,7 @@
     "category": "mobile",
     "subcategory": "▷ Android Music Streaming",
     "domain": "mochy.fun",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -76478,7 +76478,7 @@
     "category": "mobile",
     "subcategory": "▷ Android Music Downloaders",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -76852,7 +76852,7 @@
     "category": "mobile",
     "subcategory": "▷ Android Relaxation",
     "domain": "cinephile.gregoryam.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -79756,7 +79756,7 @@
     "category": "mobile",
     "subcategory": "▷ iOS YouTube Apps",
     "domain": "apps.apple.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -79965,7 +79965,7 @@
     "category": "non-english",
     "subcategory": "▷ Downloading / تحميل",
     "domain": "pspkg.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -85102,7 +85102,7 @@
     "category": "non-english",
     "subcategory": "▷ Streaming",
     "domain": "anidisk.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -92961,17 +92961,6 @@
     "is_tip": false
   },
   {
-    "title": "BilibiliSponsorBlock",
-    "url": "https://www.bsbsb.top/",
-    "description": "Skip Sponsored Bilibili Ads / Safari / GitHub",
-    "category": "privacy",
-    "subcategory": "General",
-    "domain": "bsbsb.top",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "FMHY Filterlist",
     "url": "https://github.com/fmhy/FMHYFilterlist",
     "description": "Unsafe Sites Filter",
@@ -98269,7 +98258,7 @@
     "category": "reading",
     "subcategory": "▷ Magazines",
     "domain": "wish4book.net",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -98412,7 +98401,7 @@
     "category": "reading",
     "subcategory": "▷ Magazines",
     "domain": "doabooks.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -104220,17 +104209,6 @@
     "category": "social-media-tools",
     "subcategory": "▷ YouTube Archiving",
     "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "BilibiliSponsorBlock",
-    "url": "https://www.bsbsb.top/",
-    "description": "Skip Sponsored Bilibili Ads / GitHub",
-    "category": "social-media-tools",
-    "subcategory": "▷ YouTube Archiving",
-    "domain": "bsbsb.top",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -113335,7 +113313,7 @@
   {
     "title": "TorrentCheap",
     "url": "https://torrentcheap.com/",
-    "description": "Unlimited",
+    "description": "100GB",
     "category": "torrenting",
     "subcategory": "▷ Remote Torrenting",
     "domain": "torrentcheap.com",
@@ -115209,7 +115187,7 @@
     "category": "video-tools",
     "subcategory": "▷ Kodi Tools",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -116364,7 +116342,7 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "zxcstream.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -117959,7 +117937,7 @@
     "category": "video",
     "subcategory": "▷ Anime Streaming",
     "domain": "koianime.lol",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -121358,7 +121336,7 @@
     "category": "video",
     "subcategory": "▷ Anime Torrenting",
     "domain": "anirena.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
