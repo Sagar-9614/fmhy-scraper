@@ -937,7 +937,7 @@
   {
     "title": "Google AI Studio",
     "url": "https://aistudio.google.com/generate-image",
-    "description": "Nano Banana 3 / Editing+ Generating / Google Login / Discord",
+    "description": "Nano Banana 2 Lite / Editing+ Generating / Google Login / Discord",
     "category": "ai",
     "subcategory": "▷ [Grammar Check](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools#wiki_.25B7_grammar_check)",
     "domain": "aistudio.google.com",
@@ -2145,6 +2145,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠ytm-player",
+    "url": "https://github.com/peternaame-boop/ytm-player",
+    "description": "YouTube Music TUI",
+    "category": "audio",
+    "subcategory": "▷ Streaming Apps",
+    "domain": "github.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "BetterSoundcloud",
     "url": "https://alirezakj.com/bsc/",
     "description": "Soundcloud Client / Ad-Free / GitHub",
@@ -2218,6 +2229,17 @@
     "subcategory": "▷ Streaming Sites",
     "domain": "deezer.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠am-hook",
+    "url": "https://music.ak1ra.de5.net/",
+    "description": "Browser Music / GitHub",
+    "category": "audio",
+    "subcategory": "▷ Streaming Sites",
+    "domain": "music.ak1ra.de5.net",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -4554,6 +4576,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠loudl",
+    "url": "https://loudl.top/",
+    "description": "Tidal / Bandcamp / SoundCloud",
+    "category": "audio",
+    "subcategory": "▷ Audio Ripping Sites",
+    "domain": "loudl.top",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠cyan-dl",
     "url": "https://cyan-dl.pages.dev/",
     "description": "Amazon Music Downloader",
@@ -4714,17 +4747,6 @@
     "category": "audio",
     "subcategory": "▷ Audio Ripping Tools",
     "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠loudl",
-    "url": "https://loudl.top/",
-    "description": "Tidal / Bandcamp / SoundCloud",
-    "category": "audio",
-    "subcategory": "▷ Audio Ripping Tools",
-    "domain": "loudl.top",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -24189,6 +24211,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠ZSL",
+    "url": "https://zdyw.org.zm/",
+    "description": "Zambian Sign Language Dictionary",
+    "category": "educational",
+    "subcategory": "▷ Sign Languages",
+    "domain": "zdyw.org.zm",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠MSLD",
     "url": "https://msld.manadmw.org/",
     "description": "Malawian Sign Language Dictionary",
@@ -32901,17 +32934,6 @@
     "is_tip": false
   },
   {
-    "title": "SteamWorkshop.site",
-    "url": "https://steamworkshop.site/",
-    "description": "Web-Based",
-    "category": "gaming-tools",
-    "subcategory": "▷ Steam Workshop Downloaders",
-    "domain": "steamworkshop.site",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "GGNTW",
     "url": "https://ggntw.com/steam",
     "description": "Login Required",
@@ -32945,34 +32967,12 @@
     "is_tip": false
   },
   {
-    "title": "Steam Workshop Downloader",
+    "title": "steamworkshopdownloader",
     "url": "https://github.com/shadoxxhd/steamworkshopdownloader",
     "description": "",
     "category": "gaming-tools",
     "subcategory": "▷ Steam Workshop Downloaders",
     "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Steamworkshop.download",
-    "url": "http://steamworkshop.download/",
-    "description": "Web-Based",
-    "category": "gaming-tools",
-    "subcategory": "▷ Steam Workshop Downloaders",
-    "domain": "steamworkshop.download",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Skymods",
-    "url": "https://catalogue.smods.ru",
-    "description": "Web-Based",
-    "category": "gaming-tools",
-    "subcategory": "▷ Steam Workshop Downloaders",
-    "domain": "catalogue.smods.ru",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -34401,7 +34401,7 @@
     "url": "https://vegettosan.github.io/PSVitaAlive/",
     "description": "PSVita Homebrew Store / Game Downloader / GitHub",
     "category": "gaming-tools",
-    "subcategory": "▷ Playstation Homebrew",
+    "subcategory": "▷ PSP / Vita Homebrew",
     "domain": "vegettosan.github.io",
     "is_new": false,
     "is_broken": false,
@@ -34412,7 +34412,7 @@
     "url": "https://psp-archive.github.io/",
     "description": "PSP Homebrew Archive",
     "category": "gaming-tools",
-    "subcategory": "▷ Playstation Homebrew",
+    "subcategory": "▷ PSP / Vita Homebrew",
     "domain": "psp-archive.github.io",
     "is_new": false,
     "is_broken": false,
@@ -34423,7 +34423,7 @@
     "url": "https://www.rinnegatamante.eu/vitadb",
     "description": "PS Vita Homebrews",
     "category": "gaming-tools",
-    "subcategory": "▷ Playstation Homebrew",
+    "subcategory": "▷ PSP / Vita Homebrew",
     "domain": "rinnegatamante.eu",
     "is_new": false,
     "is_broken": false,
@@ -34434,7 +34434,7 @@
     "url": "https://www.pspunk.com/",
     "description": "PSP Homebrew Info",
     "category": "gaming-tools",
-    "subcategory": "▷ Playstation Homebrew",
+    "subcategory": "▷ PSP / Vita Homebrew",
     "domain": "pspunk.com",
     "is_new": false,
     "is_broken": false,
@@ -37290,6 +37290,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Ghost Releases",
+    "url": "https://ghostreleases.com/",
+    "description": "Download",
+    "category": "gaming",
+    "subcategory": "General",
+    "domain": "ghostreleases.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠IceQueens Portables",
     "url": "https://game-box.win/",
     "description": "Torrent / Download / Portables",
@@ -39716,6 +39727,17 @@
     "category": "gaming",
     "subcategory": "▷ Playstation ROMs",
     "domain": "superpsx.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠pspkg",
+    "url": "https://pspkg.com/",
+    "description": "ROMs / PS3 / PS4 / PS5 / Use Adblock / Avoid PC Games",
+    "category": "gaming",
+    "subcategory": "▷ Playstation ROMs",
+    "domain": "pspkg.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -45243,6 +45265,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠BEN3",
+    "url": "https://github.com/PramaLLC/BEN3",
+    "description": "Background Remover",
+    "category": "image-tools",
+    "subcategory": "▷ Content Removers",
+    "domain": "github.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠bigger.pics",
     "url": "https://bigger.pics/",
     "description": "Image Upscaling / Web",
@@ -47311,6 +47344,50 @@
     "is_tip": false
   },
   {
+    "title": "svgexport",
+    "url": "https://svgexport.io/",
+    "description": "",
+    "category": "image-tools",
+    "subcategory": "▷ Download Extensions",
+    "domain": "svgexport.io",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "SVG Gobbler",
+    "url": "https://github.com/rossmoody/svg-gobbler",
+    "description": "",
+    "category": "image-tools",
+    "subcategory": "▷ Download Extensions",
+    "domain": "github.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Image Picka",
+    "url": "https://github.com/eight04/image-picka",
+    "description": "",
+    "category": "image-tools",
+    "subcategory": "▷ Download Extensions",
+    "domain": "github.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Image Downloader",
+    "url": "https://github.com/PactInteractive/image-downloader",
+    "description": "",
+    "category": "image-tools",
+    "subcategory": "▷ Download Extensions",
+    "domain": "github.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠Bing Visual Search",
     "url": "https://bing.com/camera",
     "description": "Reverse Image Search",
@@ -47955,39 +48032,6 @@
     "category": "image-tools",
     "subcategory": "▷ Media Covers / Posters",
     "domain": "reddit.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "svgexport",
-    "url": "https://svgexport.io/",
-    "description": "",
-    "category": "image-tools",
-    "subcategory": "▷ Download Extensions",
-    "domain": "svgexport.io",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "SVG Gobbler",
-    "url": "https://github.com/rossmoody/svg-gobbler",
-    "description": "",
-    "category": "image-tools",
-    "subcategory": "▷ Download Extensions",
-    "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Image Picka",
-    "url": "https://github.com/eight04/image-picka",
-    "description": "",
-    "category": "image-tools",
-    "subcategory": "▷ Download Extensions",
-    "domain": "github.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -56001,6 +56045,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠hop",
+    "url": "https://github.com/Arjun-Ingole/hop",
+    "description": "Dual-Booting Tool",
+    "category": "linux-macos",
+    "subcategory": "▷ Linux System",
+    "domain": "github.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "GParted",
     "url": "https://gparted.org/",
     "description": "Partition Manager",
@@ -56916,7 +56971,7 @@
   {
     "title": "Tracee",
     "url": "https://aquasecurity.github.io/tracee/latest",
-    "description": "Runtime Security and Forensics",
+    "description": "Runtime Security and Forensics / GitHub",
     "category": "linux-macos",
     "subcategory": "▷ Adblock / Privacy",
     "domain": "aquasecurity.github.io",
@@ -57317,6 +57372,17 @@
     "subcategory": "▷ Server / Selfhosting",
     "domain": "proxmox.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Bistro",
+    "url": "https://bistro.ar0.eu/",
+    "description": "Turn Spare PC into Home Server",
+    "category": "linux-macos",
+    "subcategory": "▷ Server / Selfhosting",
+    "domain": "bistro.ar0.eu",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -57834,6 +57900,17 @@
     "subcategory": "▷ Raspberry Pi",
     "domain": "pinout.xyz",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Bistro",
+    "url": "https://bistro.ar0.eu/",
+    "description": "Turn Raspberry Pi into Home Server",
+    "category": "linux-macos",
+    "subcategory": "▷ Raspberry Pi",
+    "domain": "bistro.ar0.eu",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -77420,11 +77497,22 @@
   {
     "title": "⁠Husk",
     "url": "https://github.com/Leviidev/Husk",
-    "description": "Run Android APKs on iOS",
+    "description": "Run Android Apps on iOS",
     "category": "mobile",
     "subcategory": "▷ Android YouTube Apps",
     "domain": "github.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Andarium",
+    "url": "https://andarium.net/",
+    "description": "Run Android & Linux Apps on iOS / GitHub",
+    "category": "mobile",
+    "subcategory": "▷ Android YouTube Apps",
+    "domain": "andarium.net",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -79959,17 +80047,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠pspkg",
-    "url": "https://pspkg.com/",
-    "description": "PS3, PS4, & PS5 ROMs",
-    "category": "non-english",
-    "subcategory": "▷ Downloading / تحميل",
-    "domain": "pspkg.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Eternal Dream Arabization",
     "url": "https://www.etrdream.com/",
     "description": "Modern / Official / Retro Games Arabic Localization",
@@ -81154,6 +81231,17 @@
     "subcategory": "▷ Downloading / 下载",
     "domain": "tstrs.me",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠PanDownloader",
+    "url": "https://pandownloader.com/",
+    "description": "File Downloader / Baidu Netdisk / Quark Drive / CSDN",
+    "category": "non-english",
+    "subcategory": "▷ Downloading / 下载",
+    "domain": "pandownloader.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -83354,6 +83442,17 @@
     "subcategory": "▷ Streaming",
     "domain": "dessinanime.cc",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Miaw Sports",
+    "url": "https://miaw.ltd/",
+    "description": "Live TV / Sports",
+    "category": "non-english",
+    "subcategory": "▷ Streaming",
+    "domain": "miaw.ltd",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -85774,6 +85873,17 @@
     "subcategory": "▷ Streaming",
     "domain": "toonitalia.xyz",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Calciogratis",
+    "url": "https://calciogratis.live/",
+    "description": "Live TV / Sports",
+    "category": "non-english",
+    "subcategory": "▷ Streaming",
+    "domain": "calciogratis.live",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -108504,6 +108614,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠hop",
+    "url": "https://github.com/Arjun-Ingole/hop",
+    "description": "Dual-Booting Tool",
+    "category": "system-tools",
+    "subcategory": "▷ USB / Bootloaders",
+    "domain": "github.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "MediaCreationTool",
     "url": "https://github.com/AveYo/MediaCreationTool.bat",
     "description": "Windows Deployment Automation",
@@ -109357,17 +109478,6 @@
     "category": "text-tools",
     "subcategory": "▷ Pastebins",
     "domain": "pastee.dev",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "pst.moe",
-    "url": "https://pst.moe/",
-    "description": "Multi-Syntax",
-    "category": "text-tools",
-    "subcategory": "▷ Pastebins",
-    "domain": "pst.moe",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -112970,23 +113080,23 @@
     "is_tip": false
   },
   {
-    "title": "BTDigg",
-    "url": "https://btdig.com/",
-    "description": "",
-    "category": "torrenting",
-    "subcategory": "▷ Aggregators",
-    "domain": "btdig.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "FileMood",
     "url": "https://filemood.com/",
     "description": "",
     "category": "torrenting",
     "subcategory": "▷ Aggregators",
     "domain": "filemood.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "BTDigg",
+    "url": "https://btdig.com/",
+    "description": "DHT-Based",
+    "category": "torrenting",
+    "subcategory": "▷ Aggregators",
+    "domain": "btdig.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -113010,6 +113120,17 @@
     "subcategory": "▷ Aggregators",
     "domain": "torrentproject.cc",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Trove Search",
+    "url": "https://trovesearch.org/",
+    "description": "DHT-Based",
+    "category": "torrenting",
+    "subcategory": "▷ Aggregators",
+    "domain": "trovesearch.org",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -119229,6 +119350,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Full90",
+    "url": "https://full90.org/",
+    "description": "",
+    "category": "video",
+    "subcategory": "▷ Live Sports",
+    "domain": "full90.org",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "FawaNews",
     "url": "http://www.fawanews.sc/",
     "description": "",
@@ -119991,17 +120123,6 @@
     "title": "LightDLMovies",
     "url": "https://rentry.co/FMHYB64#lightdl",
     "description": "Movies / TV / 1080p / HEVC / Use Adblock",
-    "category": "video",
-    "subcategory": "▷ IPTV Players",
-    "domain": "rentry.co",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Vadapav",
-    "url": "https://rentry.co/FMHYB64#vadapav",
-    "description": "Movies / TV / 4K / HEVC",
     "category": "video",
     "subcategory": "▷ IPTV Players",
     "domain": "rentry.co",
