@@ -11,17 +11,6 @@
     "is_tip": false
   },
   {
-    "title": "Meta AI",
-    "url": "https://www.meta.ai/",
-    "description": "Muse Spark 1.3 / Muse Glimmer 30B / May Require Sign-Up / Unlimited",
-    "category": "ai",
-    "subcategory": "▷ Official Model Sites",
-    "domain": "meta.ai",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "ChatGPT",
     "url": "https://chatgpt.com/",
     "description": "GPT-5.6 Luna / Unlimited / Add Features / r/OpenAI / r/ChatGPT / Discord",
@@ -803,6 +792,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Longcat AI Video",
+    "url": "https://longcat.ai/chat/",
+    "description": "10 Daily / Sign-Up",
+    "category": "ai",
+    "subcategory": "▷ [Grammar Check](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools#wiki_.25B7_grammar_check)",
+    "domain": "longcat.ai",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "ModelScope Video",
     "url": "https://modelscope.ai/civision/video-generation",
     "description": "Wan 2.2 14B / 3 Daily / Note",
@@ -875,17 +875,6 @@
     "category": "ai",
     "subcategory": "▷ [Grammar Check](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools#wiki_.25B7_grammar_check)",
     "domain": "skillry.dev",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Meta AI",
-    "url": "https://www.meta.ai/",
-    "description": "Muse Image / Generating + Editing / Unlimited / Meta Sign-Up",
-    "category": "ai",
-    "subcategory": "▷ [Grammar Check](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools#wiki_.25B7_grammar_check)",
-    "domain": "meta.ai",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -1271,17 +1260,6 @@
     "category": "ai",
     "subcategory": "▷ [Image Restoration](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/image-tools#wiki_.25B7_upscale_.2F_restore)",
     "domain": "musicgpt.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Eapy",
-    "url": "https://home.eapy.io/",
-    "description": "MIDI Sample Generator",
-    "category": "ai",
-    "subcategory": "▷ [Image Restoration](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/image-tools#wiki_.25B7_upscale_.2F_restore)",
-    "domain": "home.eapy.io",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -1687,7 +1665,7 @@
     "url": "https://github.com/LouisShark/chatgpt_system_prompt",
     "description": "Prompt Directory",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "github.com",
     "is_new": false,
     "is_broken": false,
@@ -1698,7 +1676,7 @@
     "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
     "description": "Prompt Directory",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "github.com",
     "is_new": false,
     "is_broken": false,
@@ -1709,7 +1687,7 @@
     "url": "https://agentcraft.dev/en/prompts/",
     "description": "Prompt Directory",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "agentcraft.dev",
     "is_new": false,
     "is_broken": false,
@@ -1720,7 +1698,7 @@
     "url": "https://github.com/0xeb/TheBigPromptLibrary",
     "description": "Prompt Directory",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "github.com",
     "is_new": false,
     "is_broken": false,
@@ -1729,9 +1707,9 @@
   {
     "title": "Jailbreak Listings",
     "url": "https://rentry.org/jb-listing",
-    "description": "Prompt Directories / Jailbreaks",
+    "description": "Prompt Directories / Abliteration",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "rentry.org",
     "is_new": false,
     "is_broken": false,
@@ -1742,7 +1720,7 @@
     "url": "https://github.com/asgeirtj/system_prompts_leaks",
     "description": "AI System Prompts",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "github.com",
     "is_new": false,
     "is_broken": false,
@@ -1751,9 +1729,9 @@
   {
     "title": "InjectPrompt Companion",
     "url": "https://companion.injectprompt.com/",
-    "description": "AI Jailbreak Prompt Assistant",
+    "description": "Abliteration Prompt Assistant",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "companion.injectprompt.com",
     "is_new": false,
     "is_broken": false,
@@ -1762,11 +1740,22 @@
   {
     "title": "⁠Heretic",
     "url": "https://github.com/Vinay-Umrethe/heretic",
-    "description": "AI Jailbreak / Anti-Censorship Tool / Discord",
+    "description": "Abliteration Toolkit / Discord",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "github.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Lucid Toolkit",
+    "url": "https://lucid-toolkit.org/",
+    "description": "Abliteration Toolkit ⁠/ GitHub",
+    "category": "ai",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
+    "domain": "lucid-toolkit.org",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -1775,7 +1764,7 @@
     "url": "https://www.promptfoo.dev/",
     "description": "Prompt Playgrounds / Discord / GitHub",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "promptfoo.dev",
     "is_new": false,
     "is_broken": false,
@@ -1786,7 +1775,7 @@
     "url": "https://gobble.bot/",
     "description": "Generate Text Files for Chatbots",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "gobble.bot",
     "is_new": false,
     "is_broken": false,
@@ -1797,7 +1786,7 @@
     "url": "https://llmresourceshub.vercel.app/",
     "description": "AI Directory",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "llmresourceshub.vercel.app",
     "is_new": false,
     "is_broken": false,
@@ -1808,7 +1797,7 @@
     "url": "https://itsbetterwithai.com/",
     "description": "AI Directory",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "itsbetterwithai.com",
     "is_new": false,
     "is_broken": false,
@@ -1819,7 +1808,7 @@
     "url": "https://www.gptdemo.net/gpt/search?lg=en&cate=&keywords=&tags=free,&sort=popular",
     "description": "AI Directory",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "gptdemo.net",
     "is_new": false,
     "is_broken": false,
@@ -1830,7 +1819,7 @@
     "url": "https://openrouter.ai/rankings",
     "description": "Chatbot Popularity Rankings / Discord / GitHub",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "openrouter.ai",
     "is_new": false,
     "is_broken": false,
@@ -1841,7 +1830,7 @@
     "url": "https://labs.scale.com/leaderboard",
     "description": "Chatbot Leaderboards",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "labs.scale.com",
     "is_new": false,
     "is_broken": false,
@@ -1852,7 +1841,7 @@
     "url": "https://contextarena.ai/",
     "description": "Chatbot Leaderboards / Benchmarks",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "contextarena.ai",
     "is_new": false,
     "is_broken": false,
@@ -1863,7 +1852,7 @@
     "url": "https://rankedagi.com/",
     "description": "Chatbot Leaderboards / Benchmarks",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "rankedagi.com",
     "is_new": false,
     "is_broken": false,
@@ -1874,7 +1863,7 @@
     "url": "https://llm-stats.com/",
     "description": "Chatbot Leaderboard / X / Discord",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "llm-stats.com",
     "is_new": false,
     "is_broken": false,
@@ -1885,7 +1874,7 @@
     "url": "https://openlm.ai/chatbot-arena/",
     "description": "Chatbot Leaderboard",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "openlm.ai",
     "is_new": false,
     "is_broken": false,
@@ -1896,7 +1885,7 @@
     "url": "https://www.wolfram.com/llm-benchmarking-project/",
     "description": "Chatbot Leaderboards / Benchmarks",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "wolfram.com",
     "is_new": false,
     "is_broken": false,
@@ -1907,7 +1896,7 @@
     "url": "https://epoch.ai/eci",
     "description": "Combines Multiple AI Benchmarks",
     "category": "ai",
-    "subcategory": "▷ AI Prompts",
+    "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "epoch.ai",
     "is_new": false,
     "is_broken": false,
@@ -2702,6 +2691,17 @@
     "subcategory": "▷ Concerts / Live Performances",
     "domain": "etreedb.org",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "ARTE Concert",
+    "url": "https://www.arte.tv/en/arte-concert/",
+    "description": "Full Concerts / Festivals / Opera / Regional & Time Restrictions",
+    "category": "audio",
+    "subcategory": "▷ Concerts / Live Performances",
+    "domain": "arte.tv",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -4704,6 +4704,17 @@
     "subcategory": "▷ Audio Ripping Tools",
     "domain": "github.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Flacora",
+    "url": "https://github.com/spotbye/Flacora",
+    "description": "Deezer / Qobuz / Tidal / Amazon Music / FLAC",
+    "category": "audio",
+    "subcategory": "▷ Audio Ripping Tools",
+    "domain": "github.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -8301,6 +8312,17 @@
     "subcategory": "▷ Audio Plugins",
     "domain": "pianobook.co.uk",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Carla",
+    "url": "https://kx.studio/Applications:Carla",
+    "description": "Modular Audio Plugin Host / GitHub",
+    "category": "audio",
+    "subcategory": "▷ Audio Plugins",
+    "domain": "kx.studio",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -14615,6 +14637,17 @@
     "subcategory": "▷ Pen Testing",
     "domain": "noraj.github.io",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠doggo",
+    "url": "https://github.com/mr-karan/doggo",
+    "description": "Command-line DNS Client",
+    "category": "developer-tools",
+    "subcategory": "▷ DNS Tools",
+    "domain": "github.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -27830,17 +27863,6 @@
     "is_tip": false
   },
   {
-    "title": "Wiki Timeline",
-    "url": "https://wiki-timeline.com/",
-    "description": "Create Timelines from Wiki Articles",
-    "category": "educational",
-    "subcategory": "▷ Wikipedia Tools",
-    "domain": "wiki-timeline.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Icaros",
     "url": "https://github.com/Xanashi/Icaros",
     "description": "Add Explorer Thumbnails to any Video Format",
@@ -27913,17 +27935,6 @@
     "category": "file-tools",
     "subcategory": "▷ Download Managers",
     "domain": "hydra.javad.dev",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "ArrowDL",
-    "url": "https://www.arrow-dl.com/",
-    "description": "Download Manager / Firefox / Chrome / Windows, macOS, Linux / GitHub",
-    "category": "file-tools",
-    "subcategory": "▷ Download Managers",
-    "domain": "arrow-dl.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -28244,6 +28255,28 @@
     "subcategory": "▷ File Managers",
     "domain": "softwareok.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Explorer Tab Utility",
+    "url": "https://github.com/w4po/ExplorerTabUtility",
+    "description": "File Manager",
+    "category": "file-tools",
+    "subcategory": "▷ File Managers",
+    "domain": "github.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Arke",
+    "url": "https://github.com/Koimsurai/Arke",
+    "description": "File Manager",
+    "category": "file-tools",
+    "subcategory": "▷ File Managers",
+    "domain": "github.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -29530,17 +29563,6 @@
     "category": "file-tools",
     "subcategory": "▷ P2P Transfer",
     "domain": "filebin.net",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "file.kiwi",
-    "url": "https://file.kiwi/",
-    "description": "Unlimited / 90 Hours / File Expiry",
-    "category": "file-tools",
-    "subcategory": "▷ P2P Transfer",
-    "domain": "file.kiwi",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -30879,7 +30901,7 @@
   {
     "title": "ReShade",
     "url": "https://reshade.me/",
-    "description": "Generic Post-Processing Injector / Easy Installer / Shaders / HDR / DX11 Improvement / Discord / GitHub / Windows, Linux",
+    "description": "Generic Post-Processing Injector / Easy Installer / Shaders / HDR / HDR Installer / DX11 Improvement / Discord / GitHub / Windows, Linux",
     "category": "gaming-tools",
     "subcategory": "▷ Optimization Tools",
     "domain": "reshade.me",
@@ -32175,6 +32197,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Video Game Graph",
+    "url": "https://videogamegraph.com/",
+    "description": "Game Chapter Ratings / Interactive Charts / Community Rankings",
+    "category": "gaming-tools",
+    "subcategory": "▷ Curated Recommendations",
+    "domain": "videogamegraph.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Nodal",
     "url": "https://nodal.gg/",
     "description": "Game Recommendations / Similar Game Discovery",
@@ -32914,10 +32947,21 @@
   {
     "title": "⁠Soda Arcade",
     "url": "https://soda-arcade.com/",
-    "description": "Streaming Multiplayer Games / Matchmaking / Tournaments / Signup Required",
+    "description": "Streaming Multiplayer Games / Matchmaking / Tournaments / Signup Required / Discord",
     "category": "gaming-tools",
     "subcategory": "▷ Steam Workshop Downloaders",
     "domain": "soda-arcade.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Nearcade",
+    "url": "http://nearcade.cutefame.net/",
+    "description": "Self-Hosted Remote Play / GitHub",
+    "category": "gaming-tools",
+    "subcategory": "▷ Steam Workshop Downloaders",
+    "domain": "nearcade.cutefame.net",
     "is_new": true,
     "is_broken": false,
     "is_tip": false
@@ -37158,6 +37202,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠The Dark Games",
+    "url": "https://the-dark-games.com/",
+    "description": "Download / Pre-Installed / Subreddit",
+    "category": "gaming",
+    "subcategory": "General",
+    "domain": "the-dark-games.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "g4u",
     "url": "https://g4u.to/",
     "description": "Download / PW: 404",
@@ -37175,17 +37230,6 @@
     "category": "gaming",
     "subcategory": "General",
     "domain": "gload.to",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠The Dark Games",
-    "url": "https://the-dark-games.com/",
-    "description": "Download / Pre-Installed / Subreddit",
-    "category": "gaming",
-    "subcategory": "General",
-    "domain": "the-dark-games.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -39133,17 +39177,6 @@
     "category": "gaming",
     "subcategory": "▷ ROM Sites",
     "domain": "romspedia.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "RPGOnly",
-    "url": "https://rpgonly.com",
-    "description": "ROMs",
-    "category": "gaming",
-    "subcategory": "▷ ROM Sites",
-    "domain": "rpgonly.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -42159,6 +42192,17 @@
     "subcategory": "▷ Multi-Game Sites",
     "domain": "albinoblacksheep.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Sploder",
+    "url": "https://www.sploder.net/",
+    "description": "Browser Games / Creator",
+    "category": "gaming",
+    "subcategory": "▷ Multi-Game Sites",
+    "domain": "sploder.net",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -49555,17 +49599,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠DOF Simulator",
-    "url": "https://dofsimulator.net/",
-    "description": "Interactive Depth of Field & Bokeh Simulator",
-    "category": "image-tools",
-    "subcategory": "▷ Color Pickers",
-    "domain": "dofsimulator.net",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "MagicLantern",
     "url": "https://www.magiclantern.fm/",
     "description": "Custom Canon EOS Firmware / Unsupported / Subreddit / Discord",
@@ -50116,39 +50149,6 @@
     "is_tip": false
   },
   {
-    "title": "Jam",
-    "url": "https://jam.systems/",
-    "description": "Voice Chat / Web",
-    "category": "internet-tools",
-    "subcategory": "▷ Chat Tools",
-    "domain": "jam.systems",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "TeaSpeak",
-    "url": "https://teaspeak.de/gb/",
-    "description": "Voice Chat / Windows, Linux, Web",
-    "category": "internet-tools",
-    "subcategory": "▷ Chat Tools",
-    "domain": "teaspeak.de",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "TeamSpeak",
-    "url": "https://www.teamspeak.com/",
-    "description": "Voice Chat / Windows, macOS, Linux / Warning",
-    "category": "internet-tools",
-    "subcategory": "▷ Chat Tools",
-    "domain": "teamspeak.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Twist",
     "url": "https://twist.com/",
     "description": "Collaboration Chat Manager / All Platforms",
@@ -50166,83 +50166,6 @@
     "category": "internet-tools",
     "subcategory": "▷ Chat Tools",
     "domain": "chromewebstore.google.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Guildbit",
-    "url": "https://guildbit.com/",
-    "description": "Voice Chat Servers / Web",
-    "category": "internet-tools",
-    "subcategory": "▷ Chat Tools",
-    "domain": "guildbit.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠Proton Meet",
-    "url": "https://proton.me/meet",
-    "description": "Video Chat / All Platforms",
-    "category": "internet-tools",
-    "subcategory": "▷ Chat Tools",
-    "domain": "proton.me",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Videolink2me",
-    "url": "https://videolink2me.com/",
-    "description": "Video Chat / Web",
-    "category": "internet-tools",
-    "subcategory": "▷ Chat Tools",
-    "domain": "videolink2me.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Jitsi",
-    "url": "https://jitsi.org/",
-    "description": "Video Chat / Web App / Android, iOS / GitHub",
-    "category": "internet-tools",
-    "subcategory": "▷ Chat Tools",
-    "domain": "jitsi.org",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Briefing",
-    "url": "https://brie.fi/ng",
-    "description": "Video Chat / Web",
-    "category": "internet-tools",
-    "subcategory": "▷ Chat Tools",
-    "domain": "brie.fi",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "GoTeam",
-    "url": "https://goteam.video/",
-    "description": "Video Chat / Web",
-    "category": "internet-tools",
-    "subcategory": "▷ Chat Tools",
-    "domain": "goteam.video",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠Linkello",
-    "url": "https://call.linkello.com/",
-    "description": "Video Chat / Web",
-    "category": "internet-tools",
-    "subcategory": "▷ Chat Tools",
-    "domain": "call.linkello.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -50309,6 +50232,116 @@
     "category": "internet-tools",
     "subcategory": "▷ Chat Tools",
     "domain": "github.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Proton Meet",
+    "url": "https://proton.me/meet",
+    "description": "Video Chat / All Platforms",
+    "category": "internet-tools",
+    "subcategory": "▷ Video / Voice Chat",
+    "domain": "proton.me",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "TeaSpeak",
+    "url": "https://teaspeak.de/gb/",
+    "description": "Voice Chat / Windows, Linux, Web",
+    "category": "internet-tools",
+    "subcategory": "▷ Video / Voice Chat",
+    "domain": "teaspeak.de",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "TeamSpeak",
+    "url": "https://www.teamspeak.com/",
+    "description": "Voice Chat / Windows, macOS, Linux / Warning",
+    "category": "internet-tools",
+    "subcategory": "▷ Video / Voice Chat",
+    "domain": "teamspeak.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Guildbit",
+    "url": "https://guildbit.com/",
+    "description": "Voice Chat Servers / Web",
+    "category": "internet-tools",
+    "subcategory": "▷ Video / Voice Chat",
+    "domain": "guildbit.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Videolink2me",
+    "url": "https://videolink2me.com/",
+    "description": "Video Chat / Web",
+    "category": "internet-tools",
+    "subcategory": "▷ Video / Voice Chat",
+    "domain": "videolink2me.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Jitsi",
+    "url": "https://jitsi.org/",
+    "description": "Video Chat / Web App / Android, iOS / GitHub",
+    "category": "internet-tools",
+    "subcategory": "▷ Video / Voice Chat",
+    "domain": "jitsi.org",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Briefing",
+    "url": "https://brie.fi/ng",
+    "description": "Video Chat / Web",
+    "category": "internet-tools",
+    "subcategory": "▷ Video / Voice Chat",
+    "domain": "brie.fi",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "GoTeam",
+    "url": "https://goteam.video/",
+    "description": "Video Chat / Web",
+    "category": "internet-tools",
+    "subcategory": "▷ Video / Voice Chat",
+    "domain": "goteam.video",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Linkello",
+    "url": "https://call.linkello.com/",
+    "description": "Video Chat / Web",
+    "category": "internet-tools",
+    "subcategory": "▷ Video / Voice Chat",
+    "domain": "call.linkello.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Jam",
+    "url": "https://jam.systems/",
+    "description": "Voice Chat / Web",
+    "category": "internet-tools",
+    "subcategory": "▷ Video / Voice Chat",
+    "domain": "jam.systems",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -60209,7 +60242,7 @@
     "category": "misc",
     "subcategory": "General",
     "domain": "omeg4-dev.github.io",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -74069,7 +74102,7 @@
     "category": "mobile",
     "subcategory": "▷ Android Utilities",
     "domain": "omeg4-dev.github.io",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -79525,7 +79558,7 @@
     "category": "mobile",
     "subcategory": "▷ iOS Anime",
     "domain": "apps.apple.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -84283,12 +84316,12 @@
   },
   {
     "title": "stokourbeti",
-    "url": "https://stokourbeti.online/",
+    "url": "https://stokourbeti.top/",
     "description": "Live Sports",
     "category": "non-english",
     "subcategory": "▷ Streaming",
-    "domain": "stokourbeti.online",
-    "is_new": false,
+    "domain": "stokourbeti.top",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -104011,7 +104044,7 @@
     "category": "social-media-tools",
     "subcategory": "▷ YouTube Downloaders",
     "domain": "yt1s.com.co",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -106989,17 +107022,6 @@
     "title": "SmartSystemMenu",
     "url": "https://github.com/AlexanderPro/SmartSystemMenu",
     "description": "Tweaked System Menu",
-    "category": "system-tools",
-    "subcategory": "▷ System Tweaks",
-    "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Explorer Tab Utility",
-    "url": "https://github.com/w4po/ExplorerTabUtility",
-    "description": "Improved / Tweaked File Explorers",
     "category": "system-tools",
     "subcategory": "▷ System Tweaks",
     "domain": "github.com",
@@ -113675,12 +113697,12 @@
   },
   {
     "title": "⁠Disc Image Studio",
-    "url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/blob/main/README.en.md",
+    "url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/blob/main/docs/README.en.md",
     "description": "Burn Visible Images onto Optical Discs",
     "category": "video-tools",
     "subcategory": "▷ Physical Media Tools",
     "domain": "github.com",
-    "is_new": false,
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -116259,6 +116281,17 @@
     "is_tip": false
   },
   {
+    "title": "Reelby",
+    "url": "https://reelby.st/",
+    "description": "4K / External Subs / Popup + Redirect Free",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "reelby.st",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Koddo",
     "url": "https://koddo.to/",
     "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
@@ -116331,17 +116364,6 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "rivo.st",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Reelby",
-    "url": "https://reelby.st/",
-    "description": "4K / External Subs / Popup + Redirect Free",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "reelby.st",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -116481,7 +116503,7 @@
   {
     "title": "Willow",
     "url": "https://willowmovies.com/",
-    "description": "1080p / 4K Guide",
+    "description": "1080p / 4K Guide / Discord",
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "willowmovies.com",
@@ -116530,6 +116552,17 @@
     "subcategory": "▷ Stream Aggregators",
     "domain": "flixheaven.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Movi47",
+    "url": "https://movi47.site/",
+    "description": "4K / Dual Audio / Pop up + Redirect Free",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "movi47.site",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -116743,17 +116776,6 @@
     "is_tip": false
   },
   {
-    "title": "Play4u",
-    "url": "https://play4u.org/",
-    "description": "1080p / Dual Audio / Popup + Redirect Free",
-    "category": "video",
-    "subcategory": "▷ Dedicated-Server",
-    "domain": "play4u.org",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "OnionPlay",
     "url": "https://onionplay.ae/",
     "description": "1080p / Switch to Dedicated First Player / Discord",
@@ -116899,7 +116921,7 @@
   {
     "title": "Heartive",
     "url": "https://heartivewatch.pages.dev/",
-    "description": "12 Sources / Popup + Redirect Free",
+    "description": "12 Sources / Ad-Toggle",
     "category": "video",
     "subcategory": "▷ Multi-Server",
     "domain": "heartivewatch.pages.dev",
@@ -120727,7 +120749,7 @@
   {
     "title": "AnymeX",
     "url": "https://anymex.vercel.app/",
-    "description": "Anime Streaming App / Extension Guide / Windows, macOS, Linux / GitHub",
+    "description": "Anime Streaming App / Windows, macOS, Linux / GitHub",
     "category": "video",
     "subcategory": "▷ Anime Streaming Apps",
     "domain": "anymex.vercel.app",
