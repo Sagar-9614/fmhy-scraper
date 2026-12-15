@@ -1755,7 +1755,7 @@
     "category": "ai",
     "subcategory": "▷ AI Prompts / Jailbreaking",
     "domain": "lucid-toolkit.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -2701,7 +2701,7 @@
     "category": "audio",
     "subcategory": "▷ Concerts / Live Performances",
     "domain": "arte.tv",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -4556,7 +4556,7 @@
   {
     "title": "⁠cyan-dl",
     "url": "https://cyan-dl.pages.dev/",
-    "description": "Amazon Music Downloader",
+    "description": "Amazon Music / FLAC / Atmos / 360RA",
     "category": "audio",
     "subcategory": "▷ Audio Ripping Sites",
     "domain": "cyan-dl.pages.dev",
@@ -4714,7 +4714,7 @@
     "category": "audio",
     "subcategory": "▷ Audio Ripping Tools",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -8322,7 +8322,7 @@
     "category": "audio",
     "subcategory": "▷ Audio Plugins",
     "domain": "kx.studio",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -11550,6 +11550,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠freecode",
+    "url": "https://freecode.sh/",
+    "description": "DeepSeek 4.1 / Gemini 4 Neon / Sign-Up",
+    "category": "developer-tools",
+    "subcategory": "▷ AI Web Coding",
+    "domain": "freecode.sh",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "MiniMax AI",
     "url": "https://agent.minimax.io/",
     "description": "MiniMax M3.1-Flash (Max) / MiniMax M3 (Thinking) / Sign-Up / GitHub",
@@ -14647,7 +14658,7 @@
     "category": "developer-tools",
     "subcategory": "▷ DNS Tools",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -19554,6 +19565,17 @@
     "subcategory": "▷ Rocketry",
     "domain": "github.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠WebFPV",
+    "url": "https://webfpv.org/",
+    "description": "FPV Drone Simulator / Real Firmware",
+    "category": "educational",
+    "subcategory": "▷ Drones",
+    "domain": "webfpv.org",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -27929,17 +27951,6 @@
     "is_tip": false
   },
   {
-    "title": "Hydra",
-    "url": "https://hydra.javad.dev/",
-    "description": "Multi-Connection / Windows, macOS, Linux / GitHub",
-    "category": "file-tools",
-    "subcategory": "▷ Download Managers",
-    "domain": "hydra.javad.dev",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Varia",
     "url": "https://github.com/giantpinkrobots/varia",
     "description": "Download Manager / Firefox / Chrome / Extension / Windows, macOS, Linux",
@@ -28276,7 +28287,7 @@
     "category": "file-tools",
     "subcategory": "▷ File Managers",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -28332,6 +28343,72 @@
     "subcategory": "▷ File Managers",
     "domain": "vifm.info",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Recoll",
+    "url": "https://www.recoll.org/",
+    "description": "File Search Engine / Addon",
+    "category": "file-tools",
+    "subcategory": "▷ File Searching",
+    "domain": "recoll.org",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "DocFetcher",
+    "url": "https://docfetcher.sourceforge.io/",
+    "description": "File Search Engine",
+    "category": "file-tools",
+    "subcategory": "▷ File Searching",
+    "domain": "docfetcher.sourceforge.io",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Orange",
+    "url": "https://0-range.github.io/",
+    "description": "File Search Engine",
+    "category": "file-tools",
+    "subcategory": "▷ File Searching",
+    "domain": "0-range.github.io",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "AnyTXT",
+    "url": "https://anytxt.net/",
+    "description": "File Search Engine",
+    "category": "file-tools",
+    "subcategory": "▷ File Searching",
+    "domain": "anytxt.net",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Lertaro",
+    "url": "https://github.com/Lertaro/Lertaro",
+    "description": "File Search Engine",
+    "category": "file-tools",
+    "subcategory": "▷ File Searching",
+    "domain": "github.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "WizFile",
+    "url": "https://antibody-software.com/wizfile/",
+    "description": "File Search Engine",
+    "category": "file-tools",
+    "subcategory": "▷ File Searching",
+    "domain": "antibody-software.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -29245,6 +29322,17 @@
     "subcategory": "▷ PDF Conversion Tools",
     "domain": "learn.microsoft.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠dufs",
+    "url": "https://github.com/sigoden/dufs",
+    "description": "File Server",
+    "category": "file-tools",
+    "subcategory": "▷ PDF Conversion Tools",
+    "domain": "github.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -32203,7 +32291,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ Curated Recommendations",
     "domain": "videogamegraph.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -32958,11 +33046,11 @@
   {
     "title": "⁠Nearcade",
     "url": "http://nearcade.cutefame.net/",
-    "description": "Self-Hosted Remote Play / GitHub",
+    "description": "Self-Hosted Remote Play / Discord / GitHub",
     "category": "gaming-tools",
     "subcategory": "▷ Steam Workshop Downloaders",
     "domain": "nearcade.cutefame.net",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -36186,6 +36274,17 @@
     "subcategory": "▷ Pokemon Tools",
     "domain": "pokecommunity.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠PokeDaisy",
+    "url": "https://pokedaisy.com/",
+    "description": "Companion, QOL Features, and Wide Screen / Multi-Platform / Multi-System / Discord / GitLab",
+    "category": "gaming-tools",
+    "subcategory": "▷ Pokemon Tools",
+    "domain": "pokedaisy.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -42202,7 +42301,7 @@
     "category": "gaming",
     "subcategory": "▷ Multi-Game Sites",
     "domain": "sploder.net",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -45525,6 +45624,17 @@
     "subcategory": "▷ Image Effects",
     "domain": "nathanielw.github.io",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠The Brainmade Mark",
+    "url": "https://brainmade.org/",
+    "description": "Human-Made Logo",
+    "category": "image-tools",
+    "subcategory": "▷ [Mac Image Editing](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/linux#wiki_.25B7_mac_image)",
+    "domain": "brainmade.org",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -70158,6 +70268,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠OnlyHumans",
+    "url": "https://a90.com/onlyhumans",
+    "description": "Interactive Captcha Game",
+    "category": "misc",
+    "subcategory": "▷ Interactive",
+    "domain": "a90.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Cafe and Diner",
     "url": "https://www.cafeanddiner.com/",
     "description": "Browser Mystery Game",
@@ -71473,17 +71594,6 @@
     "category": "misc",
     "subcategory": "▷ Live Cameras",
     "domain": "cctv-world.kr",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "meow.camera",
-    "url": "https://meow.camera/",
-    "description": "Chinese Cat Cams / Android / iOS / Discord",
-    "category": "misc",
-    "subcategory": "▷ Live Cameras",
-    "domain": "meow.camera",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -76848,7 +76958,7 @@
   {
     "title": "⁠Zangetsu",
     "url": "https://zangetsu.online/",
-    "description": "Movies / TV / Anime / Discord / GitHub",
+    "description": "Movies / TV / Anime / Stremio Addons / Discord / GitHub",
     "category": "mobile",
     "subcategory": "▷ Android Relaxation",
     "domain": "zangetsu.online",
@@ -78408,17 +78518,6 @@
     "is_tip": false
   },
   {
-    "title": "ios.cfw.guide",
-    "url": "https://ios.cfw.guide/sideloading-apps/",
-    "description": "Sideloading Guides",
-    "category": "mobile",
-    "subcategory": "▷ iOS Sideloading",
-    "domain": "ios.cfw.guide",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "⁠spanani Store",
     "url": "https://github.com/spananide/spanani-store",
     "description": "WiFi Sideloading (Weekly Refresh) / iOS I 17.0 & Above",
@@ -79437,6 +79536,17 @@
     "category": "mobile",
     "subcategory": "▷ iOS Relaxation",
     "domain": "apps.apple.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Zangetsu",
+    "url": "https://zangetsu.online/",
+    "description": "Movies / TV / Anime / Stremio Addons / Discord / GitHub",
+    "category": "mobile",
+    "subcategory": "▷ iOS Relaxation",
+    "domain": "zangetsu.online",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -84321,7 +84431,7 @@
     "category": "non-english",
     "subcategory": "▷ Streaming",
     "domain": "stokourbeti.top",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -84806,6 +84916,17 @@
     "subcategory": "▷ Downloading",
     "domain": "animedubhindi.link",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠MyAnimeRoll",
+    "url": "https://myanimeroll.in/",
+    "description": "Anime / Dub / 1080p",
+    "category": "non-english",
+    "subcategory": "▷ Downloading",
+    "domain": "myanimeroll.in",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -85993,17 +86114,6 @@
     "category": "non-english",
     "subcategory": "▷ Reading / Leggere",
     "domain": "jref.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "fuseji",
-    "url": "https://fuseji.net/",
-    "description": "Hidden Character Search",
-    "category": "non-english",
-    "subcategory": "▷ Reading / Leggere",
-    "domain": "fuseji.net",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -91872,17 +91982,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠AniHub",
-    "url": "https://anihub.com.tr/",
-    "description": "Anime / Region Locked",
-    "category": "non-english",
-    "subcategory": "▷ Streaming / İzleme",
-    "domain": "anihub.com.tr",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "AsyaAnimeleri",
     "url": "https://asyaanimeleri.top/",
     "description": "Anime",
@@ -91896,7 +91995,7 @@
   {
     "title": "⁠Animpow",
     "url": "https://animpow.com/",
-    "description": "Anime",
+    "description": "Anime / Signup Required",
     "category": "non-english",
     "subcategory": "▷ Streaming / İzleme",
     "domain": "animpow.com",
@@ -104896,6 +104995,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠PeekVoya",
+    "url": "https://peekvoya.com/",
+    "description": "Facebook Viewer",
+    "category": "social-media-tools",
+    "subcategory": "▷ Twitter/X Customization",
+    "domain": "peekvoya.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "FBPurity",
     "url": "https://www.fbpurity.com/",
     "description": "Facebook Enhancement Extensions",
@@ -107015,6 +107125,17 @@
     "subcategory": "▷ System Tweaks",
     "domain": "cerebroapp.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Windows Dynamic Island",
+    "url": "https://gitlab.com/alwaysmesmerizingyou/Windows-Dynamic-Island/",
+    "description": "Dynamic Island Widget for Windows",
+    "category": "system-tools",
+    "subcategory": "▷ System Tweaks",
+    "domain": "gitlab.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -110649,6 +110770,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Collabora Office",
+    "url": "https://www.collaboraoffice.com/",
+    "description": "Office Suite",
+    "category": "text-tools",
+    "subcategory": "▷ Office Suites",
+    "domain": "collaboraoffice.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Office365Version",
     "url": "https://www.office365versions.com/",
     "description": "Office 365 Version History",
@@ -113702,7 +113834,7 @@
     "category": "video-tools",
     "subcategory": "▷ Physical Media Tools",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -115247,17 +115379,6 @@
     "is_tip": false
   },
   {
-    "title": "yoink.tools",
-    "url": "https://yoink.tools/",
-    "description": "Multi-Site / Online",
-    "category": "video-tools",
-    "subcategory": "▷ Kodi Tools",
-    "domain": "yoink.tools",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "AMP4",
     "url": "https://amp4.cc/",
     "description": "Multi-Site / Online",
@@ -116369,13 +116490,13 @@
     "is_tip": false
   },
   {
-    "title": "SubZero",
-    "url": "https://subzero.pw/home",
-    "description": "4K / Dual Audio / Popup + Redirect Free",
+    "title": "Chillnight",
+    "url": "https://chillnight.cc/",
+    "description": "1080p / Dual Audio / External Subs",
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
-    "domain": "subzero.pw",
-    "is_new": false,
+    "domain": "chillnight.cc",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -116490,6 +116611,17 @@
     "is_tip": false
   },
   {
+    "title": "NontonFlix",
+    "url": "https://nontonflix.com/",
+    "description": "1080p / Dual Audio / External Subtitles / Pop up + Redirect Free",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "nontonflix.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "HiveX",
     "url": "https://hivex.stream/",
     "description": "4K / Dual Audio / External Subs / Ad-Toggle",
@@ -116562,6 +116694,17 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "movi47.site",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Cyneva",
+    "url": "https://cyneva.space/",
+    "description": "4K / Dual Audio / External Subtitles / Pop up + Redirect Free",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "cyneva.space",
     "is_new": true,
     "is_broken": false,
     "is_tip": false
@@ -116875,13 +117018,24 @@
     "is_tip": false
   },
   {
-    "title": "TonkaCine",
-    "url": "https://tonkacine.watch/",
-    "description": "9 Sources / Popup + Redirect Free",
+    "title": "Vidbox",
+    "url": "https://vidbox.wtf/",
+    "description": "46 Sources / Popup + Redirect Free",
     "category": "video",
     "subcategory": "▷ Multi-Server",
-    "domain": "tonkacine.watch",
-    "is_new": false,
+    "domain": "vidbox.wtf",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Notflix",
+    "url": "https://www.notflixtv.com/",
+    "description": "100+ Sources / Popup + Redirect Free",
+    "category": "video",
+    "subcategory": "▷ Multi-Server",
+    "domain": "notflixtv.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -119174,6 +119328,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠CMVTV",
+    "url": "https://cmv-tv.pages.dev/",
+    "description": "",
+    "category": "video",
+    "subcategory": "▷ Live Sports",
+    "domain": "cmv-tv.pages.dev",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "GuruXsports",
     "url": "https://gurux.sportsguru.st/",
     "description": "",
@@ -119978,12 +120143,12 @@
   },
   {
     "title": "Cinetaro",
-    "url": "https://cinetaro.to/",
+    "url": "https://cinetaro.mov/",
     "description": "Movies / TV / Anime / 4K / HEVC",
     "category": "video",
     "subcategory": "▷ IPTV Players",
-    "domain": "cinetaro.to",
-    "is_new": false,
+    "domain": "cinetaro.mov",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -120687,17 +120852,6 @@
     "category": "video",
     "subcategory": "▷ [Educational Downloading](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_downloading)",
     "domain": "nexa.mov",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠Showberry",
-    "url": "https://github.com/Dackerie/showberry",
-    "description": "Streaming App / Windows, macOS, Linux",
-    "category": "video",
-    "subcategory": "▷ [Educational Downloading](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_downloading)",
-    "domain": "github.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -121798,6 +121952,17 @@
     "category": "video",
     "subcategory": "▷ Android TV / Firestick",
     "domain": "sozo.azamov.me",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Zangetsu",
+    "url": "https://zangetsu.online/",
+    "description": "Anime Streaming App / Stremio Addons / Discord / GitHub",
+    "category": "video",
+    "subcategory": "▷ Android TV / Firestick",
+    "domain": "zangetsu.online",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
