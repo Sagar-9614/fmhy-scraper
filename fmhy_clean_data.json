@@ -11556,7 +11556,7 @@
     "category": "developer-tools",
     "subcategory": "▷ AI Web Coding",
     "domain": "freecode.sh",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -19575,7 +19575,7 @@
     "category": "educational",
     "subcategory": "▷ Drones",
     "domain": "webfpv.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -28353,7 +28353,7 @@
     "category": "file-tools",
     "subcategory": "▷ File Searching",
     "domain": "recoll.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -28364,7 +28364,7 @@
     "category": "file-tools",
     "subcategory": "▷ File Searching",
     "domain": "docfetcher.sourceforge.io",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -28375,7 +28375,7 @@
     "category": "file-tools",
     "subcategory": "▷ File Searching",
     "domain": "0-range.github.io",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -28386,7 +28386,7 @@
     "category": "file-tools",
     "subcategory": "▷ File Searching",
     "domain": "anytxt.net",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -28397,7 +28397,7 @@
     "category": "file-tools",
     "subcategory": "▷ File Searching",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -28408,7 +28408,7 @@
     "category": "file-tools",
     "subcategory": "▷ File Searching",
     "domain": "antibody-software.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -29332,7 +29332,7 @@
     "category": "file-tools",
     "subcategory": "▷ PDF Conversion Tools",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -36284,7 +36284,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ Pokemon Tools",
     "domain": "pokedaisy.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -45634,7 +45634,7 @@
     "category": "image-tools",
     "subcategory": "▷ [Mac Image Editing](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/linux#wiki_.25B7_mac_image)",
     "domain": "brainmade.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -70274,7 +70274,7 @@
     "category": "misc",
     "subcategory": "▷ Interactive",
     "domain": "a90.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -84926,7 +84926,7 @@
     "category": "non-english",
     "subcategory": "▷ Downloading",
     "domain": "myanimeroll.in",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -105001,7 +105001,7 @@
     "category": "social-media-tools",
     "subcategory": "▷ Twitter/X Customization",
     "domain": "peekvoya.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -107135,7 +107135,7 @@
     "category": "system-tools",
     "subcategory": "▷ System Tweaks",
     "domain": "gitlab.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -110776,7 +110776,7 @@
     "category": "text-tools",
     "subcategory": "▷ Office Suites",
     "domain": "collaboraoffice.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -116496,7 +116496,7 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "chillnight.cc",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -116617,7 +116617,7 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "nontonflix.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -116705,7 +116705,7 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "cyneva.space",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -117024,7 +117024,7 @@
     "category": "video",
     "subcategory": "▷ Multi-Server",
     "domain": "vidbox.wtf",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -117035,7 +117035,7 @@
     "category": "video",
     "subcategory": "▷ Multi-Server",
     "domain": "notflixtv.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -119334,7 +119334,7 @@
     "category": "video",
     "subcategory": "▷ Live Sports",
     "domain": "cmv-tv.pages.dev",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -120148,7 +120148,7 @@
     "category": "video",
     "subcategory": "▷ IPTV Players",
     "domain": "cinetaro.mov",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
