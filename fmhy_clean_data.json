@@ -4556,7 +4556,7 @@
   {
     "title": "⁠cyan-dl",
     "url": "https://cyan-dl.pages.dev/",
-    "description": "Amazon Music / FLAC / Atmos / 360RA",
+    "description": "Amazon Music / FLAC / Atmos / 360RA / OPUS",
     "category": "audio",
     "subcategory": "▷ Audio Ripping Sites",
     "domain": "cyan-dl.pages.dev",
@@ -16236,17 +16236,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠Basic Knowledge 101",
-    "url": "https://www.basicknowledge101.com/",
-    "description": "Knowledgebase / Topic Learning",
-    "category": "educational",
-    "subcategory": "▷ Downloading",
-    "domain": "basicknowledge101.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "media.ccc.de",
     "url": "https://media.ccc.de/",
     "description": "Educational Presentations",
@@ -26598,9 +26587,20 @@
     "is_tip": false
   },
   {
+    "title": "⁠Past Year Questions",
+    "url": "https://www.afterboards.in/past-year-question",
+    "description": "IPMAT & CUET Past Papers / Practice Questions",
+    "category": "educational",
+    "subcategory": "▷ AI / ML Learning",
+    "domain": "afterboards.in",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "nzqa.toasting",
     "url": "https://nzqa.toasting.me/",
-    "description": "Download NZQA Past Papers",
+    "description": "NZQA Past Papers / Practice Questions",
     "category": "educational",
     "subcategory": "▷ AI / ML Learning",
     "domain": "nzqa.toasting.me",
@@ -33133,12 +33133,12 @@
   },
   {
     "title": "⁠Porthole",
-    "url": "https://store.steampowered.com/app/4963920/Porthole__Local_Port_Sharing/",
+    "url": "https://github.com/SeStudio/porthole",
     "description": "LAN Multiplayer Fix",
     "category": "gaming-tools",
     "subcategory": "▷ Multiplayer Fixes",
-    "domain": "store.steampowered.com",
-    "is_new": false,
+    "domain": "github.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -45155,6 +45155,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠paint.js",
+    "url": "https://paintjs.net/",
+    "description": "Full-Featured / Paint.NET Port",
+    "category": "image-tools",
+    "subcategory": "▷ Online Editors",
+    "domain": "paintjs.net",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "BitMappery",
     "url": "https://www.igorski.nl/application/bitmappery/",
     "description": "Full-Featured",
@@ -52217,6 +52228,17 @@
     "is_tip": false
   },
   {
+    "title": "MailPorary",
+    "url": "https://mailporary.com/",
+    "description": "Forever / 1 Day / 3 Domains / Outlook / Hotmail",
+    "category": "internet-tools",
+    "subcategory": "▷ Temp Mail",
+    "domain": "mailporary.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "TempEmail",
     "url": "https://www.tempemail.cc/",
     "description": "Forever / Forever / 1 Domain",
@@ -52355,17 +52377,6 @@
     "category": "internet-tools",
     "subcategory": "▷ Temp Mail",
     "domain": "meowmail.in",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "NiceMail",
-    "url": "https://mailporary.com/",
-    "description": "Forever / 1 Day / 3 Domains",
-    "category": "internet-tools",
-    "subcategory": "▷ Temp Mail",
-    "domain": "mailporary.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -57169,7 +57180,7 @@
   {
     "title": "aMule",
     "url": "https://www.amule.org/",
-    "description": "eMule-like P2P Client",
+    "description": "eMule-like P2P Client / GitHub",
     "category": "linux-macos",
     "subcategory": "▷ Linux Internet",
     "domain": "amule.org",
@@ -57268,7 +57279,7 @@
   {
     "title": "Luakit",
     "url": "https://luakit.github.io/",
-    "description": "Lightweight Linux Browser",
+    "description": "Lightweight Linux Browser / GitHub",
     "category": "linux-macos",
     "subcategory": "▷ Linux Internet",
     "domain": "luakit.github.io",
@@ -62575,6 +62586,17 @@
     "subcategory": "▷ Flights",
     "domain": "visaindex.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Fli",
+    "url": "https://github.com/punitarani/fli",
+    "description": "Google Flights Search / Comparisons CLI",
+    "category": "misc",
+    "subcategory": "▷ Flights",
+    "domain": "github.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -74312,6 +74334,17 @@
     "subcategory": "▷ Android Utilities",
     "domain": "play.google.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Armbat",
+    "url": "https://github.com/dima-xd/armbat",
+    "description": "Run 32-bit Apps on 64-bit-only Devices",
+    "category": "mobile",
+    "subcategory": "▷ Android Utilities",
+    "domain": "github.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -92039,7 +92072,7 @@
   {
     "title": "Kitap",
     "url": "https://t.me/addlist/ioGiM9KIZvhjOTZk",
-    "description": "Books",
+    "description": "Books / Telegram Required",
     "category": "non-english",
     "subcategory": "▷ Reading / Okuma",
     "domain": "t.me",
@@ -92050,7 +92083,7 @@
   {
     "title": "E kütüphanem",
     "url": "https://t.me/addlist/og2-cDRwlu9mOTY0",
-    "description": "Books",
+    "description": "Books / Telegram Required",
     "category": "non-english",
     "subcategory": "▷ Reading / Okuma",
     "domain": "t.me",
@@ -97632,6 +97665,17 @@
     "subcategory": "▷ Manga",
     "domain": "mangaball.net",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "chikari",
+    "url": "https://chikari.moe/",
+    "description": "",
+    "category": "reading",
+    "subcategory": "▷ Manga",
+    "domain": "chikari.moe",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -116380,17 +116424,6 @@
     "is_tip": false
   },
   {
-    "title": "ThugTV",
-    "url": "https://thugtv.cc",
-    "description": "4K / Dual Audio / Ad-Toggle / Telegram / Discord",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "thugtv.cc",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Movie Night",
     "url": "https://movienig.ht/",
     "description": "1080p / Ad-Toggle / Discord",
@@ -116452,17 +116485,6 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "daoban.lol",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Cinema (BZ)",
-    "url": "https://cinema.army/",
-    "description": "1080p / Dual Audio / Ad-Toggle / Telegram",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "cinema.army",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
