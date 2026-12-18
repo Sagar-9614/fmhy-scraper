@@ -11365,7 +11365,7 @@
   {
     "title": "⁠T3 Code",
     "url": "https://t3.codes/",
-    "description": "Multi-Platform Agent Client / GitHub",
+    "description": "Multi-Platform Agent Client / Discord / GitHub",
     "category": "developer-tools",
     "subcategory": "▷ Coding Harnesses / Extensions",
     "domain": "t3.codes",
@@ -11541,7 +11541,7 @@
   {
     "title": "Qwen",
     "url": "https://chat.qwen.ai/",
-    "description": "Qwen4-Max-Preview / Qwen3.8-Max / Qwen3.7-Plus / No Sign-Up / Unlimited / Subreddit / Discord / GitHub",
+    "description": "Qwen4-Max-Preview / Qwen3.8-Max / Qwen3.7-Plus / Subreddit / Discord / GitHub",
     "category": "developer-tools",
     "subcategory": "▷ AI Web Coding",
     "domain": "chat.qwen.ai",
@@ -26593,7 +26593,7 @@
     "category": "educational",
     "subcategory": "▷ AI / ML Learning",
     "domain": "afterboards.in",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -33138,7 +33138,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ Multiplayer Fixes",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -39864,6 +39864,39 @@
     "is_tip": false
   },
   {
+    "title": "RetroArch Web",
+    "url": "https://web.libretro.com/",
+    "description": "Browser ROM Emulator",
+    "category": "gaming",
+    "subcategory": "▷ Retro Browser Emulators",
+    "domain": "web.libretro.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "EmulatorJS",
+    "url": "https://demo.emulatorjs.org/",
+    "description": "Browser ROM Emulator / Supported Systems / Discord / GitHub",
+    "category": "gaming",
+    "subcategory": "▷ Retro Browser Emulators",
+    "domain": "demo.emulatorjs.org",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Eclipse",
+    "url": "https://eclipseemu.me/play/",
+    "description": "Browser ROM Emulator / Discord",
+    "category": "gaming",
+    "subcategory": "▷ Retro Browser Emulators",
+    "domain": "eclipseemu.me",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠ArcadeSpace",
     "url": "https://www.arcadespace.org/",
     "description": "Retro Consoles / Multiple-Emulators / Sign-Up Required",
@@ -41983,6 +42016,17 @@
     "subcategory": "▷ Multi-Game Sites",
     "domain": "andkon.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠GamesFrog",
+    "url": "https://gamesfrog.com/",
+    "description": "Browser Game Aggregator",
+    "category": "gaming",
+    "subcategory": "▷ Multi-Game Sites",
+    "domain": "gamesfrog.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -45161,7 +45205,7 @@
     "category": "image-tools",
     "subcategory": "▷ Online Editors",
     "domain": "paintjs.net",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -45850,7 +45894,7 @@
   {
     "title": "tldraw",
     "url": "https://www.tldraw.com/",
-    "description": "Drawing / Sketching / Web",
+    "description": "Drawing / Sketching / Web / GitHub",
     "category": "image-tools",
     "subcategory": "▷ Painting / Drawing",
     "domain": "tldraw.com",
@@ -62596,7 +62640,7 @@
     "category": "misc",
     "subcategory": "▷ Flights",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -72908,17 +72952,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠Reseam",
-    "url": "https://reseam.app/",
-    "description": "App Patcher & Modifier / X / Subreddit / Telegram / Discord / Source Code / GitHub",
-    "category": "mobile",
-    "subcategory": "▷ App Patchers & Modifiers",
-    "domain": "reseam.app",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Universal Patch Manager",
     "url": "https://github.com/Jman-Github/Universal-Patch-Manager",
     "description": "Android App Patcher",
@@ -74344,7 +74377,7 @@
     "category": "mobile",
     "subcategory": "▷ Android Utilities",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -76186,6 +76219,17 @@
     "is_tip": false
   },
   {
+    "title": "Kuroha",
+    "url": "https://xrnix.pages.dev/",
+    "description": "Manga Reader / GitHub",
+    "category": "mobile",
+    "subcategory": "▷ Android Manga",
+    "domain": "xrnix.pages.dev",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Kitsune",
     "url": "https://github.com/Drumber/Kitsune",
     "description": "Manga Tracker",
@@ -76968,12 +77012,12 @@
   },
   {
     "title": "Atlantic",
-    "url": "https://atlantic.bz/android",
+    "url": "https://atlantic.st/android",
     "description": "Movies / TV / Anime",
     "category": "mobile",
     "subcategory": "▷ Android Relaxation",
-    "domain": "atlantic.bz",
-    "is_new": false,
+    "domain": "atlantic.st",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -79774,7 +79818,7 @@
   {
     "title": "Suwatte",
     "url": "https://github.com/suwatte",
-    "description": "Comic Reader / Discord",
+    "description": "Comic Reader / Extensions / Discord",
     "category": "mobile",
     "subcategory": "▷ iOS YouTube Apps",
     "domain": "github.com",
@@ -79906,7 +79950,7 @@
   {
     "title": "Manatan",
     "url": "https://manatan.com/",
-    "description": "Manga Reader / GitHub",
+    "description": "Manga Reader / Extensions / GitHub",
     "category": "mobile",
     "subcategory": "▷ iOS YouTube Apps",
     "domain": "manatan.com",
@@ -79917,7 +79961,7 @@
   {
     "title": "⁠nemu",
     "url": "https://apps.apple.com/ro/app/nemu-manga-reader/id6808391831",
-    "description": "Manga Reader / GitHub",
+    "description": "Manga Reader / Extensions / GitHub",
     "category": "mobile",
     "subcategory": "▷ iOS YouTube Apps",
     "domain": "apps.apple.com",
@@ -96459,6 +96503,17 @@
     "is_tip": false
   },
   {
+    "title": "MeguAnimes Novels",
+    "url": "https://meguanime.com/novel",
+    "description": "Online Reading",
+    "category": "reading",
+    "subcategory": "▷ Light Novels",
+    "domain": "meguanime.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "NovelArchive",
     "url": "https://novelarchive.cc/",
     "description": "Online Reading / Downloads",
@@ -97675,7 +97730,7 @@
     "category": "reading",
     "subcategory": "▷ Manga",
     "domain": "chikari.moe",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -97720,6 +97775,17 @@
     "subcategory": "▷ Manga",
     "domain": "mangahub.io",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "MeguAnimes Manga",
+    "url": "https://meguanime.com/manga",
+    "description": "",
+    "category": "reading",
+    "subcategory": "▷ Manga",
+    "domain": "meguanime.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -102707,17 +102773,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠Internet Archival Bot",
-    "url": "https://internet-archival.xyz/",
-    "description": "Discord Internet Archival Bot / Discord / GitHub",
-    "category": "social-media-tools",
-    "subcategory": "▷ Discord Bots",
-    "domain": "internet-archival.xyz",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "⁠HoneyBot",
     "url": "https://eas.lol/honeybot",
     "description": "Security / Anti-Spam / Anti-Scam Discord Bot",
@@ -105204,6 +105259,17 @@
     "is_tip": false
   },
   {
+    "title": "IG Helper",
+    "url": "https://greasyfork.org/en/scripts/404535",
+    "description": "Userscript Downloader / GitHub",
+    "category": "social-media-tools",
+    "subcategory": "▷ Viewers / Downloaders",
+    "domain": "greasyfork.org",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "TikTok Tools",
     "url": "https://omar-thing.site/",
     "description": "TikTok User Finder / Search / Story Viewer / Downloader / Link Tracker & more / Telegram",
@@ -106497,17 +106563,6 @@
     "category": "storage",
     "subcategory": "Geometry Dash Demon Lists",
     "domain": "2plist.github.io",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠Internet Archival Bot",
-    "url": "https://internet-archival.xyz/",
-    "description": "Discord Internet Archival Bot / Discord / GitHub",
-    "category": "storage",
-    "subcategory": "Internet Archive Tools",
-    "domain": "internet-archival.xyz",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -110662,7 +110717,7 @@
   {
     "title": "tldraw",
     "url": "https://www.tldraw.com/",
-    "description": "Whiteboard",
+    "description": "Whiteboard / GitHub",
     "category": "text-tools",
     "subcategory": "▷ Whiteboards / Handwritten",
     "domain": "tldraw.com",
@@ -116481,7 +116536,7 @@
   {
     "title": "Daoban",
     "url": "https://daoban.lol/",
-    "description": "4K / Dual Audio / External Subtitles / Popup + Redirect Free / Discord",
+    "description": "4K / Dual Audio / External Subs / Popup + Redirect Free / Discord",
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "daoban.lol",
@@ -116547,7 +116602,7 @@
   {
     "title": "Shrooms",
     "url": "https://shrooms.llc/",
-    "description": "4K / External Subtitles / Popup + Redirect Free",
+    "description": "4K / External Subs / Popup + Redirect Free",
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "shrooms.llc",
@@ -116635,11 +116690,22 @@
   {
     "title": "NontonFlix",
     "url": "https://nontonflix.com/",
-    "description": "1080p / Dual Audio / External Subtitles / Pop up + Redirect Free",
+    "description": "1080p / Dual Audio / External Subs / Pop up + Redirect Free",
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "nontonflix.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Nflix",
+    "url": "https://nflixtv.cc/",
+    "description": "4K / External Subs / Pop up + Redirect Free",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "nflixtv.cc",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -116710,24 +116776,24 @@
     "is_tip": false
   },
   {
-    "title": "Movi47",
-    "url": "https://movi47.site/",
-    "description": "4K / Dual Audio / Pop up + Redirect Free",
+    "title": "Cyneva",
+    "url": "https://cyneva.space/",
+    "description": "4K / Dual Audio / External Subs / Pop up + Redirect Free",
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
-    "domain": "movi47.site",
+    "domain": "cyneva.space",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
   {
-    "title": "Cyneva",
-    "url": "https://cyneva.space/",
-    "description": "4K / Dual Audio / External Subtitles / Pop up + Redirect Free",
+    "title": "Donkey",
+    "url": "https://www.donkey.to/",
+    "description": "1080p / Dual Audio / Ad-Toggle",
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
-    "domain": "cyneva.space",
-    "is_new": false,
+    "domain": "donkey.to",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -116815,6 +116881,17 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "kofi.mov",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Movi47",
+    "url": "https://movi47.site/",
+    "description": "4K / Dual Audio",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "movi47.site",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -117938,6 +118015,17 @@
     "subcategory": "▷ Anime Streaming",
     "domain": "hinatatv.site",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Aniraku",
+    "url": "https://www.aniraku.tech/",
+    "description": "Sub / Dub / Auto-Next",
+    "category": "video",
+    "subcategory": "▷ Anime Streaming",
+    "domain": "aniraku.tech",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -119290,17 +119378,6 @@
     "category": "video",
     "subcategory": "▷ Live Sports",
     "domain": "watchsports.su",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠offside(st)",
-    "url": "https://offside.st/",
-    "description": "",
-    "category": "video",
-    "subcategory": "▷ Live Sports",
-    "domain": "offside.st",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -121848,12 +121925,12 @@
   },
   {
     "title": "Atlantic",
-    "url": "https://atlantic.bz/android",
+    "url": "https://atlantic.st/android",
     "description": "Streaming App / Discord",
     "category": "video",
     "subcategory": "▷ Android TV / Firestick",
-    "domain": "atlantic.bz",
-    "is_new": false,
+    "domain": "atlantic.st",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
