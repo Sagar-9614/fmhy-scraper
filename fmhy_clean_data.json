@@ -156,7 +156,7 @@
   {
     "title": "⁠Lumo",
     "url": "https://lumo.proton.me/",
-    "description": "GLM 5.3 (Max, 20 Daily) / Qwen3.5 122B A10B (Lite, 100 Daily) / Sign-Up / Reasoning",
+    "description": "GLM 5.3 Flash (20 Daily) / Apertus 1.5 70B / Sign-Up / Reasoning",
     "category": "ai",
     "subcategory": "▷ Multiple Model Sites",
     "domain": "lumo.proton.me",
@@ -583,17 +583,6 @@
     "is_tip": false
   },
   {
-    "title": "GPT4All",
-    "url": "https://www.nomic.ai/gpt4all",
-    "description": "Self-Hosted / Discord / GitHub",
-    "category": "ai",
-    "subcategory": "▷ Self-Hosting Tools",
-    "domain": "nomic.ai",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "llamafile",
     "url": "https://github.com/Mozilla-Ocho/llamafile",
     "description": "Run LLM with Single Files / Discord",
@@ -732,17 +721,6 @@
     "category": "ai",
     "subcategory": "▷ Roleplaying Chatbots",
     "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Arena",
-    "url": "https://arena.ai/video",
-    "description": "2 Daily / Sign-Up / Random Models / End-Watermark / X / Discord",
-    "category": "ai",
-    "subcategory": "▷ [Grammar Check](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools#wiki_.25B7_grammar_check)",
-    "domain": "arena.ai",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -4549,17 +4527,6 @@
     "category": "audio",
     "subcategory": "▷ Audio Ripping Sites",
     "domain": "loudl.top",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠cyan-dl",
-    "url": "https://cyan-dl.pages.dev/",
-    "description": "Amazon Music / FLAC / Atmos / 360RA / OPUS",
-    "category": "audio",
-    "subcategory": "▷ Audio Ripping Sites",
-    "domain": "cyan-dl.pages.dev",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -30758,7 +30725,7 @@
   {
     "title": "⁠Kryoto Desktop",
     "url": "https://kryo.to/desktop",
-    "description": "Game Launcher / Downloader / Achievements / Windows, Linux / Subreddit / Discord / GitHub",
+    "description": "Game Launcher / Downloader / Achievements / Windows, Linux / Fluxer / Subreddit / GitHub",
     "category": "gaming-tools",
     "subcategory": "▷ Game Launchers",
     "domain": "kryo.to",
@@ -32582,17 +32549,6 @@
     "is_tip": false
   },
   {
-    "title": "openlua.cloud",
-    "url": "https://openlua.cloud/",
-    "description": "Steam Multi-Tool",
-    "category": "gaming-tools",
-    "subcategory": "▷ History / Preservation",
-    "domain": "openlua.cloud",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "SteamGuard",
     "url": "https://github.com/dyc3/steamguard-cli",
     "description": "Generate Steam 2FA Codes",
@@ -32819,17 +32775,6 @@
     "category": "gaming-tools",
     "subcategory": "▷ DLC Unlock / DRM Bypass",
     "domain": "lua.tools",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "openlua.cloud",
-    "url": "https://openlua.cloud/",
-    "description": "Steam Game Unlocker w/ Multitool + DLC Unlocker",
-    "category": "gaming-tools",
-    "subcategory": "▷ DLC Unlock / DRM Bypass",
-    "domain": "openlua.cloud",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -39870,7 +39815,7 @@
     "category": "gaming",
     "subcategory": "▷ Retro Browser Emulators",
     "domain": "web.libretro.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -39881,7 +39826,7 @@
     "category": "gaming",
     "subcategory": "▷ Retro Browser Emulators",
     "domain": "demo.emulatorjs.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -39892,7 +39837,7 @@
     "category": "gaming",
     "subcategory": "▷ Retro Browser Emulators",
     "domain": "eclipseemu.me",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -42026,7 +41971,7 @@
     "category": "gaming",
     "subcategory": "▷ Multi-Game Sites",
     "domain": "gamesfrog.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -42357,6 +42302,17 @@
     "subcategory": "▷ Multi-Game Sites",
     "domain": "reddit.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Three.js Examples",
+    "url": "https://threejs.cc/en/",
+    "description": "Three.js Game Library",
+    "category": "gaming",
+    "subcategory": "▷ Multi-Game Sites",
+    "domain": "threejs.cc",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -45437,6 +45393,17 @@
     "subcategory": "▷ Upscale / Restore",
     "domain": "chainner.app",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠LocalSR",
+    "url": "https://localsr.com/",
+    "description": "Image Upscaling / All Platforms / GitHub",
+    "category": "image-tools",
+    "subcategory": "▷ Upscale / Restore",
+    "domain": "localsr.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -57334,7 +57301,7 @@
   {
     "title": "browsh",
     "url": "https://www.brow.sh/",
-    "description": "Text-Based Browser",
+    "description": "Text-Based Browser / GitHub",
     "category": "linux-macos",
     "subcategory": "▷ Linux Internet",
     "domain": "brow.sh",
@@ -57345,7 +57312,7 @@
   {
     "title": "mx moment",
     "url": "https://mx-moment.xyz/",
-    "description": "Encrypted Chat Client",
+    "description": "Encrypted Chat Client / GitLab",
     "category": "linux-macos",
     "subcategory": "▷ Linux Internet",
     "domain": "mx-moment.xyz",
@@ -58559,17 +58526,6 @@
     "category": "linux-macos",
     "subcategory": "▷ Linux Themes",
     "domain": "codexbar.app",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Dialect",
-    "url": "https://github.com/dialect-app/dialect",
-    "description": "Translator",
-    "category": "linux-macos",
-    "subcategory": "▷ Linux Themes",
-    "domain": "github.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -76054,6 +76010,17 @@
     "is_tip": false
   },
   {
+    "title": "ReadWise",
+    "url": "https://play.google.com/store/apps/details?id=com.bookwise",
+    "description": "Ebook Reader",
+    "category": "mobile",
+    "subcategory": "▷ Linux on Android",
+    "domain": "play.google.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "JellyBook",
     "url": "https://github.com/JellyBookOrg/JellyBook",
     "description": "Ebook Reader",
@@ -76225,7 +76192,7 @@
     "category": "mobile",
     "subcategory": "▷ Android Manga",
     "domain": "xrnix.pages.dev",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -77017,7 +76984,7 @@
     "category": "mobile",
     "subcategory": "▷ Android Relaxation",
     "domain": "atlantic.st",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -78585,12 +78552,12 @@
   },
   {
     "title": "⁠NexSideloading",
-    "url": "https://sideloading.net/",
-    "description": "iOS Sideloading Tools",
+    "url": "https://sideloading.net/guides/nexstore-free-cert/",
+    "description": "iOS Sideloading Tools / Web + Free Cert",
     "category": "mobile",
     "subcategory": "▷ iOS Sideloading",
     "domain": "sideloading.net",
-    "is_new": false,
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -91278,17 +91245,6 @@
     "is_tip": false
   },
   {
-    "title": "animeonline",
-    "url": "https://ww3.animeonline.ninja/",
-    "description": "Anime / Sub",
-    "category": "non-english",
-    "subcategory": "▷ Streaming / Streamear",
-    "domain": "ww3.animeonline.ninja",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "LACartoons",
     "url": "https://www.lacartoons.com/",
     "description": "Cartoons",
@@ -96448,6 +96404,17 @@
     "is_tip": false
   },
   {
+    "title": "NovelRaven",
+    "url": "https://novelraven.com/",
+    "description": "Online Reading",
+    "category": "reading",
+    "subcategory": "▷ Light Novels",
+    "domain": "novelraven.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "ReadNovelFull",
     "url": "https://readnovelfull.com",
     "description": "Online Reading",
@@ -96509,7 +96476,7 @@
     "category": "reading",
     "subcategory": "▷ Light Novels",
     "domain": "meguanime.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -97785,7 +97752,7 @@
     "category": "reading",
     "subcategory": "▷ Manga",
     "domain": "meguanime.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -105265,7 +105232,7 @@
     "category": "social-media-tools",
     "subcategory": "▷ Viewers / Downloaders",
     "domain": "greasyfork.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -109797,6 +109764,17 @@
     "category": "text-tools",
     "subcategory": "▷ Translators",
     "domain": "soimort.org",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Dialect",
+    "url": "https://github.com/dialect-app/dialect",
+    "description": "Translator / Linux",
+    "category": "text-tools",
+    "subcategory": "▷ Translators",
+    "domain": "github.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -116705,7 +116683,7 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "nflixtv.cc",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -116793,7 +116771,7 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "donkey.to",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -116848,17 +116826,6 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "zoryva.me",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "frameXTV",
-    "url": "https://framextv.fun/",
-    "description": "4K / External Subs / Discord",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "framextv.fun",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -118025,7 +117992,7 @@
     "category": "video",
     "subcategory": "▷ Anime Streaming",
     "domain": "aniraku.tech",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -121930,7 +121897,7 @@
     "category": "video",
     "subcategory": "▷ Android TV / Firestick",
     "domain": "atlantic.st",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
