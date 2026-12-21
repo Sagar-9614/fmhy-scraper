@@ -149,7 +149,7 @@
     "category": "ai",
     "subcategory": "▷ Multiple Model Sites",
     "domain": "indus.sarvam.ai",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -732,7 +732,7 @@
     "category": "ai",
     "subcategory": "▷ [Grammar Check](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools#wiki_.25B7_grammar_check)",
     "domain": "create.wan.video",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -10247,7 +10247,7 @@
     "category": "developer-tools",
     "subcategory": "▷ Game Assets",
     "domain": "fab.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -28298,7 +28298,7 @@
     "category": "file-tools",
     "subcategory": "▷ File Search",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -30520,7 +30520,7 @@
     "category": "gaming-tools",
     "subcategory": "General",
     "domain": "allspeak.space",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -32731,7 +32731,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ DLC Unlock / DRM Bypass",
     "domain": "rentry.co",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -42334,7 +42334,7 @@
     "category": "gaming",
     "subcategory": "▷ Multi-Game Sites",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -79074,7 +79074,7 @@
     "category": "mobile",
     "subcategory": "▷ Social Media Apps",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -107091,7 +107091,7 @@
     "category": "system-tools",
     "subcategory": "General",
     "domain": "lenovolegiontoolkit-team.github.io",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -110303,7 +110303,7 @@
     "category": "text-tools",
     "subcategory": "▷ Note-Taking",
     "domain": "quiet.md",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -117101,7 +117101,7 @@
     "category": "video",
     "subcategory": "▷ Multi-Server",
     "domain": "heartives.pages.dev",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -119125,7 +119125,7 @@
     "category": "video",
     "subcategory": "▷ Live TV",
     "domain": "isliberty.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -120192,7 +120192,7 @@
     "category": "video",
     "subcategory": "▷ IPTV Players",
     "domain": "rentry.co",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -121303,7 +121303,7 @@
     "category": "video",
     "subcategory": "▷ Stremio / Nuvio Tools",
     "domain": "heartives.pages.dev",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
