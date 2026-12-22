@@ -101,7 +101,7 @@
   {
     "title": "Claude",
     "url": "https://claude.ai/",
-    "description": "Claude Sonnet 5.5 / Claude Haiku 5.5 / Requires Sign-Up + Sometimes Phone  / Add Features / Resources / Learning, 2 / Usage Tracker / Subreddit / Discord",
+    "description": "Claude Sonnet 5.6 / Claude Haiku 5.5 / Requires Sign-Up + Sometimes Phone  / Add Features / Resources / Learning, 2 / Usage Tracker / Subreddit / Discord",
     "category": "ai",
     "subcategory": "▷ Official Model Sites",
     "domain": "claude.ai",
@@ -29238,17 +29238,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠dufs",
-    "url": "https://github.com/sigoden/dufs",
-    "description": "File Server",
-    "category": "file-tools",
-    "subcategory": "▷ PDF Conversion Tools",
-    "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Surge",
     "url": "https://github.com/rule110-io/surge",
     "description": "P2P App / Windows, macOS",
@@ -32929,17 +32918,6 @@
     "category": "gaming-tools",
     "subcategory": "▷ Steam Workshop Downloaders",
     "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠Soda Arcade",
-    "url": "https://soda-arcade.com/",
-    "description": "Streaming Multiplayer Games / Matchmaking / Tournaments / Signup Required / Discord",
-    "category": "gaming-tools",
-    "subcategory": "▷ Steam Workshop Downloaders",
-    "domain": "soda-arcade.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -38557,7 +38535,7 @@
   {
     "title": "Wiki of Axekin",
     "url": "https://wiki.axekin.com/",
-    "description": "Emulation Guides / Discord",
+    "description": "Emulation Guides / Fluxer / Discord",
     "category": "gaming",
     "subcategory": "▷ Emulators",
     "domain": "wiki.axekin.com",
@@ -41734,17 +41712,6 @@
     "is_tip": false
   },
   {
-    "title": "Rooms",
-    "url": "https://rooms.xyz/",
-    "description": "Room Design Game",
-    "category": "gaming",
-    "subcategory": "▷ [Dungeons & Dragons](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu/#wiki_.25B7_dungeons_.26amp.3B_dragons)",
-    "domain": "rooms.xyz",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "⁠Crazy Cattle 3D",
     "url": "https://crazycattle3d.github.io/",
     "description": "Sheep Battle Royale",
@@ -41895,6 +41862,17 @@
     "subcategory": "▷ Multi-Game Sites",
     "domain": "lemon-web.net",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠WASM Arcade",
+    "url": "https://wasmarcade.com/",
+    "description": "Browser PC Game Ports",
+    "category": "gaming",
+    "subcategory": "▷ Multi-Game Sites",
+    "domain": "wasmarcade.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -42471,17 +42449,6 @@
     "is_tip": false
   },
   {
-    "title": "Ivy",
-    "url": "https://ivy.rest/",
-    "description": "Browser Games / Ports / Discord",
-    "category": "gaming",
-    "subcategory": "▷ Unblocked Games",
-    "domain": "ivy.rest",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "fern",
     "url": "https://fern.best/",
     "description": "Browser Games / Ports / Discord",
@@ -42885,6 +42852,17 @@
     "subcategory": "▷ Browser Minecraft",
     "domain": "mess.eu.org",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "MCTM",
+    "url": "https://rentry.co/FMHYB64#mc-legacy",
+    "description": "Browser-Based Minecraft Console Editions",
+    "category": "gaming",
+    "subcategory": "▷ Browser Minecraft",
+    "domain": "rentry.co",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -46927,12 +46905,12 @@
   },
   {
     "title": "⁠PBRPX",
-    "url": "https://library.pbrpx.com/asset?category=995",
+    "url": "https://library.pbrpx.com/",
     "description": "Textures",
     "category": "image-tools",
     "subcategory": "▷ Textures / Patterns",
     "domain": "library.pbrpx.com",
-    "is_new": false,
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -48303,7 +48281,7 @@
   {
     "title": "Wings 3D",
     "url": "https://www.wings3d.com/",
-    "description": "Cross-Platform 3D Modeling App / GitHub",
+    "description": "3D Modeling App / GitHub",
     "category": "image-tools",
     "subcategory": "▷ 3D Modeling Apps",
     "domain": "wings3d.com",
@@ -48312,9 +48290,20 @@
     "is_tip": false
   },
   {
+    "title": "⁠Daz 3D",
+    "url": "https://www.daz3d.com/",
+    "description": "3D Modeling App",
+    "category": "image-tools",
+    "subcategory": "▷ 3D Modeling Apps",
+    "domain": "daz3d.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠Dust3D",
     "url": "https://dust3d.org/",
-    "description": "Cross-Platform 3D Modeling App / GitHub",
+    "description": "3D Modeling App / GitHub",
     "category": "image-tools",
     "subcategory": "▷ 3D Modeling Apps",
     "domain": "dust3d.org",
@@ -48325,7 +48314,7 @@
   {
     "title": "Bforartists",
     "url": "https://www.bforartists.de/",
-    "description": "Cross-Platform 3D Modeling App / Discord / GitHub",
+    "description": "3D Modeling App / Discord / GitHub",
     "category": "image-tools",
     "subcategory": "▷ 3D Modeling Apps",
     "domain": "bforartists.de",
@@ -49588,6 +49577,17 @@
     "is_tip": false
   },
   {
+    "title": "Leonardo",
+    "url": "https://leonardocolor.io/",
+    "description": "Find UI Color Palettes",
+    "category": "image-tools",
+    "subcategory": "▷ Color Pickers",
+    "domain": "leonardocolor.io",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Sorted CSS Colors",
     "url": "https://enes.in/sorted-colors/",
     "description": "Find Similar CSS Colors",
@@ -50217,7 +50217,7 @@
   {
     "title": "WeeChat",
     "url": "https://weechat.org/",
-    "description": "Chat App / macOS, Linux",
+    "description": "Chat App / macOS, Linux / GitHub",
     "category": "internet-tools",
     "subcategory": "▷ Chat Tools",
     "domain": "weechat.org",
@@ -51673,17 +51673,6 @@
     "category": "internet-tools",
     "subcategory": "▷ URL Shorteners",
     "domain": "nolog.link",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Bom.so",
-    "url": "https://bom.so/",
-    "description": "bom.so/VevMJv",
-    "category": "internet-tools",
-    "subcategory": "▷ URL Shorteners",
-    "domain": "bom.so",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -54604,17 +54593,6 @@
     "is_tip": false
   },
   {
-    "title": "SpiderSuite",
-    "url": "https://spidersuite.io/",
-    "description": "Advanced Web Crawler / GitHub",
-    "category": "internet-tools",
-    "subcategory": "▷ Web Scraping / Crawling",
-    "domain": "spidersuite.io",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Heritrix",
     "url": "https://heritrix.readthedocs.io/",
     "description": "Internet Archive's Web Crawler / GitHub",
@@ -56597,7 +56575,7 @@
   {
     "title": "Mindfulness at the Computer",
     "url": "https://fswb.codeberg.page/mindfulness-at-the-computer/",
-    "description": "Productivity Managers",
+    "description": "Productivity Managers / Source Code",
     "category": "linux-macos",
     "subcategory": "▷ Productivity / Calendars",
     "domain": "fswb.codeberg.page",
@@ -60126,6 +60104,17 @@
     "is_tip": false
   },
   {
+    "title": "FMHY Android",
+    "url": "https://omeg4-dev.github.io/fmhy-android/",
+    "description": "FMHY Android App / GitHub",
+    "category": "misc",
+    "subcategory": "General",
+    "domain": "omeg4-dev.github.io",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Wispy Docs",
     "url": "https://wispydocs.pages.dev/",
     "description": "List of Guides by Wispy",
@@ -60308,17 +60297,6 @@
     "category": "misc",
     "subcategory": "General",
     "domain": "websitesfromhell.net",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "FMHY Android",
-    "url": "https://omeg4-dev.github.io/fmhy-android/",
-    "description": "FMHY Android App / GitHub",
-    "category": "misc",
-    "subcategory": "General",
-    "domain": "omeg4-dev.github.io",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -62200,6 +62178,17 @@
     "category": "misc",
     "subcategory": "▷ Drinks",
     "domain": "ev-map.app",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠EntertainMe",
+    "url": "https://www.entertainme.fun/",
+    "description": "Sports Calendars / Schedules",
+    "category": "misc",
+    "subcategory": "▷ Drinks",
+    "domain": "entertainme.fun",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -72975,12 +72964,12 @@
   },
   {
     "title": "InstaEclipse",
-    "url": "https://t.me/Eclipse_mods_a",
-    "description": "Modded Instagram Client / Warning",
+    "url": "https://eclipsemods.com/",
+    "description": "Modded Instagram Client / Telegram / Discord / Warning",
     "category": "mobile",
     "subcategory": "▷ Social Media Apps",
-    "domain": "t.me",
-    "is_new": false,
+    "domain": "eclipsemods.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -74118,6 +74107,17 @@
     "is_tip": false
   },
   {
+    "title": "FMHY Android",
+    "url": "https://omeg4-dev.github.io/fmhy-android/",
+    "description": "FMHY Android App / GitHub",
+    "category": "mobile",
+    "subcategory": "▷ Android Utilities",
+    "domain": "omeg4-dev.github.io",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Inverse AI",
     "url": "https://play.google.com/store/apps/details?id=com.inverseai.video_converter",
     "description": "Video Converter / Compressor",
@@ -74168,17 +74168,6 @@
     "category": "mobile",
     "subcategory": "▷ Android Utilities",
     "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "FMHY Android",
-    "url": "https://omeg4-dev.github.io/fmhy-android/",
-    "description": "FMHY Android App / GitHub",
-    "category": "mobile",
-    "subcategory": "▷ Android Utilities",
-    "domain": "omeg4-dev.github.io",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -75867,6 +75856,28 @@
     "is_tip": false
   },
   {
+    "title": "⁠Episteme Reader",
+    "url": "https://github.com/Aryan-Raj3112/episteme",
+    "description": "Ebook Reader",
+    "category": "mobile",
+    "subcategory": "▷ Linux on Android",
+    "domain": "github.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "ReadWise",
+    "url": "https://play.google.com/store/apps/details?id=com.bookwise",
+    "description": "Ebook Reader",
+    "category": "mobile",
+    "subcategory": "▷ Linux on Android",
+    "domain": "play.google.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "MJ PDF",
     "url": "https://github.com/mudlej/mj_pdf",
     "description": "PDF Reader",
@@ -75950,28 +75961,6 @@
     "category": "mobile",
     "subcategory": "▷ Linux on Android",
     "domain": "firesidereader.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠Episteme Reader",
-    "url": "https://github.com/Aryan-Raj3112/episteme",
-    "description": "Ebook Reader",
-    "category": "mobile",
-    "subcategory": "▷ Linux on Android",
-    "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "ReadWise",
-    "url": "https://play.google.com/store/apps/details?id=com.bookwise",
-    "description": "Ebook Reader",
-    "category": "mobile",
-    "subcategory": "▷ Linux on Android",
-    "domain": "play.google.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -77297,6 +77286,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠GrandStand",
+    "url": "https://gstandtv.github.io/",
+    "description": "Sports / Code: 1189428 / Telegram",
+    "category": "mobile",
+    "subcategory": "▷ Android Live TV",
+    "domain": "gstandtv.github.io",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "FreeTV",
     "url": "https://github.com/phstudio2/FreeTV",
     "description": "Live TV App",
@@ -77418,7 +77418,7 @@
     "is_tip": false
   },
   {
-    "title": "⁠WQFiles",
+    "title": "⁠WQ Files",
     "url": "https://github.com/kolbicz/WQFiles",
     "description": "Data Manager + Cache Cleaner / iOS 15=27",
     "category": "mobile",
@@ -77518,12 +77518,12 @@
   },
   {
     "title": "⁠Husk",
-    "url": "https://github.com/Leviidev/Husk",
-    "description": "Run Android Apps on iOS",
+    "url": "https://itslevii.dev/Husk/",
+    "description": "Run Android Apps on iOS / GitHub",
     "category": "mobile",
     "subcategory": "▷ Android YouTube Apps",
-    "domain": "github.com",
-    "is_new": false,
+    "domain": "itslevii.dev",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -78749,17 +78749,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠FastSign",
-    "url": "https://fastsign.dev/",
-    "description": "Tweaked App Library / Discord",
-    "category": "mobile",
-    "subcategory": "▷ iOS Privacy",
-    "domain": "fastsign.dev",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "⁠iosBoom",
     "url": "https://iosboom.com/",
     "description": "Tweaked App Library",
@@ -79761,6 +79750,17 @@
     "is_tip": false
   },
   {
+    "title": "Readwise",
+    "url": "https://apps.apple.com/app/readwise/id1476885528",
+    "description": "Ebook Reader",
+    "category": "mobile",
+    "subcategory": "▷ iOS YouTube Apps",
+    "domain": "apps.apple.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "JellyBook",
     "url": "https://github.com/JellyBookOrg/JellyBook",
     "description": "Ebook Reader",
@@ -79800,17 +79800,6 @@
     "category": "mobile",
     "subcategory": "▷ iOS YouTube Apps",
     "domain": "firesidereader.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Readwise",
-    "url": "https://apps.apple.com/app/readwise/id1476885528",
-    "description": "Ebook Reader",
-    "category": "mobile",
-    "subcategory": "▷ iOS YouTube Apps",
-    "domain": "apps.apple.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -80806,17 +80795,6 @@
     "is_tip": false
   },
   {
-    "title": "jadoocinema",
-    "url": "https://jadoocinema.net/",
-    "description": "Movies / TV / Sub / Dub / 1080p",
-    "category": "non-english",
-    "subcategory": "▷ Streaming / স্ট্রিমিং",
-    "domain": "jadoocinema.net",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "NovaPlay",
     "url": "https://play.nova.bg/",
     "description": "Live TV / TV / Sub / Dub / 1080p",
@@ -81483,17 +81461,6 @@
     "category": "non-english",
     "subcategory": "▷ Streaming / 串流",
     "domain": "vidhub2.top",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "xiaobaotv",
-    "url": "https://www.xiaobaotv.com/",
-    "description": "Movies / TV / Anime / Hard-Sub / Dub / 1080p",
-    "category": "non-english",
-    "subcategory": "▷ Streaming / 串流",
-    "domain": "xiaobaotv.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -82313,17 +82280,6 @@
     "is_tip": false
   },
   {
-    "title": "36mh",
-    "url": "https://www.36mh.org/",
-    "description": "Manga",
-    "category": "non-english",
-    "subcategory": "▷ Manga",
-    "domain": "36mh.org",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "komiic",
     "url": "https://komiic.com/",
     "description": "Manga",
@@ -82346,34 +82302,12 @@
     "is_tip": false
   },
   {
-    "title": "manhuazhan",
-    "url": "https://www.manhuazhan.com/",
-    "description": "Manga",
-    "category": "non-english",
-    "subcategory": "▷ Manga",
-    "domain": "manhuazhan.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "rumanhua",
     "url": "https://www.rumanhua2.com/",
     "description": "Manga",
     "category": "non-english",
     "subcategory": "▷ Manga",
     "domain": "rumanhua2.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "fengchemh",
-    "url": "https://www.fengchemh.com/",
-    "description": "Manga",
-    "category": "non-english",
-    "subcategory": "▷ Manga",
-    "domain": "fengchemh.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -82748,17 +82682,6 @@
     "category": "non-english",
     "subcategory": "▷ Reading / Čtení",
     "domain": "prirucka.ujc.cas.cz",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "WebArchive",
-    "url": "https://webarchiv.cz/",
-    "description": "Documents",
-    "category": "non-english",
-    "subcategory": "▷ Reading / Čtení",
-    "domain": "webarchiv.cz",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -85052,17 +84975,6 @@
     "is_tip": false
   },
   {
-    "title": "TamilCrow",
-    "url": "https://www.1tamilcrow.net/",
-    "description": "Tamil Movies",
-    "category": "non-english",
-    "subcategory": "▷ Streaming",
-    "domain": "1tamilcrow.net",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "tamilbulb",
     "url": "https://tamilbulb.cc/",
     "description": "Tamil Movies",
@@ -85129,17 +85041,6 @@
     "is_tip": false
   },
   {
-    "title": "Abibli",
-    "url": "https://abibli.com/",
-    "description": "Movies / TV",
-    "category": "non-english",
-    "subcategory": "▷ Streaming",
-    "domain": "abibli.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "myflixbd",
     "url": "https://myflixbd.to/",
     "description": "Movies / TV / Anime",
@@ -85164,7 +85065,7 @@
   {
     "title": "UniqueStream",
     "url": "https://uniquestream.net/",
-    "description": "Movies / TV / Anime / 720p",
+    "description": "Movies / TV / Anime / 720p / Discord",
     "category": "non-english",
     "subcategory": "▷ Streaming",
     "domain": "uniquestream.net",
@@ -85822,17 +85723,6 @@
     "is_tip": false
   },
   {
-    "title": "TNT Village",
-    "url": "https://tntvillage-db.programmiedovetrovarli.it/",
-    "description": "Torrent Aggregator",
-    "category": "non-english",
-    "subcategory": "▷ Torrenting",
-    "domain": "tntvillage-db.programmiedovetrovarli.it",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "StreamingUnity",
     "url": "https://streamingunity.fun/it",
     "description": "Movies / TV / Anime",
@@ -86449,17 +86339,6 @@
     "is_tip": false
   },
   {
-    "title": "mangajikan",
-    "url": "https://mangajikan.is/",
-    "description": "Manga",
-    "category": "non-english",
-    "subcategory": "▷ Reading / 読書",
-    "domain": "mangajikan.is",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Rawkuma",
     "url": "https://rawkuma.com/",
     "description": "Manga",
@@ -86825,7 +86704,7 @@
   {
     "title": "UniqueStream",
     "url": "https://uniquestream.net/",
-    "description": "Movies / TV / Anime / 720p",
+    "description": "Movies / TV / Anime / 720p / Discord",
     "category": "non-english",
     "subcategory": "▷ Streaming",
     "domain": "uniquestream.net",
@@ -90233,17 +90112,6 @@
     "is_tip": false
   },
   {
-    "title": "mirandopeliculas",
-    "url": "https://www.mirandopeliculas.com/",
-    "description": "Movies / TV / Latino",
-    "category": "non-english",
-    "subcategory": "▷ Downloading / Descargar",
-    "domain": "mirandopeliculas.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Cine24h",
     "url": "https://cine24h.online/",
     "description": "Movies / TV / Sub / Dub / 720p",
@@ -91080,17 +90948,6 @@
     "is_tip": false
   },
   {
-    "title": "CCLM",
-    "url": "https://www.cclm.cl/cineteca-online",
-    "description": "Chilean Film Archives",
-    "category": "non-english",
-    "subcategory": "▷ Streaming / Streamear",
-    "domain": "cclm.cl",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Naranjas de Hiroshima",
     "url": "https://www.naranjasdehiroshima.com/",
     "description": "Documentaries / Archives",
@@ -91592,17 +91449,6 @@
     "category": "non-english",
     "subcategory": "▷ Reading / Leer",
     "domain": "vermanhwa.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "manhwaweb",
-    "url": "https://manhwaweb.top/",
-    "description": "Manhwa / Manga / Some NSFW / Discord",
-    "category": "non-english",
-    "subcategory": "▷ Reading / Leer",
-    "domain": "manhwaweb.top",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -93885,17 +93731,6 @@
     "is_tip": false
   },
   {
-    "title": "Helium Browser",
-    "url": "https://helium.computer/",
-    "description": "Privacy Chromium Browser / GitHub",
-    "category": "privacy",
-    "subcategory": "▷ Browser Privacy",
-    "domain": "helium.computer",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Brave Browser",
     "url": "https://brave.com/",
     "description": "Privacy Chromium Browser / Debloat / Hardening / Origin (Linux) / Subreddit / GitHub",
@@ -94985,6 +94820,17 @@
     "is_tip": false
   },
   {
+    "title": "Proxyfox",
+    "url": "https://pr0xyfox.dev/",
+    "description": "Use ?go= parameter with number at bottom",
+    "category": "privacy",
+    "subcategory": "▷ Proxy Sites",
+    "domain": "pr0xyfox.dev",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Proxyium",
     "url": "https://proxyium.com/",
     "description": "",
@@ -95420,17 +95266,6 @@
     "category": "reading",
     "subcategory": "▷ Public Domain",
     "domain": "pgdp.net",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "pdfroom",
-    "url": "https://pdfroom.com/",
-    "description": "Books / Comics",
-    "category": "reading",
-    "subcategory": "▷ PDF Search",
-    "domain": "pdfroom.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -96267,17 +96102,6 @@
     "category": "reading",
     "subcategory": "▷ Light Novels",
     "domain": "wuxiaspot.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠ReChapters",
-    "url": "https://www.rechapters.com/",
-    "description": "Online Reading",
-    "category": "reading",
-    "subcategory": "▷ Light Novels",
-    "domain": "rechapters.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -102328,17 +102152,6 @@
     "category": "social-media-tools",
     "subcategory": "▷ Discord Clients",
     "domain": "legcord.app",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Replugged",
-    "url": "https://replugged.dev/",
-    "description": "Discord Client Mod / Discord / GitHub",
-    "category": "social-media-tools",
-    "subcategory": "▷ Discord Clients",
-    "domain": "replugged.dev",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -114037,17 +113850,6 @@
     "is_tip": false
   },
   {
-    "title": "Uguu",
-    "url": "https://uguu.se/",
-    "description": "128MB / 3 Hours / GitHub",
-    "category": "video-tools",
-    "subcategory": "▷ Video File Hosts",
-    "domain": "uguu.se",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "webmshare",
     "url": "https://webmshare.com/",
     "description": "WebM & GIF Hosting / 20MB / Forever",
@@ -116402,6 +116204,17 @@
     "is_tip": false
   },
   {
+    "title": "RIVO",
+    "url": "https://rivo.st/",
+    "description": "1080p / Dual Audio / Popup + Redirect Free / Discord",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "rivo.st",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "watched",
     "url": "https://watched.cx/",
     "description": "4K / Dual Audio / External Subs / Popup + Redirect Free",
@@ -116501,34 +116314,12 @@
     "is_tip": false
   },
   {
-    "title": "RIVO",
-    "url": "https://rivo.st/",
-    "description": "1080p / Dual Audio / Popup + Redirect Free / Discord",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "rivo.st",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Chillnight",
     "url": "https://chillnight.cc/",
     "description": "1080p / Dual Audio / External Subs",
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "chillnight.cc",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Zenox",
-    "url": "https://zenox.lol/",
-    "description": "4K / Dual Audio / External Subs / Popup + Redirect Free / Discord",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "zenox.lol",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -116645,12 +116436,12 @@
   },
   {
     "title": "Nflix",
-    "url": "https://nflixtv.cc/",
+    "url": "https://nflixtv.eu/",
     "description": "4K / External Subs / Pop up + Redirect Free",
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
-    "domain": "nflixtv.cc",
-    "is_new": false,
+    "domain": "nflixtv.eu",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -116743,6 +116534,17 @@
     "is_tip": false
   },
   {
+    "title": "frameXTV",
+    "url": "https://framextv.app/",
+    "description": "4K / External Subs / Discord",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "framextv.app",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Mapple",
     "url": "https://mapple.fun/",
     "description": "4K / External Subs / Telegram",
@@ -116793,17 +116595,6 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "zoryva.me",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Nocturne",
-    "url": "https://nocturne.rip/",
-    "description": "1080p / Popup + Redirect Free",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "nocturne.rip",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -116914,17 +116705,6 @@
     "category": "video",
     "subcategory": "▷ Dedicated-Server",
     "domain": "flixtrz.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Abibli",
-    "url": "https://abibli.com/",
-    "description": "720p / Dual Audio / Popup + Redirect Free",
-    "category": "video",
-    "subcategory": "▷ Dedicated-Server",
-    "domain": "abibli.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -117046,17 +116826,6 @@
     "category": "video",
     "subcategory": "▷ Multi-Server",
     "domain": "vidbox.wtf",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Notflix",
-    "url": "https://www.notflixtv.com/",
-    "description": "100+ Sources / Popup + Redirect Free",
-    "category": "video",
-    "subcategory": "▷ Multi-Server",
-    "domain": "notflixtv.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -117194,17 +116963,6 @@
     "is_tip": false
   },
   {
-    "title": "Pawflix",
-    "url": "https://pawflix.foo.ng/",
-    "description": "41 Sources / Redirect + Popup Free / Invite",
-    "category": "video",
-    "subcategory": "▷ Multi-Server",
-    "domain": "pawflix.foo.ng",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "CinebyTV",
     "url": "https://cinebytv.com",
     "description": "16 Sources / Note",
@@ -117278,6 +117036,17 @@
     "subcategory": "▷ Multi-Server",
     "domain": "watchorbit.me",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Phland",
+    "url": "https://phland.org/",
+    "description": "38 Sources / Telegram",
+    "category": "video",
+    "subcategory": "▷ Multi-Server",
+    "domain": "phland.org",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -117844,12 +117613,12 @@
   },
   {
     "title": "KickAssAnime",
-    "url": "https://kaa.lt/",
+    "url": "https://kaa.al/",
     "description": "Sub / Dub / Auto-Next / Telegram / Discord",
     "category": "video",
     "subcategory": "▷ Anime Streaming",
-    "domain": "kaa.lt",
-    "is_new": false,
+    "domain": "kaa.al",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -117965,12 +117734,12 @@
   },
   {
     "title": "⁠Lunar",
-    "url": "https://lunarx.to/",
+    "url": "https://lunarx.cz/",
     "description": "Sub / Dub / Telegram",
     "category": "video",
     "subcategory": "▷ Anime Streaming",
-    "domain": "lunarx.to",
-    "is_new": false,
+    "domain": "lunarx.cz",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -118998,17 +118767,6 @@
     "is_tip": false
   },
   {
-    "title": "CCLM",
-    "url": "https://www.cclm.cl/cineteca-online",
-    "description": "Chilean Film Archives",
-    "category": "video",
-    "subcategory": "▷ Film Archives",
-    "domain": "cclm.cl",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Cinematheque",
     "url": "https://www.cinematheque.fr/henri/english/",
     "description": "Rare French Film Archive",
@@ -119764,6 +119522,17 @@
     "subcategory": "▷ Sports Replays",
     "domain": "mmareplayall.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "MMAFull",
+    "url": "https://mmafull.com/",
+    "description": "MMA Replays / Highlights",
+    "category": "video",
+    "subcategory": "▷ Sports Replays",
+    "domain": "mmafull.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -121298,12 +121067,12 @@
   },
   {
     "title": "Heartive",
-    "url": "https://heartives.pages.dev/",
+    "url": "https://heartive.watch/",
     "description": "Movies / TV / Anime",
     "category": "video",
     "subcategory": "▷ Stremio / Nuvio Tools",
-    "domain": "heartives.pages.dev",
-    "is_new": false,
+    "domain": "heartive.watch",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -122019,6 +121788,17 @@
     "subcategory": "▷ Android TV / Firestick",
     "domain": "adrama.app",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠GrandStand",
+    "url": "https://gstandtv.github.io/",
+    "description": "Live Sports / Code: 1189428 / Telegram",
+    "category": "video",
+    "subcategory": "▷ Android TV / Firestick",
+    "domain": "gstandtv.github.io",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
