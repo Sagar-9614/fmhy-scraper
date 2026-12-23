@@ -44,6 +44,17 @@
     "is_tip": false
   },
   {
+    "title": "Claude",
+    "url": "https://claude.ai/",
+    "description": "Claude Sonnet 5.6 / Claude Haiku 5.5 / Requires Sign-Up + Sometimes Phone  / Add Features / Resources / Learning, 2 / Usage Tracker / Subreddit / Discord",
+    "category": "ai",
+    "subcategory": "▷ Official Model Sites",
+    "domain": "claude.ai",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "MiniMax AI",
     "url": "https://agent.minimax.io/",
     "description": "MiniMax M3.1 Flash / Agent / Sign-Up / GitHub",
@@ -94,17 +105,6 @@
     "category": "ai",
     "subcategory": "▷ Official Model Sites",
     "domain": "chat.inceptionlabs.ai",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Claude",
-    "url": "https://claude.ai/",
-    "description": "Claude Sonnet 5.6 / Claude Haiku 5.5 / Requires Sign-Up + Sometimes Phone  / Add Features / Resources / Learning, 2 / Usage Tracker / Subreddit / Discord",
-    "category": "ai",
-    "subcategory": "▷ Official Model Sites",
-    "domain": "claude.ai",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -838,7 +838,7 @@
   {
     "title": "Bing Create",
     "url": "https://www.bing.com/images/create",
-    "description": "Unlimited / MAI-Image-2.5-Flash / Editing / Generating / Sign-Up",
+    "description": "AI-Image-2.6-Flash / Editing + Generating / Sign-Up / Unlimited",
     "category": "ai",
     "subcategory": "▷ [Grammar Check](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools#wiki_.25B7_grammar_check)",
     "domain": "bing.com",
@@ -2031,6 +2031,17 @@
     "subcategory": "▷ Streaming Apps",
     "domain": "github.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠melo",
+    "url": "https://melo-foundation.github.io/melo/",
+    "description": "YouTube Music Client / Windows, Linux / GitHub",
+    "category": "audio",
+    "subcategory": "▷ Streaming Apps",
+    "domain": "melo-foundation.github.io",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -10241,6 +10252,28 @@
     "is_tip": false
   },
   {
+    "title": "AssetStore",
+    "url": "https://assetstore.unity.com/search#cf-ec_category=3d&nf-ec_price_filter=0...0",
+    "description": "Free Game Assets",
+    "category": "developer-tools",
+    "subcategory": "▷ Game Assets",
+    "domain": "assetstore.unity.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "GameDevUE",
+    "url": "https://t.me/GameDevUE",
+    "description": "Free Game Assets",
+    "category": "developer-tools",
+    "subcategory": "▷ Game Assets",
+    "domain": "t.me",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠Fab",
     "url": "https://www.fab.com/search?is_free=1",
     "description": "Free Game Assets",
@@ -10248,6 +10281,17 @@
     "subcategory": "▷ Game Assets",
     "domain": "fab.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "UE Free",
+    "url": "https://t.me/Unreal_Engine_Free",
+    "description": "Free Game Assets",
+    "category": "developer-tools",
+    "subcategory": "▷ Game Assets",
+    "domain": "t.me",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -19030,13 +19074,13 @@
     "is_tip": false
   },
   {
-    "title": "⁠Starship Telemetry",
-    "url": "https://telemetry.starshipspaceprogram.com/",
-    "description": "Starship Flight Test Replays + Telemetry / X / Discord",
+    "title": "⁠StarDash",
+    "url": "https://stardash.live/",
+    "description": "Starship Flight Telemetry / X",
     "category": "educational",
     "subcategory": "▷ Spacecraft",
-    "domain": "telemetry.starshipspaceprogram.com",
-    "is_new": false,
+    "domain": "stardash.live",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -28150,12 +28194,12 @@
   },
   {
     "title": "⁠Rustyfiles",
-    "url": "https://github.com/gelenmedya/rustyfiles",
-    "description": "File Manager",
+    "url": "https://rustyfiles.com/",
+    "description": "File Manager / GitHub",
     "category": "file-tools",
     "subcategory": "▷ File Managers",
-    "domain": "github.com",
-    "is_new": false,
+    "domain": "rustyfiles.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -41872,7 +41916,7 @@
     "category": "gaming",
     "subcategory": "▷ Multi-Game Sites",
     "domain": "wasmarcade.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -42862,7 +42906,7 @@
     "category": "gaming",
     "subcategory": "▷ Browser Minecraft",
     "domain": "rentry.co",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -45595,13 +45639,13 @@
     "is_tip": false
   },
   {
-    "title": "DrawPile",
-    "url": "https://drawpile.net/",
-    "description": "Collaborative Drawing / Windows, macOS, Linux, Android, Web",
+    "title": "⁠Ink Studio",
+    "url": "https://praisesora.github.io/inkstudio/",
+    "description": "Painting App / Collaborative / Windows, macOS, Linux / GitHub",
     "category": "image-tools",
     "subcategory": "▷ Painting / Drawing",
-    "domain": "drawpile.net",
-    "is_new": false,
+    "domain": "praisesora.github.io",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -45612,6 +45656,17 @@
     "category": "image-tools",
     "subcategory": "▷ Painting / Drawing",
     "domain": "firealpaca.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "DrawPile",
+    "url": "https://drawpile.net/",
+    "description": "Collaborative Drawing / Windows, macOS, Linux, Android, Web",
+    "category": "image-tools",
+    "subcategory": "▷ Painting / Drawing",
+    "domain": "drawpile.net",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -46910,7 +46965,7 @@
     "category": "image-tools",
     "subcategory": "▷ Textures / Patterns",
     "domain": "library.pbrpx.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -48296,7 +48351,7 @@
     "category": "image-tools",
     "subcategory": "▷ 3D Modeling Apps",
     "domain": "daz3d.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -49583,7 +49638,7 @@
     "category": "image-tools",
     "subcategory": "▷ Color Pickers",
     "domain": "leonardocolor.io",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -58361,17 +58416,6 @@
     "category": "linux-macos",
     "subcategory": "▷ Linux Themes",
     "domain": "playcover.io",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "SwiftUI Win11",
-    "url": "https://jinxiansen.github.io/Windows11/",
-    "description": "Windows 11 Desktop Client for macOS",
-    "category": "linux-macos",
-    "subcategory": "▷ Linux Themes",
-    "domain": "jinxiansen.github.io",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -72969,7 +73013,7 @@
     "category": "mobile",
     "subcategory": "▷ Social Media Apps",
     "domain": "eclipsemods.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -73432,6 +73476,17 @@
     "subcategory": "▷ Keyboard Tools",
     "domain": "codeberg.org",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠PixelBoard",
+    "url": "https://github.com/Akshayykadam/PixelBoard",
+    "description": "AI Voice Keyboard",
+    "category": "mobile",
+    "subcategory": "▷ Keyboard Tools",
+    "domain": "github.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -76945,6 +77000,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Reeflix",
+    "url": "https://reeflix.st/apps",
+    "description": "Movies / TV / Anime",
+    "category": "mobile",
+    "subcategory": "▷ Android Relaxation",
+    "domain": "reeflix.st",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠Zangetsu",
     "url": "https://zangetsu.online/",
     "description": "Movies / TV / Anime / Stremio Addons / Discord / GitHub",
@@ -77286,17 +77352,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠GrandStand",
-    "url": "https://gstandtv.github.io/",
-    "description": "Sports / Code: 1189428 / Telegram",
-    "category": "mobile",
-    "subcategory": "▷ Android Live TV",
-    "domain": "gstandtv.github.io",
-    "is_new": true,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "FreeTV",
     "url": "https://github.com/phstudio2/FreeTV",
     "description": "Live TV App",
@@ -77523,7 +77578,7 @@
     "category": "mobile",
     "subcategory": "▷ Android YouTube Apps",
     "domain": "itslevii.dev",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -78573,6 +78628,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠IPASignX",
+    "url": "https://t.me/ipasignxbot",
+    "description": "App Signer / Telegram Bot",
+    "category": "mobile",
+    "subcategory": "▷ iOS Sideloading",
+    "domain": "t.me",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "SignTools",
     "url": "https://github.com/SignTools/SignTools",
     "description": "Self-Hosted App Signer",
@@ -78591,6 +78657,17 @@
     "subcategory": "▷ iOS Sideloading",
     "domain": "github.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Appsync Unified",
+    "url": "https://github.com/akemin-dayo/AppSync",
+    "description": "Unified AppSync Dynamic Library for iOS 5+",
+    "category": "mobile",
+    "subcategory": "▷ iOS Sideloading",
+    "domain": "github.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -92389,6 +92466,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Cứu Truyện",
+    "url": "https://cuutruyen.net/",
+    "description": "Manga",
+    "category": "non-english",
+    "subcategory": "▷ Reading / Đọc",
+    "domain": "cuutruyen.net",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "COMI",
     "url": "https://comi.mobi/",
     "description": "Manga / Manhwa / Manhua / Novel",
@@ -94292,17 +94380,6 @@
     "is_tip": false
   },
   {
-    "title": "Firefox VPN",
-    "url": "https://support.mozilla.org/en-US/kb/built-in-vpn",
-    "description": "Free / 50GB Monthly / Android",
-    "category": "privacy",
-    "subcategory": "▷ Search Engines",
-    "domain": "support.mozilla.org",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Nym",
     "url": "https://nym.com/",
     "description": "Paid / 5-Hop Mixnet / Subreddit / GitHub",
@@ -94826,7 +94903,7 @@
     "category": "privacy",
     "subcategory": "▷ Proxy Sites",
     "domain": "pr0xyfox.dev",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -99854,6 +99931,17 @@
     "subcategory": "▷ Academic Papers",
     "domain": "pubpeer.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Sci-Net",
+    "url": "https://sci-net.xyz/",
+    "description": "Request Scientific Papers / Paid",
+    "category": "reading",
+    "subcategory": "▷ Academic Papers",
+    "domain": "sci-net.xyz",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -108405,6 +108493,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠BlueCaster",
+    "url": "https://github.com/SeiyaFunaokaJP/BlueCaster",
+    "description": "Turn Bluetooth Adapter into Hi-Fi Audio Transmitter",
+    "category": "system-tools",
+    "subcategory": "▷ System Audio",
+    "domain": "github.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "DigitalFeed",
     "url": "https://abx.digitalfeed.net/",
     "description": "Lossless Audio Sound System Test",
@@ -116226,6 +116325,17 @@
     "is_tip": false
   },
   {
+    "title": "Moonflix",
+    "url": "https://moonflix.website/",
+    "description": "1080p / Dual Audio / Popup + Redirect Free / Telegram / Discord",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "moonflix.website",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Reeflix",
     "url": "https://reeflix.st/",
     "description": "4K / Dual Audio / External Subs / Ad-Toggle / Mirrors / Discord",
@@ -116276,17 +116386,6 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "moviebite.org",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Moonflix",
-    "url": "https://moonflix.website/",
-    "description": "1080p / Dual Audio / Popup + Redirect Free / Telegram / Discord",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "moonflix.website",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -116435,17 +116534,6 @@
     "is_tip": false
   },
   {
-    "title": "Nflix",
-    "url": "https://nflixtv.eu/",
-    "description": "4K / External Subs / Pop up + Redirect Free",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "nflixtv.eu",
-    "is_new": true,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "HiveX",
     "url": "https://hivex.stream/",
     "description": "4K / Dual Audio / External Subs / Ad-Toggle",
@@ -116540,7 +116628,7 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "framextv.app",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -117046,7 +117134,7 @@
     "category": "video",
     "subcategory": "▷ Multi-Server",
     "domain": "phland.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -117618,7 +117706,7 @@
     "category": "video",
     "subcategory": "▷ Anime Streaming",
     "domain": "kaa.al",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -117739,7 +117827,7 @@
     "category": "video",
     "subcategory": "▷ Anime Streaming",
     "domain": "lunarx.cz",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -119097,6 +119185,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Cinevid",
+    "url": "https://cinevid.link/",
+    "description": "",
+    "category": "video",
+    "subcategory": "▷ Live Sports",
+    "domain": "cinevid.link",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Sportsurge",
     "url": "https://v2.sportsurge.net/",
     "description": "",
@@ -119532,7 +119631,7 @@
     "category": "video",
     "subcategory": "▷ Sports Replays",
     "domain": "mmafull.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -121072,7 +121171,7 @@
     "category": "video",
     "subcategory": "▷ Stremio / Nuvio Tools",
     "domain": "heartive.watch",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -121161,6 +121260,17 @@
     "subcategory": "▷ Stremio / Nuvio Tools",
     "domain": "msearch.vercel.app",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Q62",
+    "url": "https://q62flix.ws/",
+    "description": "Movies / TV / Anime",
+    "category": "video",
+    "subcategory": "▷ Stremio / Nuvio Tools",
+    "domain": "q62flix.ws",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -121671,6 +121781,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠FlixQuest",
+    "url": "https://flix.quest/",
+    "description": "Streaming App / Code: 9138647 / Telegram",
+    "category": "video",
+    "subcategory": "▷ Android TV / Firestick",
+    "domain": "flix.quest",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Vyla TV",
     "url": "https://vyla.cc/products/tv",
     "description": "Streaming App / GitLab",
@@ -121788,17 +121909,6 @@
     "subcategory": "▷ Android TV / Firestick",
     "domain": "adrama.app",
     "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠GrandStand",
-    "url": "https://gstandtv.github.io/",
-    "description": "Live Sports / Code: 1189428 / Telegram",
-    "category": "video",
-    "subcategory": "▷ Android TV / Firestick",
-    "domain": "gstandtv.github.io",
-    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
