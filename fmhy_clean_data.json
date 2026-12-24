@@ -2041,7 +2041,7 @@
     "category": "audio",
     "subcategory": "▷ Streaming Apps",
     "domain": "melo-foundation.github.io",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -10258,7 +10258,7 @@
     "category": "developer-tools",
     "subcategory": "▷ Game Assets",
     "domain": "assetstore.unity.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -10269,7 +10269,7 @@
     "category": "developer-tools",
     "subcategory": "▷ Game Assets",
     "domain": "t.me",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -10291,7 +10291,7 @@
     "category": "developer-tools",
     "subcategory": "▷ Game Assets",
     "domain": "t.me",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -19080,7 +19080,7 @@
     "category": "educational",
     "subcategory": "▷ Spacecraft",
     "domain": "stardash.live",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -28199,7 +28199,7 @@
     "category": "file-tools",
     "subcategory": "▷ File Managers",
     "domain": "rustyfiles.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -29196,7 +29196,7 @@
   {
     "title": "FilePizza",
     "url": "https://file.pizza/",
-    "description": "Online / Web",
+    "description": "Online / Web / GitHub",
     "category": "file-tools",
     "subcategory": "▷ PDF Conversion Tools",
     "domain": "file.pizza",
@@ -29262,7 +29262,7 @@
   {
     "title": "WinSCP",
     "url": "https://winscp.net/eng/index.php",
-    "description": "FTP Client / Windows",
+    "description": "FTP Client / Windows / GitHub",
     "category": "file-tools",
     "subcategory": "▷ PDF Conversion Tools",
     "domain": "winscp.net",
@@ -45645,7 +45645,7 @@
     "category": "image-tools",
     "subcategory": "▷ Painting / Drawing",
     "domain": "praisesora.github.io",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -51537,7 +51537,7 @@
   {
     "title": "RIP Linkvertise",
     "url": "https://rip.linkvertise.lol/",
-    "description": "Ad-Links Bypasser / Userscript / Discord / Bookmarklet",
+    "description": "Ad-Links Bypasser / Discord / Bookmarklet",
     "category": "internet-tools",
     "subcategory": "▷ Redirect Bypass",
     "domain": "rip.linkvertise.lol",
@@ -52213,6 +52213,17 @@
     "subcategory": "▷ Temp Mail",
     "domain": "temptom.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠TempMail360",
+    "url": "https://tempmail360.com/temp-gmail",
+    "description": "Gmail / 1 Day / 3+ Domains",
+    "category": "internet-tools",
+    "subcategory": "▷ Temp Mail",
+    "domain": "tempmail360.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -71027,6 +71038,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Awesome Billionaire Wealth Simulators",
+    "url": "https://github.com/rarelygoeshere/Awesome-Billionaire-Wealth-Sim",
+    "description": "Billionaire Wealth Simulators",
+    "category": "misc",
+    "subcategory": "▷ Interesting",
+    "domain": "github.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Game a-b-street",
     "url": "https://a-b-street.github.io/docs/",
     "description": "Traffic Simulation",
@@ -73486,7 +73508,7 @@
     "category": "mobile",
     "subcategory": "▷ Keyboard Tools",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -76417,6 +76439,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠Monochrome",
+    "url": "https://monochrome.st/download",
+    "description": "Streaming",
+    "category": "mobile",
+    "subcategory": "▷ Android Music Streaming",
+    "domain": "monochrome.st",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "BeatBoss",
     "url": "https://beatboss.thevolecitor.qzz.io/",
     "description": "Multi-Platform Streaming / Discord / GitHub",
@@ -77006,7 +77039,7 @@
     "category": "mobile",
     "subcategory": "▷ Android Relaxation",
     "domain": "reeflix.st",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -78634,7 +78667,7 @@
     "category": "mobile",
     "subcategory": "▷ iOS Sideloading",
     "domain": "t.me",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -78667,7 +78700,7 @@
     "category": "mobile",
     "subcategory": "▷ iOS Sideloading",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -79273,6 +79306,17 @@
     "subcategory": "▷ Social Media Apps",
     "domain": "demus.app",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Monochrome",
+    "url": "https://monochrome.st/download",
+    "description": "Streaming",
+    "category": "mobile",
+    "subcategory": "▷ Social Media Apps",
+    "domain": "monochrome.st",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -92472,7 +92516,7 @@
     "category": "non-english",
     "subcategory": "▷ Reading / Đọc",
     "domain": "cuutruyen.net",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -93500,72 +93544,6 @@
     "is_tip": false
   },
   {
-    "title": "SurveillanceWatch",
-    "url": "https://www.surveillancewatch.io/",
-    "description": "Surveillance Company Connections",
-    "category": "privacy",
-    "subcategory": "▷ Online Scanners",
-    "domain": "surveillancewatch.io",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠Atlas of Surveillance",
-    "url": "https://www.atlasofsurveillance.org/",
-    "description": "Police / Surveillance Tech Map",
-    "category": "privacy",
-    "subcategory": "▷ Online Scanners",
-    "domain": "atlasofsurveillance.org",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠Sparrow Map",
-    "url": "https://map.sparrowmap.com/",
-    "description": "Police Vehicle Map / Community Camera Network",
-    "category": "privacy",
-    "subcategory": "▷ Online Scanners",
-    "domain": "map.sparrowmap.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "EyesOnFlock",
-    "url": "https://eyesonflock.com/",
-    "description": "AI Flock Surveillance Database / Tracking",
-    "category": "privacy",
-    "subcategory": "▷ Online Scanners",
-    "domain": "eyesonflock.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Have I Been Flocked?",
-    "url": "https://haveibeenflocked.com/",
-    "description": "Check to See if Your Plate Has Been Tagged by Flock Surveillance",
-    "category": "privacy",
-    "subcategory": "▷ Online Scanners",
-    "domain": "haveibeenflocked.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "If An Agent Knocks",
-    "url": "https://docs.google.com/document/d/176Yds1p63Q3iaKilw0luChMzlJhODdiPvF2I4g9eIXo/",
-    "description": "Best Practices if Contacted by Agents",
-    "category": "privacy",
-    "subcategory": "▷ Online Scanners",
-    "domain": "docs.google.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Digital Defense",
     "url": "https://digital-defense.io/",
     "description": "Personal Checklist for Privacy & Security / GitHub",
@@ -93781,6 +93759,83 @@
     "category": "privacy",
     "subcategory": "▷ Network Security",
     "domain": "binisoft.org",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "EyesOnFlock",
+    "url": "https://eyesonflock.com/",
+    "description": "AI Flock Surveillance Database / Tracking",
+    "category": "privacy",
+    "subcategory": "▷ Anti-Surveillance",
+    "domain": "eyesonflock.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Have I Been Flocked?",
+    "url": "https://haveibeenflocked.com/",
+    "description": "Check to See if Your Plate Has Been Tagged by Flock Surveillance",
+    "category": "privacy",
+    "subcategory": "▷ Anti-Surveillance",
+    "domain": "haveibeenflocked.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Atlas of Surveillance",
+    "url": "https://www.atlasofsurveillance.org/",
+    "description": "Police / Surveillance Tech Map",
+    "category": "privacy",
+    "subcategory": "▷ Anti-Surveillance",
+    "domain": "atlasofsurveillance.org",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Sparrow Map",
+    "url": "https://map.sparrowmap.com/",
+    "description": "Police Vehicle Map / Community Camera Network",
+    "category": "privacy",
+    "subcategory": "▷ Anti-Surveillance",
+    "domain": "map.sparrowmap.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Fieldwatch",
+    "url": "https://github.com/OffGridPete/Fieldwatch",
+    "description": "Receive-Only Wi-Fi & Bluetooth LE Observer / X",
+    "category": "privacy",
+    "subcategory": "▷ Anti-Surveillance",
+    "domain": "github.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "If An Agent Knocks",
+    "url": "https://docs.google.com/document/d/176Yds1p63Q3iaKilw0luChMzlJhODdiPvF2I4g9eIXo/",
+    "description": "Best Practices if Contacted by Agents",
+    "category": "privacy",
+    "subcategory": "▷ Anti-Surveillance",
+    "domain": "docs.google.com",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "SurveillanceWatch",
+    "url": "https://www.surveillancewatch.io/",
+    "description": "Surveillance Company Connections",
+    "category": "privacy",
+    "subcategory": "▷ Anti-Surveillance",
+    "domain": "surveillancewatch.io",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -98219,17 +98274,6 @@
     "is_tip": false
   },
   {
-    "title": "VDOC.PUB",
-    "url": "https://vdoc.pub/",
-    "description": "",
-    "category": "reading",
-    "subcategory": "▷ Magazines",
-    "domain": "vdoc.pub",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Sciarium",
     "url": "https://sciarium.com/",
     "description": "",
@@ -99941,7 +99985,7 @@
     "category": "reading",
     "subcategory": "▷ Academic Papers",
     "domain": "sci-net.xyz",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -104544,6 +104588,17 @@
     "is_tip": false
   },
   {
+    "title": "VAFT Script",
+    "url": "https://github.com/ryanbr/TwitchAdSolutions#scripts",
+    "description": "Twitch Adblocker",
+    "category": "social-media-tools",
+    "subcategory": "▷ Twitch Adblockers",
+    "domain": "github.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "TTV LOL PRO",
     "url": "https://github.com/younesaassila/ttv-lol-pro",
     "description": "Twitch Adblocker / Proxies",
@@ -108499,7 +108554,7 @@
     "category": "system-tools",
     "subcategory": "▷ System Audio",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -110040,6 +110095,17 @@
     "subcategory": "▷ Typing Lessons",
     "domain": "docs.google.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠type!beat",
+    "url": "https://typebeat.sh/",
+    "description": "Lyric Typing Rhythm Game",
+    "category": "text-tools",
+    "subcategory": "▷ Typing Lessons",
+    "domain": "typebeat.sh",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -116305,7 +116371,7 @@
   {
     "title": "RIVO",
     "url": "https://rivo.st/",
-    "description": "1080p / Dual Audio / Popup + Redirect Free / Discord",
+    "description": "4K / Dual Audio / Ad-Toggle / Discord",
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "rivo.st",
@@ -116327,7 +116393,7 @@
   {
     "title": "Moonflix",
     "url": "https://moonflix.website/",
-    "description": "1080p / Dual Audio / Popup + Redirect Free / Telegram / Discord",
+    "description": "1080p / Dual Audio / Ad-Toggle / Telegram / Discord",
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "moonflix.website",
@@ -116342,6 +116408,17 @@
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "reeflix.st",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "NUUH",
+    "url": "https://nuuh.lat/",
+    "description": "4K / Dual Audio / Popup + Redirect Free",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "nuuh.lat",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -116402,17 +116479,6 @@
     "is_tip": false
   },
   {
-    "title": "NUUH",
-    "url": "https://nuuh.lat/",
-    "description": "4K / Dual Audio / Popup + Redirect Free",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "nuuh.lat",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Chillnight",
     "url": "https://chillnight.cc/",
     "description": "1080p / Dual Audio / External Subs",
@@ -116464,6 +116530,17 @@
     "subcategory": "▷ Stream Aggregators",
     "domain": "greyboxtv.stream",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "StreamlyFun",
+    "url": "https://streamlyfun.nl/",
+    "description": "4K / Popup + Redirect Free",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "streamlyfun.nl",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -118547,17 +118624,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠DramaNice",
-    "url": "https://dramanice.boo/",
-    "description": "TV / Movies",
-    "category": "video",
-    "subcategory": "▷ Drama Streaming",
-    "domain": "dramanice.boo",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Dramahood",
     "url": "https://dramahood.mom/",
     "description": "TV / Movies",
@@ -119191,7 +119257,7 @@
     "category": "video",
     "subcategory": "▷ Live Sports",
     "domain": "cinevid.link",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -121270,7 +121336,7 @@
     "category": "video",
     "subcategory": "▷ Stremio / Nuvio Tools",
     "domain": "q62flix.ws",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
