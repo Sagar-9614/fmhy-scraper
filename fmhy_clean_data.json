@@ -2145,17 +2145,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠am-hook",
-    "url": "https://music.ak1ra.de5.net/",
-    "description": "Browser Music / Apple Music / ALAC / Atmos / Telegram / GitHub",
-    "category": "audio",
-    "subcategory": "▷ Streaming Sites",
-    "domain": "music.ak1ra.de5.net",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Audiomack",
     "url": "https://audiomack.com/",
     "description": "Browser Music",
@@ -4257,17 +4246,6 @@
     "is_tip": false
   },
   {
-    "title": "Syrics",
-    "url": "https://github.com/akashrchandran/syrics-web",
-    "description": "Download Synced Lyrics",
-    "category": "audio",
-    "subcategory": "▷ Lofi Radio",
-    "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Random Music Generator",
     "url": "https://random-song.com/",
     "description": "Find Random Songs, Albums, & Artists",
@@ -4457,7 +4435,7 @@
   {
     "title": "⁠ARCOD",
     "url": "https://arcod.xyz/",
-    "description": "Qobuz / FLAC / MP3 / Discord",
+    "description": "Qobuz / FLAC / 320kb MP3 / Discord",
     "category": "audio",
     "subcategory": "▷ Audio Ripping Sites",
     "domain": "arcod.xyz",
@@ -4473,6 +4451,17 @@
     "subcategory": "▷ Audio Ripping Sites",
     "domain": "tidal.odskyler.com",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Flac Downloader",
+    "url": "https://www.flacdownloader.com/en/",
+    "description": "Multi-Site / FLAC / 320kb MP3",
+    "category": "audio",
+    "subcategory": "▷ Audio Ripping Sites",
+    "domain": "flacdownloader.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -7615,17 +7604,6 @@
     "title": "⁠Singable",
     "url": "https://github.com/haroldalan/singable",
     "description": "Word-by-Word Synced Lyrics, Romanization & Translation for Spotify Web Player",
-    "category": "audio",
-    "subcategory": "▷ Karaoke / Synced Lyrics",
-    "domain": "github.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Syrics",
-    "url": "https://github.com/akashrchandran/syrics-web",
-    "description": "Download Spotify Synced Lyrics",
     "category": "audio",
     "subcategory": "▷ Karaoke / Synced Lyrics",
     "domain": "github.com",
@@ -15285,7 +15263,7 @@
     "category": "downloading",
     "subcategory": "▷ [Mac Software](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/linux#wiki_.25B7_software_sites2)",
     "domain": "mmnt.ru",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -17805,6 +17783,17 @@
     "subcategory": "▷ Periodic Tables",
     "domain": "periodic-table.io",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Our Elements",
+    "url": "https://vester.si/our-elements/",
+    "description": "Interactive Table",
+    "category": "educational",
+    "subcategory": "▷ Periodic Tables",
+    "domain": "vester.si",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -21797,7 +21786,7 @@
     "category": "educational",
     "subcategory": "▷ Music",
     "domain": "911tabs.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -27275,7 +27264,7 @@
     "category": "educational",
     "subcategory": "▷ Calculators",
     "domain": "mathnotepad.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -28282,12 +28271,12 @@
   },
   {
     "title": "⁠Lertaro",
-    "url": "https://github.com/Lertaro/Lertaro",
-    "description": "File Search Engine",
+    "url": "https://lertaro.github.io/",
+    "description": "File Search Engine / GitHub",
     "category": "file-tools",
     "subcategory": "▷ File Search",
-    "domain": "github.com",
-    "is_new": false,
+    "domain": "lertaro.github.io",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -28382,7 +28371,7 @@
   {
     "title": "⁠AES-256-GCM",
     "url": "https://d9.codeberg.page/aes-256-gcm-file-encryption.html",
-    "description": "AES-256-GCM File Encryptor / Web",
+    "description": "AES-256-GCM File Encryptor / Web / GitHub",
     "category": "file-tools",
     "subcategory": "▷ File Encryption",
     "domain": "d9.codeberg.page",
@@ -33000,17 +32989,6 @@
     "is_tip": false
   },
   {
-    "title": "OpenSpy",
-    "url": "https://openspy.net/",
-    "description": "LAN Multiplayer Fix / GitHub",
-    "category": "gaming-tools",
-    "subcategory": "▷ Multiplayer Fixes",
-    "domain": "openspy.net",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Team XLink",
     "url": "https://www.teamxlink.co.uk/",
     "description": "LAN Multiplayer Fix / Discord",
@@ -33479,7 +33457,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ Multiplayer Servers",
     "domain": "rentry.co",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -37142,7 +37120,7 @@
     "category": "gaming-tools",
     "subcategory": "▷ Dead by Daylight Tools",
     "domain": "dbd.lucaservers.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -38392,7 +38370,7 @@
   {
     "title": "Falcon BMS",
     "url": "https://www.falcon-bms.com/",
-    "description": "Falcon 4.0 Modernization Project / Companion / Manuals / Wiki / Forum / YouTube / Subreddit / Discord",
+    "description": "Falcon 4.0 Modernization Project / Companion / Manuals / Campaign Body of Knowledge / Wiki / Forum / YouTube / Subreddit / Discord",
     "category": "gaming",
     "subcategory": "▷ Revival Projects",
     "domain": "falcon-bms.com",
@@ -43093,7 +43071,7 @@
     "category": "gaming",
     "subcategory": "▷ Shooter",
     "domain": "rentry.co",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -48439,7 +48417,7 @@
     "category": "image-tools",
     "subcategory": "▷ 3D Modeling Tools",
     "domain": "technohippy.github.io",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -58350,7 +58328,7 @@
     "category": "linux-macos",
     "subcategory": "▷ Linux Themes",
     "domain": "max.codes",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -60368,6 +60346,61 @@
     "is_tip": false
   },
   {
+    "title": "⁠tchncs",
+    "url": "https://tchncs.de/",
+    "description": "",
+    "category": "misc",
+    "subcategory": "▷ Frontend / Service Hosts",
+    "domain": "tchncs.de",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "⁠Ou0.cc",
+    "url": "https://ou0.cc/",
+    "description": "",
+    "category": "misc",
+    "subcategory": "▷ Frontend / Service Hosts",
+    "domain": "ou0.cc",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "adminForge",
+    "url": "https://adminforge.de/#services",
+    "description": "",
+    "category": "misc",
+    "subcategory": "▷ Frontend / Service Hosts",
+    "domain": "adminforge.de",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Framasoft",
+    "url": "https://degooglisons-internet.org/",
+    "description": "",
+    "category": "misc",
+    "subcategory": "▷ Frontend / Service Hosts",
+    "domain": "degooglisons-internet.org",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Private.coffee",
+    "url": "https://private.coffee/services.html",
+    "description": "",
+    "category": "misc",
+    "subcategory": "▷ Frontend / Service Hosts",
+    "domain": "private.coffee",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "⁠Radical Servers",
     "url": "https://help.riseup.net/en/security/resources/radical-servers",
     "description": "",
@@ -60407,17 +60440,6 @@
     "category": "misc",
     "subcategory": "▷ Frontend / Service Hosts",
     "domain": "bloat.cat",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "⁠tchncs",
-    "url": "https://tchncs.de/",
-    "description": "",
-    "category": "misc",
-    "subcategory": "▷ Frontend / Service Hosts",
-    "domain": "tchncs.de",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -60517,17 +60539,6 @@
     "category": "misc",
     "subcategory": "▷ Frontend / Service Hosts",
     "domain": "meowing.de",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "adminForge",
-    "url": "https://adminforge.de/#services",
-    "description": "",
-    "category": "misc",
-    "subcategory": "▷ Frontend / Service Hosts",
-    "domain": "adminforge.de",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -62141,11 +62152,11 @@
   {
     "title": "⁠HideScore",
     "url": "https://hidescore.com/",
-    "description": "Spoiler-Free Sports Scores / Highlights",
+    "description": "Spoiler-Free Sports Highlights / Ratings / Schedule",
     "category": "misc",
     "subcategory": "▷ Drinks",
     "domain": "hidescore.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -62871,17 +62882,6 @@
     "category": "misc",
     "subcategory": "▷ Flights",
     "domain": "bluew.org",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Waze",
-    "url": "https://www.waze.com/",
-    "description": "Driving / Navigation Focused Map / Editor",
-    "category": "misc",
-    "subcategory": "▷ Navigation / Transport",
-    "domain": "waze.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -68244,17 +68244,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠Ou0.cc",
-    "url": "https://ou0.cc/",
-    "description": "Text / Social Media / Code / Multimedia",
-    "category": "misc",
-    "subcategory": "▷ Multi Tool Sites",
-    "domain": "ou0.cc",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "GoOnlineTools",
     "url": "https://goonlinetools.com/",
     "description": "Text / Encode-Decode / Code / Random / Image",
@@ -68288,17 +68277,6 @@
     "is_tip": false
   },
   {
-    "title": "Framasoft",
-    "url": "https://degooglisons-internet.org/",
-    "description": "Text / Collaboration",
-    "category": "misc",
-    "subcategory": "▷ Multi Tool Sites",
-    "domain": "degooglisons-internet.org",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "10015.io",
     "url": "https://10015.io/",
     "description": "Text / Image / Code / Colors",
@@ -68327,17 +68305,6 @@
     "category": "misc",
     "subcategory": "▷ Multi Tool Sites",
     "domain": "footrue.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "Private.coffee",
-    "url": "https://private.coffee/services.html",
-    "description": "Text / Code",
-    "category": "misc",
-    "subcategory": "▷ Multi Tool Sites",
-    "domain": "private.coffee",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -68921,7 +68888,7 @@
     "category": "misc",
     "subcategory": "▷ Chat / Forums",
     "domain": "pi.fyi",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -72943,7 +72910,7 @@
   {
     "title": "InstaEclipse",
     "url": "https://eclipsemods.com/",
-    "description": "Modded Instagram Client / Telegram / Discord / Warning",
+    "description": "Modded Instagram Client / Telegram / Discord / Source Code / Warning",
     "category": "mobile",
     "subcategory": "▷ Social Media Apps",
     "domain": "eclipsemods.com",
@@ -73051,13 +73018,24 @@
     "is_tip": false
   },
   {
+    "title": "Aya",
+    "url": "https://aya.liriliri.io/",
+    "description": "Device Manager / Controller",
+    "category": "mobile",
+    "subcategory": "▷ Device Managers / Controllers",
+    "domain": "aya.liriliri.io",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "ADB AppControl",
     "url": "https://adbappcontrol.com/en/",
     "description": "Device Manager / Controller / Setup Guide / Cheat Sheet",
     "category": "mobile",
     "subcategory": "▷ Device Managers / Controllers",
     "domain": "adbappcontrol.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -73068,7 +73046,18 @@
     "category": "mobile",
     "subcategory": "▷ Device Managers / Controllers",
     "domain": "app.webadb.com",
-    "is_new": true,
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "Sefirah",
+    "url": "https://github.com/shrimqy/Sefirah",
+    "description": "Device Manager / Controller",
+    "category": "mobile",
+    "subcategory": "▷ Device Managers / Controllers",
+    "domain": "github.com",
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -73079,7 +73068,7 @@
     "category": "mobile",
     "subcategory": "▷ Device Managers / Controllers",
     "domain": "linksy.diary.mg",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -73090,7 +73079,7 @@
     "category": "mobile",
     "subcategory": "▷ Device Managers / Controllers",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -73101,7 +73090,7 @@
     "category": "mobile",
     "subcategory": "▷ Device Managers / Controllers",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -73112,7 +73101,7 @@
     "category": "mobile",
     "subcategory": "▷ Device Managers / Controllers",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -73123,7 +73112,7 @@
     "category": "mobile",
     "subcategory": "▷ Device Managers / Controllers",
     "domain": "github.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -74559,12 +74548,12 @@
   },
   {
     "title": "DroidFS",
-    "url": "https://forge.chapril.org/hardcoresushi/DroidFS",
+    "url": "https://github.com/hardcore-sushi/DroidFS",
     "description": "Encrypted File Manager",
     "category": "mobile",
     "subcategory": "▷ Android Privacy",
-    "domain": "forge.chapril.org",
-    "is_new": false,
+    "domain": "github.com",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -78964,7 +78953,7 @@
     "category": "mobile",
     "subcategory": "▷ iOS Privacy",
     "domain": "ipatool.dev",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -80922,7 +80911,7 @@
     "category": "non-english",
     "subcategory": "▷ Streaming / Стрийминг",
     "domain": "filmizip.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -83083,17 +83072,6 @@
     "is_tip": false
   },
   {
-    "title": "carto.tchoo",
-    "url": "https://carto.tchoo.net/",
-    "description": "Live Train Map",
-    "category": "non-english",
-    "subcategory": "▷ Reading / Lukeminen",
-    "domain": "carto.tchoo.net",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Prix Carburants",
     "url": "https://www.prix-carburants.gouv.fr/",
     "description": "Gas Prices",
@@ -83210,17 +83188,6 @@
     "category": "non-english",
     "subcategory": "▷ Torrenting",
     "domain": "c411.org",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
-    "title": "yablom",
-    "url": "https://pirvab.com/",
-    "description": "Movies / TV / Anime",
-    "category": "non-english",
-    "subcategory": "▷ Streaming",
-    "domain": "pirvab.com",
     "is_new": false,
     "is_broken": false,
     "is_tip": false
@@ -90019,7 +89986,7 @@
     "category": "non-english",
     "subcategory": "▷ Reading",
     "domain": "diccionario.handsonlesco.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -91878,7 +91845,7 @@
     "category": "non-english",
     "subcategory": "▷ Streaming / İzleme",
     "domain": "ddizibox.live",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -95365,7 +95332,7 @@
     "category": "reading",
     "subcategory": "▷ PDF Search",
     "domain": "epdf.pub",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -103510,6 +103477,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠AiSList",
+    "url": "https://aisloplist.com/",
+    "description": "Hide YouTube AI Generated Content Creators / GitHub",
+    "category": "social-media-tools",
+    "subcategory": "▷ Telegram Bots",
+    "domain": "aisloplist.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "YT Data Tools",
     "url": "https://ytdt.digitalmethods.net/",
     "description": "⁠YouTube Data Tools",
@@ -107536,6 +107514,17 @@
     "is_tip": false
   },
   {
+    "title": "⁠App Sandbox",
+    "url": "https://github.com/jamesstringer90/appsandbox",
+    "description": "GPU-Accelerated Virtual Machines / Windows, macOS / Discord",
+    "category": "system-tools",
+    "subcategory": "▷ Virtual Machines",
+    "domain": "github.com",
+    "is_new": true,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "OSBoxes",
     "url": "https://www.osboxes.org/",
     "description": "Preinstalled Virtual Machine",
@@ -108268,7 +108257,7 @@
     "category": "system-tools",
     "subcategory": "▷ Mouse / Keyboard",
     "domain": "opensteno.org",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -110963,7 +110952,7 @@
     "category": "text-tools",
     "subcategory": "▷ Online Editors",
     "domain": "reddit.com",
-    "is_new": true,
+    "is_new": false,
     "is_broken": false,
     "is_tip": false
   },
@@ -116336,6 +116325,17 @@
     "is_tip": false
   },
   {
+    "title": "4Movie",
+    "url": "https://4movie.in/",
+    "description": "4K / Dual Audio / Ad-Toggle / External Subs / Telegram / Discord",
+    "category": "video",
+    "subcategory": "▷ Stream Aggregators",
+    "domain": "4movie.in",
+    "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
     "title": "Movie Night",
     "url": "https://movienig.ht/",
     "description": "1080p / Ad-Toggle / Discord",
@@ -116391,17 +116391,6 @@
     "is_tip": false
   },
   {
-    "title": "4Movie",
-    "url": "https://4movie.in/",
-    "description": "1080p / Dual Audio / Ad-Toggle / External Subs / Discord",
-    "category": "video",
-    "subcategory": "▷ Stream Aggregators",
-    "domain": "4movie.in",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "Shrooms",
     "url": "https://shrooms.llc/",
     "description": "4K / External Subs / Popup + Redirect Free",
@@ -116437,7 +116426,7 @@
   {
     "title": "StreamlyFun",
     "url": "https://streamlyfun.nl/",
-    "description": "4K / Popup + Redirect Free",
+    "description": "4K / Popup + Redirect Free / Discord",
     "category": "video",
     "subcategory": "▷ Stream Aggregators",
     "domain": "streamlyfun.nl",
@@ -117733,17 +117722,6 @@
     "is_tip": false
   },
   {
-    "title": "⁠MeguAnimes",
-    "url": "https://meguanime.com/",
-    "description": "Sub / Dub / Auto-Next / Discord",
-    "category": "video",
-    "subcategory": "▷ Anime Streaming",
-    "domain": "meguanime.com",
-    "is_new": false,
-    "is_broken": false,
-    "is_tip": false
-  },
-  {
     "title": "⁠animeY",
     "url": "https://animey.to/",
     "description": "Sub / Dub / Auto-Next",
@@ -117828,6 +117806,17 @@
     "subcategory": "▷ Anime Streaming",
     "domain": "anigato.lol",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "AnimeHeaven",
+    "url": "https://animeheaven.me/",
+    "description": "Sub",
+    "category": "video",
+    "subcategory": "▷ Anime Streaming",
+    "domain": "animeheaven.me",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
@@ -119115,6 +119104,17 @@
     "subcategory": "▷ Live Sports",
     "domain": "watchsports.su",
     "is_new": false,
+    "is_broken": false,
+    "is_tip": false
+  },
+  {
+    "title": "xyzstreams",
+    "url": "https://xyzstreams.space/",
+    "description": "",
+    "category": "video",
+    "subcategory": "▷ Live Sports",
+    "domain": "xyzstreams.space",
+    "is_new": true,
     "is_broken": false,
     "is_tip": false
   },
